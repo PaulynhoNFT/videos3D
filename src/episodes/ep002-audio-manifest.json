@@ -1,0 +1,2456 @@
+{
+  "ep002-short": {
+    "episodeSlug": "ep002-short",
+    "audioFile": "/audio/ep002-short-mix.wav",
+    "totalDuration": 50.894,
+    "ttsMode": "edge-tts",
+    "lines": [
+      {
+        "id": "s1",
+        "speaker": "kip",
+        "text": "Hey Nova, what does this button do?",
+        "start": 0.25,
+        "end": 2.386,
+        "duration": 2.136,
+        "words": [
+          {
+            "word": "Hey",
+            "start": 0.35,
+            "end": 0.5236
+          },
+          {
+            "word": "Nova",
+            "start": 0.5352,
+            "end": 0.8477
+          },
+          {
+            "word": "what",
+            "start": 1.1949,
+            "end": 1.2759
+          },
+          {
+            "word": "does",
+            "start": 1.2875,
+            "end": 1.3917
+          },
+          {
+            "word": "this",
+            "start": 1.4033,
+            "end": 1.5421
+          },
+          {
+            "word": "button",
+            "start": 1.5537,
+            "end": 1.8083
+          },
+          {
+            "word": "do",
+            "start": 1.8199,
+            "end": 2.0514
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "speaker": "nova",
+        "text": "Kip, wait! That is the Quantum Shrink Ray!",
+        "start": 2.526,
+        "end": 5.862,
+        "duration": 3.336,
+        "words": [
+          {
+            "word": "Kip",
+            "start": 2.626,
+            "end": 2.901
+          },
+          {
+            "word": "wait",
+            "start": 2.951,
+            "end": 3.326
+          },
+          {
+            "word": "That",
+            "start": 3.6885,
+            "end": 3.9635
+          },
+          {
+            "word": "is",
+            "start": 4.001,
+            "end": 4.101
+          },
+          {
+            "word": "the",
+            "start": 4.1135,
+            "end": 4.2135
+          },
+          {
+            "word": "Quantum",
+            "start": 4.226,
+            "end": 4.751
+          },
+          {
+            "word": "Shrink",
+            "start": 4.7635,
+            "end": 5.076
+          },
+          {
+            "word": "Ray",
+            "start": 5.0885,
+            "end": 5.4885
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "speaker": "bit9",
+        "text": "Shrink complete! Past an eight-micrometer blood cell and two-nanometer DNA!",
+        "start": 6.002,
+        "end": 12.122,
+        "duration": 6.12,
+        "words": [
+          {
+            "word": "Shrink",
+            "start": 6.1001,
+            "end": 6.4847
+          },
+          {
+            "word": "complete",
+            "start": 6.4967,
+            "end": 7.0977
+          },
+          {
+            "word": "Past",
+            "start": 7.9251,
+            "end": 8.2857
+          },
+          {
+            "word": "an",
+            "start": 8.2977,
+            "end": 8.4419
+          },
+          {
+            "word": "eight-micrometer",
+            "start": 8.4539,
+            "end": 9.1871
+          },
+          {
+            "word": "blood",
+            "start": 9.1991,
+            "end": 9.4756
+          },
+          {
+            "word": "cell",
+            "start": 9.4876,
+            "end": 9.8482
+          },
+          {
+            "word": "and",
+            "start": 9.8602,
+            "end": 9.9683
+          },
+          {
+            "word": "two-nanometer",
+            "start": 9.9804,
+            "end": 10.6655
+          },
+          {
+            "word": "DNA",
+            "start": 10.6775,
+            "end": 11.2785
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "speaker": "kip",
+        "text": "Whoa! This glowing atom is huge\u2014where is the nucleus?!",
+        "start": 12.262,
+        "end": 15.91,
+        "duration": 3.648,
+        "words": [
+          {
+            "word": "Whoa",
+            "start": 12.362,
+            "end": 12.6977
+          },
+          {
+            "word": "This",
+            "start": 13.0296,
+            "end": 13.2495
+          },
+          {
+            "word": "glowing",
+            "start": 13.2611,
+            "end": 13.6546
+          },
+          {
+            "word": "atom",
+            "start": 13.6662,
+            "end": 13.9092
+          },
+          {
+            "word": "is",
+            "start": 13.9208,
+            "end": 14.0365
+          },
+          {
+            "word": "huge",
+            "start": 14.0481,
+            "end": 14.488
+          },
+          {
+            "word": "where",
+            "start": 14.7078,
+            "end": 14.8352
+          },
+          {
+            "word": "is",
+            "start": 14.8467,
+            "end": 14.9162
+          },
+          {
+            "word": "the",
+            "start": 14.9278,
+            "end": 14.9856
+          },
+          {
+            "word": "nucleus",
+            "start": 14.9972,
+            "end": 15.5643
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "speaker": "nova",
+        "text": "Welcome inside one carbon atom: zero point one four nanometers across.",
+        "start": 16.03,
+        "end": 21.262,
+        "duration": 5.232,
+        "words": [
+          {
+            "word": "Welcome",
+            "start": 16.13,
+            "end": 16.63
+          },
+          {
+            "word": "inside",
+            "start": 16.655,
+            "end": 17.1175
+          },
+          {
+            "word": "one",
+            "start": 17.13,
+            "end": 17.3425
+          },
+          {
+            "word": "carbon",
+            "start": 17.355,
+            "end": 17.705
+          },
+          {
+            "word": "atom",
+            "start": 17.7175,
+            "end": 18.08
+          },
+          {
+            "word": "zero",
+            "start": 18.5425,
+            "end": 18.8925
+          },
+          {
+            "word": "point",
+            "start": 18.905,
+            "end": 19.2175
+          },
+          {
+            "word": "one",
+            "start": 19.23,
+            "end": 19.43
+          },
+          {
+            "word": "four",
+            "start": 19.4425,
+            "end": 19.705
+          },
+          {
+            "word": "nanometers",
+            "start": 19.7175,
+            "end": 20.2925
+          },
+          {
+            "word": "across",
+            "start": 20.305,
+            "end": 20.8925
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "speaker": "nova",
+        "text": "Scale it up to a football stadium, and the nucleus is one marble in the center.",
+        "start": 21.402,
+        "end": 26.3461,
+        "duration": 4.944,
+        "words": [
+          {
+            "word": "Scale",
+            "start": 21.502,
+            "end": 21.927
+          },
+          {
+            "word": "it",
+            "start": 21.9395,
+            "end": 22.0145
+          },
+          {
+            "word": "up",
+            "start": 22.027,
+            "end": 22.1895
+          },
+          {
+            "word": "to",
+            "start": 22.202,
+            "end": 22.327
+          },
+          {
+            "word": "a",
+            "start": 22.3395,
+            "end": 22.4145
+          },
+          {
+            "word": "football",
+            "start": 22.427,
+            "end": 22.7895
+          },
+          {
+            "word": "stadium",
+            "start": 22.802,
+            "end": 23.3895
+          },
+          {
+            "word": "and",
+            "start": 23.4895,
+            "end": 23.602
+          },
+          {
+            "word": "the",
+            "start": 23.6145,
+            "end": 23.677
+          },
+          {
+            "word": "nucleus",
+            "start": 23.6895,
+            "end": 24.3395
+          },
+          {
+            "word": "is",
+            "start": 24.452,
+            "end": 24.6395
+          },
+          {
+            "word": "one",
+            "start": 24.652,
+            "end": 24.927
+          },
+          {
+            "word": "marble",
+            "start": 24.9395,
+            "end": 25.2895
+          },
+          {
+            "word": "in",
+            "start": 25.302,
+            "end": 25.3645
+          },
+          {
+            "word": "the",
+            "start": 25.377,
+            "end": 25.452
+          },
+          {
+            "word": "center",
+            "start": 25.4645,
+            "end": 25.9645
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "speaker": "bit9",
+        "text": "Atoms are over ninety-nine point nine nine nine nine percent empty space. Mostly vibes.",
+        "start": 26.4861,
+        "end": 33.5421,
+        "duration": 7.056,
+        "words": [
+          {
+            "word": "Atoms",
+            "start": 26.5842,
+            "end": 26.9928
+          },
+          {
+            "word": "are",
+            "start": 27.0049,
+            "end": 27.1491
+          },
+          {
+            "word": "over",
+            "start": 27.1611,
+            "end": 27.3414
+          },
+          {
+            "word": "ninety-nine",
+            "start": 27.3534,
+            "end": 27.9543
+          },
+          {
+            "word": "point",
+            "start": 27.9664,
+            "end": 28.2428
+          },
+          {
+            "word": "nine",
+            "start": 28.2549,
+            "end": 28.5914
+          },
+          {
+            "word": "nine",
+            "start": 28.6034,
+            "end": 28.9399
+          },
+          {
+            "word": "nine",
+            "start": 28.952,
+            "end": 29.2645
+          },
+          {
+            "word": "nine",
+            "start": 29.2765,
+            "end": 29.4928
+          },
+          {
+            "word": "percent",
+            "start": 29.5048,
+            "end": 29.9135
+          },
+          {
+            "word": "empty",
+            "start": 29.9255,
+            "end": 30.202
+          },
+          {
+            "word": "space",
+            "start": 30.214,
+            "end": 30.8029
+          },
+          {
+            "word": "Mostly",
+            "start": 31.6304,
+            "end": 32.0751
+          },
+          {
+            "word": "vibes",
+            "start": 32.0871,
+            "end": 32.7121
+          }
+        ]
+      },
+      {
+        "id": "s8",
+        "speaker": "kip",
+        "text": "Whoa! I leaned on this energy wall and phased halfway through!",
+        "start": 33.6821,
+        "end": 37.2581,
+        "duration": 3.576,
+        "words": [
+          {
+            "word": "Whoa",
+            "start": 33.7821,
+            "end": 34.1177
+          },
+          {
+            "word": "I",
+            "start": 34.4497,
+            "end": 34.6117
+          },
+          {
+            "word": "leaned",
+            "start": 34.6233,
+            "end": 34.8662
+          },
+          {
+            "word": "on",
+            "start": 34.8779,
+            "end": 34.9589
+          },
+          {
+            "word": "this",
+            "start": 34.9705,
+            "end": 35.1326
+          },
+          {
+            "word": "energy",
+            "start": 35.1441,
+            "end": 35.4219
+          },
+          {
+            "word": "wall",
+            "start": 35.4334,
+            "end": 35.7807
+          },
+          {
+            "word": "and",
+            "start": 35.7923,
+            "end": 35.8733
+          },
+          {
+            "word": "phased",
+            "start": 35.8849,
+            "end": 36.2206
+          },
+          {
+            "word": "halfway",
+            "start": 36.232,
+            "end": 36.5909
+          },
+          {
+            "word": "through",
+            "start": 36.6025,
+            "end": 36.915
+          }
+        ]
+      },
+      {
+        "id": "s9",
+        "speaker": "bit9",
+        "text": "Warning! Quantum tunneling detected. Kip is stuck in the barrier!",
+        "start": 37.3781,
+        "end": 43.4501,
+        "duration": 6.072,
+        "words": [
+          {
+            "word": "Warning",
+            "start": 37.4762,
+            "end": 38.0651
+          },
+          {
+            "word": "Quantum",
+            "start": 38.8805,
+            "end": 39.3373
+          },
+          {
+            "word": "tunneling",
+            "start": 39.3493,
+            "end": 39.7579
+          },
+          {
+            "word": "detected",
+            "start": 39.7699,
+            "end": 40.3589
+          },
+          {
+            "word": "Kip",
+            "start": 41.1882,
+            "end": 41.4406
+          },
+          {
+            "word": "is",
+            "start": 41.4526,
+            "end": 41.5728
+          },
+          {
+            "word": "stuck",
+            "start": 41.5849,
+            "end": 41.8854
+          },
+          {
+            "word": "in",
+            "start": 41.8974,
+            "end": 41.9574
+          },
+          {
+            "word": "the",
+            "start": 41.9694,
+            "end": 42.0416
+          },
+          {
+            "word": "barrier",
+            "start": 42.0536,
+            "end": 42.6065
+          }
+        ]
+      },
+      {
+        "id": "s10",
+        "speaker": "nova",
+        "text": "Can we pull Kip out using real wave physics? Tap the related video for the Quantum Tunneling Rescue Mission!",
+        "start": 43.5701,
+        "end": 50.1941,
+        "duration": 6.624,
+        "words": [
+          {
+            "word": "Can",
+            "start": 43.6701,
+            "end": 43.8826
+          },
+          {
+            "word": "we",
+            "start": 43.8951,
+            "end": 43.9951
+          },
+          {
+            "word": "pull",
+            "start": 44.0076,
+            "end": 44.1826
+          },
+          {
+            "word": "Kip",
+            "start": 44.1951,
+            "end": 44.3951
+          },
+          {
+            "word": "out",
+            "start": 44.4076,
+            "end": 44.5576
+          },
+          {
+            "word": "using",
+            "start": 44.5701,
+            "end": 44.8951
+          },
+          {
+            "word": "real",
+            "start": 44.9076,
+            "end": 45.1201
+          },
+          {
+            "word": "wave",
+            "start": 45.1326,
+            "end": 45.3701
+          },
+          {
+            "word": "physics",
+            "start": 45.3826,
+            "end": 45.8826
+          },
+          {
+            "word": "Tap",
+            "start": 46.2451,
+            "end": 46.5951
+          },
+          {
+            "word": "the",
+            "start": 46.6076,
+            "end": 46.7076
+          },
+          {
+            "word": "related",
+            "start": 46.7201,
+            "end": 47.0951
+          },
+          {
+            "word": "video",
+            "start": 47.1076,
+            "end": 47.5701
+          },
+          {
+            "word": "for",
+            "start": 47.5826,
+            "end": 47.7326
+          },
+          {
+            "word": "the",
+            "start": 47.7451,
+            "end": 47.8451
+          },
+          {
+            "word": "Quantum",
+            "start": 47.8576,
+            "end": 48.4201
+          },
+          {
+            "word": "Tunneling",
+            "start": 48.4451,
+            "end": 48.9576
+          },
+          {
+            "word": "Rescue",
+            "start": 48.9701,
+            "end": 49.3451
+          },
+          {
+            "word": "Mission",
+            "start": 49.3576,
+            "end": 49.8201
+          }
+        ]
+      }
+    ],
+    "sfxEvents": [
+      {
+        "type": "shrink_zap",
+        "time": 2.306
+      },
+      {
+        "type": "whoosh",
+        "time": 5.782
+      },
+      {
+        "type": "whoosh",
+        "time": 12.042
+      },
+      {
+        "type": "whoosh",
+        "time": 37.1781
+      },
+      {
+        "type": "alarm_pulse",
+        "time": 43.3701
+      }
+    ]
+  },
+  "ep002-long": {
+    "episodeSlug": "ep002-long",
+    "audioFile": "/audio/ep002-long-mix.wav",
+    "totalDuration": 123.674,
+    "ttsMode": "edge-tts",
+    "lines": [
+      {
+        "id": "l1",
+        "speaker": "nova",
+        "text": "Wave stabilizer locked! Hold still, Kip\u2014you are literally existing on both sides of that barrier at once!",
+        "start": 0.25,
+        "end": 7.33,
+        "duration": 7.08,
+        "words": [
+          {
+            "word": "Wave",
+            "start": 0.35,
+            "end": 0.6625
+          },
+          {
+            "word": "stabilizer",
+            "start": 0.675,
+            "end": 1.3125
+          },
+          {
+            "word": "locked",
+            "start": 1.325,
+            "end": 1.775
+          },
+          {
+            "word": "Hold",
+            "start": 2.1375,
+            "end": 2.4625
+          },
+          {
+            "word": "still",
+            "start": 2.475,
+            "end": 2.9
+          },
+          {
+            "word": "Kip",
+            "start": 3.0,
+            "end": 3.3375
+          },
+          {
+            "word": "you",
+            "start": 3.5875,
+            "end": 3.7
+          },
+          {
+            "word": "are",
+            "start": 3.7125,
+            "end": 3.85
+          },
+          {
+            "word": "literally",
+            "start": 3.8625,
+            "end": 4.3
+          },
+          {
+            "word": "existing",
+            "start": 4.3125,
+            "end": 4.8375
+          },
+          {
+            "word": "on",
+            "start": 4.85,
+            "end": 5.0
+          },
+          {
+            "word": "both",
+            "start": 5.0125,
+            "end": 5.3
+          },
+          {
+            "word": "sides",
+            "start": 5.3125,
+            "end": 5.7
+          },
+          {
+            "word": "of",
+            "start": 5.7125,
+            "end": 5.8
+          },
+          {
+            "word": "that",
+            "start": 5.8125,
+            "end": 6.0125
+          },
+          {
+            "word": "barrier",
+            "start": 6.025,
+            "end": 6.4
+          },
+          {
+            "word": "at",
+            "start": 6.4125,
+            "end": 6.5
+          },
+          {
+            "word": "once",
+            "start": 6.5125,
+            "end": 6.9625
+          }
+        ]
+      },
+      {
+        "id": "l2",
+        "speaker": "kip",
+        "text": "My boots feel fuzzy! Is this what happens when you skip the lab manual?",
+        "start": 7.55,
+        "end": 11.342,
+        "duration": 3.792,
+        "words": [
+          {
+            "word": "My",
+            "start": 7.65,
+            "end": 7.8468
+          },
+          {
+            "word": "boots",
+            "start": 7.8583,
+            "end": 8.113
+          },
+          {
+            "word": "feel",
+            "start": 8.1245,
+            "end": 8.2982
+          },
+          {
+            "word": "fuzzy",
+            "start": 8.3097,
+            "end": 8.7264
+          },
+          {
+            "word": "Is",
+            "start": 9.0583,
+            "end": 9.2435
+          },
+          {
+            "word": "this",
+            "start": 9.2551,
+            "end": 9.394
+          },
+          {
+            "word": "what",
+            "start": 9.4055,
+            "end": 9.5097
+          },
+          {
+            "word": "happens",
+            "start": 9.5213,
+            "end": 9.8338
+          },
+          {
+            "word": "when",
+            "start": 9.8454,
+            "end": 9.9495
+          },
+          {
+            "word": "you",
+            "start": 9.9611,
+            "end": 10.0306
+          },
+          {
+            "word": "skip",
+            "start": 10.0421,
+            "end": 10.2852
+          },
+          {
+            "word": "the",
+            "start": 10.2968,
+            "end": 10.3662
+          },
+          {
+            "word": "lab",
+            "start": 10.3778,
+            "end": 10.5977
+          },
+          {
+            "word": "manual",
+            "start": 10.6093,
+            "end": 11.0027
+          }
+        ]
+      },
+      {
+        "id": "l3",
+        "speaker": "bit9",
+        "text": "Correction. You ignored the manual, the blinking light, and me.",
+        "start": 11.522,
+        "end": 16.826,
+        "duration": 5.304,
+        "words": [
+          {
+            "word": "Correction",
+            "start": 11.6201,
+            "end": 12.3172
+          },
+          {
+            "word": "You",
+            "start": 13.1326,
+            "end": 13.3249
+          },
+          {
+            "word": "ignored",
+            "start": 13.3369,
+            "end": 13.7576
+          },
+          {
+            "word": "the",
+            "start": 13.7696,
+            "end": 13.8297
+          },
+          {
+            "word": "manual",
+            "start": 13.8417,
+            "end": 14.3946
+          },
+          {
+            "word": "the",
+            "start": 14.611,
+            "end": 14.7071
+          },
+          {
+            "word": "blinking",
+            "start": 14.7191,
+            "end": 15.1158
+          },
+          {
+            "word": "light",
+            "start": 15.1278,
+            "end": 15.4162
+          },
+          {
+            "word": "and",
+            "start": 15.5364,
+            "end": 15.6686
+          },
+          {
+            "word": "me",
+            "start": 15.6807,
+            "end": 15.9932
+          }
+        ]
+      },
+      {
+        "id": "l4",
+        "speaker": "nova",
+        "text": "To pull Kip home, let us rewind down the scale ladder. First stop: a human red blood cell, about seven to eight micrometers wide.",
+        "start": 17.066,
+        "end": 26.546,
+        "duration": 9.48,
+        "words": [
+          {
+            "word": "To",
+            "start": 17.166,
+            "end": 17.3285
+          },
+          {
+            "word": "pull",
+            "start": 17.341,
+            "end": 17.5785
+          },
+          {
+            "word": "Kip",
+            "start": 17.591,
+            "end": 17.8035
+          },
+          {
+            "word": "home",
+            "start": 17.816,
+            "end": 18.166
+          },
+          {
+            "word": "let",
+            "start": 18.5535,
+            "end": 18.666
+          },
+          {
+            "word": "us",
+            "start": 18.6785,
+            "end": 18.8285
+          },
+          {
+            "word": "rewind",
+            "start": 18.841,
+            "end": 19.3535
+          },
+          {
+            "word": "down",
+            "start": 19.366,
+            "end": 19.566
+          },
+          {
+            "word": "the",
+            "start": 19.5785,
+            "end": 19.6535
+          },
+          {
+            "word": "scale",
+            "start": 19.666,
+            "end": 20.041
+          },
+          {
+            "word": "ladder",
+            "start": 20.0535,
+            "end": 20.516
+          },
+          {
+            "word": "First",
+            "start": 20.8785,
+            "end": 21.241
+          },
+          {
+            "word": "stop",
+            "start": 21.2535,
+            "end": 21.641
+          },
+          {
+            "word": "a",
+            "start": 22.0285,
+            "end": 22.1035
+          },
+          {
+            "word": "human",
+            "start": 22.116,
+            "end": 22.5785
+          },
+          {
+            "word": "red",
+            "start": 22.591,
+            "end": 22.8285
+          },
+          {
+            "word": "blood",
+            "start": 22.841,
+            "end": 23.1035
+          },
+          {
+            "word": "cell",
+            "start": 23.116,
+            "end": 23.4535
+          },
+          {
+            "word": "about",
+            "start": 23.766,
+            "end": 24.016
+          },
+          {
+            "word": "seven",
+            "start": 24.0285,
+            "end": 24.466
+          },
+          {
+            "word": "to",
+            "start": 24.4785,
+            "end": 24.6285
+          },
+          {
+            "word": "eight",
+            "start": 24.641,
+            "end": 24.9035
+          },
+          {
+            "word": "micrometers",
+            "start": 24.916,
+            "end": 25.6785
+          },
+          {
+            "word": "wide",
+            "start": 25.691,
+            "end": 26.1535
+          }
+        ]
+      },
+      {
+        "id": "l5",
+        "speaker": "kip",
+        "text": "Wait, that is roughly ten times narrower than a single strand of my hair!",
+        "start": 26.766,
+        "end": 30.87,
+        "duration": 4.104,
+        "words": [
+          {
+            "word": "Wait",
+            "start": 26.866,
+            "end": 27.1785
+          },
+          {
+            "word": "that",
+            "start": 27.4794,
+            "end": 27.5952
+          },
+          {
+            "word": "is",
+            "start": 27.6067,
+            "end": 27.7109
+          },
+          {
+            "word": "roughly",
+            "start": 27.7225,
+            "end": 28.0234
+          },
+          {
+            "word": "ten",
+            "start": 28.035,
+            "end": 28.2549
+          },
+          {
+            "word": "times",
+            "start": 28.2665,
+            "end": 28.579
+          },
+          {
+            "word": "narrower",
+            "start": 28.5905,
+            "end": 29.0651
+          },
+          {
+            "word": "than",
+            "start": 29.0767,
+            "end": 29.1808
+          },
+          {
+            "word": "a",
+            "start": 29.1924,
+            "end": 29.2503
+          },
+          {
+            "word": "single",
+            "start": 29.2618,
+            "end": 29.6322
+          },
+          {
+            "word": "strand",
+            "start": 29.6438,
+            "end": 29.9563
+          },
+          {
+            "word": "of",
+            "start": 29.9678,
+            "end": 30.0178
+          },
+          {
+            "word": "my",
+            "start": 30.0257,
+            "end": 30.1415
+          },
+          {
+            "word": "hair",
+            "start": 30.153,
+            "end": 30.535
+          }
+        ]
+      },
+      {
+        "id": "l6",
+        "speaker": "nova",
+        "text": "Spot on! And zoom in nearly four thousand times closer to find this glowing helix.",
+        "start": 31.05,
+        "end": 37.0741,
+        "duration": 6.024,
+        "words": [
+          {
+            "word": "Spot",
+            "start": 31.15,
+            "end": 31.5875
+          },
+          {
+            "word": "on",
+            "start": 31.6,
+            "end": 31.95
+          },
+          {
+            "word": "And",
+            "start": 32.3125,
+            "end": 32.55
+          },
+          {
+            "word": "zoom",
+            "start": 32.5625,
+            "end": 32.8125
+          },
+          {
+            "word": "in",
+            "start": 32.825,
+            "end": 32.9125
+          },
+          {
+            "word": "nearly",
+            "start": 32.925,
+            "end": 33.2625
+          },
+          {
+            "word": "four",
+            "start": 33.275,
+            "end": 33.65
+          },
+          {
+            "word": "thousand",
+            "start": 33.6625,
+            "end": 34.0625
+          },
+          {
+            "word": "times",
+            "start": 34.075,
+            "end": 34.4
+          },
+          {
+            "word": "closer",
+            "start": 34.4125,
+            "end": 34.925
+          },
+          {
+            "word": "to",
+            "start": 34.9375,
+            "end": 35.0625
+          },
+          {
+            "word": "find",
+            "start": 35.075,
+            "end": 35.45
+          },
+          {
+            "word": "this",
+            "start": 35.4625,
+            "end": 35.625
+          },
+          {
+            "word": "glowing",
+            "start": 35.6375,
+            "end": 36.075
+          },
+          {
+            "word": "helix",
+            "start": 36.0875,
+            "end": 36.7
+          }
+        ]
+      },
+      {
+        "id": "l7",
+        "speaker": "nova",
+        "text": "A DNA double helix\u2014just two nanometers wide, carrying the blueprint for every cell in your body.",
+        "start": 37.2741,
+        "end": 44.2581,
+        "duration": 6.984,
+        "words": [
+          {
+            "word": "A",
+            "start": 37.3741,
+            "end": 37.6116
+          },
+          {
+            "word": "DNA",
+            "start": 37.6241,
+            "end": 38.1366
+          },
+          {
+            "word": "double",
+            "start": 38.1491,
+            "end": 38.4616
+          },
+          {
+            "word": "helix",
+            "start": 38.4741,
+            "end": 38.9866
+          },
+          {
+            "word": "just",
+            "start": 39.1616,
+            "end": 39.4991
+          },
+          {
+            "word": "two",
+            "start": 39.5116,
+            "end": 39.7366
+          },
+          {
+            "word": "nanometers",
+            "start": 39.7491,
+            "end": 40.3866
+          },
+          {
+            "word": "wide",
+            "start": 40.3991,
+            "end": 40.7991
+          },
+          {
+            "word": "carrying",
+            "start": 41.1241,
+            "end": 41.5241
+          },
+          {
+            "word": "the",
+            "start": 41.5366,
+            "end": 41.6241
+          },
+          {
+            "word": "blueprint",
+            "start": 41.6366,
+            "end": 42.1366
+          },
+          {
+            "word": "for",
+            "start": 42.1491,
+            "end": 42.3491
+          },
+          {
+            "word": "every",
+            "start": 42.4991,
+            "end": 42.8116
+          },
+          {
+            "word": "cell",
+            "start": 42.8241,
+            "end": 43.1741
+          },
+          {
+            "word": "in",
+            "start": 43.1866,
+            "end": 43.2741
+          },
+          {
+            "word": "your",
+            "start": 43.2866,
+            "end": 43.4116
+          },
+          {
+            "word": "body",
+            "start": 43.4241,
+            "end": 43.8741
+          }
+        ]
+      },
+      {
+        "id": "l8",
+        "speaker": "nova",
+        "text": "Zoom in another fourteen times and you enter one carbon atom, zero point one four nanometers across.",
+        "start": 44.4981,
+        "end": 51.1941,
+        "duration": 6.696,
+        "words": [
+          {
+            "word": "Zoom",
+            "start": 44.5981,
+            "end": 44.9106
+          },
+          {
+            "word": "in",
+            "start": 44.9231,
+            "end": 45.0106
+          },
+          {
+            "word": "another",
+            "start": 45.0231,
+            "end": 45.3481
+          },
+          {
+            "word": "fourteen",
+            "start": 45.3606,
+            "end": 45.8106
+          },
+          {
+            "word": "times",
+            "start": 45.8231,
+            "end": 46.3231
+          },
+          {
+            "word": "and",
+            "start": 46.3606,
+            "end": 46.5731
+          },
+          {
+            "word": "you",
+            "start": 46.5856,
+            "end": 46.6981
+          },
+          {
+            "word": "enter",
+            "start": 46.7106,
+            "end": 47.1231
+          },
+          {
+            "word": "one",
+            "start": 47.1356,
+            "end": 47.3231
+          },
+          {
+            "word": "carbon",
+            "start": 47.3356,
+            "end": 47.6731
+          },
+          {
+            "word": "atom",
+            "start": 47.6856,
+            "end": 48.0606
+          },
+          {
+            "word": "zero",
+            "start": 48.4481,
+            "end": 48.7981
+          },
+          {
+            "word": "point",
+            "start": 48.8106,
+            "end": 49.1481
+          },
+          {
+            "word": "one",
+            "start": 49.1606,
+            "end": 49.3981
+          },
+          {
+            "word": "four",
+            "start": 49.4106,
+            "end": 49.6731
+          },
+          {
+            "word": "nanometers",
+            "start": 49.6856,
+            "end": 50.2356
+          },
+          {
+            "word": "across",
+            "start": 50.2481,
+            "end": 50.8231
+          }
+        ]
+      },
+      {
+        "id": "l9",
+        "speaker": "bit9",
+        "text": "Nuclear diameter detected: only a few femtometers wide.",
+        "start": 51.3741,
+        "end": 55.9581,
+        "duration": 4.584,
+        "words": [
+          {
+            "word": "Nuclear",
+            "start": 51.4722,
+            "end": 51.977
+          },
+          {
+            "word": "diameter",
+            "start": 51.989,
+            "end": 52.4818
+          },
+          {
+            "word": "detected",
+            "start": 52.4938,
+            "end": 53.0226
+          },
+          {
+            "word": "only",
+            "start": 53.2631,
+            "end": 53.5636
+          },
+          {
+            "word": "a",
+            "start": 53.5756,
+            "end": 53.6477
+          },
+          {
+            "word": "few",
+            "start": 53.6597,
+            "end": 53.9241
+          },
+          {
+            "word": "femtometers",
+            "start": 53.9361,
+            "end": 54.6332
+          },
+          {
+            "word": "wide",
+            "start": 54.6453,
+            "end": 55.114
+          }
+        ]
+      },
+      {
+        "id": "l10",
+        "speaker": "nova",
+        "text": "Picture this atom as a giant football stadium. Its dense nucleus would be one tiny marble sitting right on the fifty-yard line.",
+        "start": 56.1781,
+        "end": 64.2421,
+        "duration": 8.064,
+        "words": [
+          {
+            "word": "Picture",
+            "start": 56.2781,
+            "end": 56.7281
+          },
+          {
+            "word": "this",
+            "start": 56.7406,
+            "end": 56.8906
+          },
+          {
+            "word": "atom",
+            "start": 56.9031,
+            "end": 57.2781
+          },
+          {
+            "word": "as",
+            "start": 57.3406,
+            "end": 57.4781
+          },
+          {
+            "word": "a",
+            "start": 57.4906,
+            "end": 57.5656
+          },
+          {
+            "word": "giant",
+            "start": 57.5781,
+            "end": 57.9656
+          },
+          {
+            "word": "football",
+            "start": 57.9781,
+            "end": 58.2906
+          },
+          {
+            "word": "stadium",
+            "start": 58.3031,
+            "end": 58.9156
+          },
+          {
+            "word": "Its",
+            "start": 59.2781,
+            "end": 59.5531
+          },
+          {
+            "word": "dense",
+            "start": 59.5656,
+            "end": 59.8906
+          },
+          {
+            "word": "nucleus",
+            "start": 59.9031,
+            "end": 60.5531
+          },
+          {
+            "word": "would",
+            "start": 60.5781,
+            "end": 60.7406
+          },
+          {
+            "word": "be",
+            "start": 60.7531,
+            "end": 60.8906
+          },
+          {
+            "word": "one",
+            "start": 60.9031,
+            "end": 61.1656
+          },
+          {
+            "word": "tiny",
+            "start": 61.1781,
+            "end": 61.5656
+          },
+          {
+            "word": "marble",
+            "start": 61.5781,
+            "end": 61.9656
+          },
+          {
+            "word": "sitting",
+            "start": 61.9781,
+            "end": 62.3281
+          },
+          {
+            "word": "right",
+            "start": 62.3406,
+            "end": 62.6031
+          },
+          {
+            "word": "on",
+            "start": 62.6156,
+            "end": 62.7406
+          },
+          {
+            "word": "the",
+            "start": 62.7531,
+            "end": 62.8281
+          },
+          {
+            "word": "fifty-yard",
+            "start": 62.8406,
+            "end": 63.4406
+          },
+          {
+            "word": "line",
+            "start": 63.4531,
+            "end": 63.8656
+          }
+        ]
+      },
+      {
+        "id": "l11",
+        "speaker": "kip",
+        "text": "Wait\u2014if atoms are over ninety-nine point nine nine nine nine percent empty space, why do I not fall through the floor?",
+        "start": 64.4821,
+        "end": 71.2021,
+        "duration": 6.72,
+        "words": [
+          {
+            "word": "Wait",
+            "start": 64.5821,
+            "end": 64.9293
+          },
+          {
+            "word": "if",
+            "start": 65.3228,
+            "end": 65.4154
+          },
+          {
+            "word": "atoms",
+            "start": 65.427,
+            "end": 65.7511
+          },
+          {
+            "word": "are",
+            "start": 65.7626,
+            "end": 65.8784
+          },
+          {
+            "word": "over",
+            "start": 65.89,
+            "end": 66.0751
+          },
+          {
+            "word": "ninety-nine",
+            "start": 66.0867,
+            "end": 66.6307
+          },
+          {
+            "word": "point",
+            "start": 66.6423,
+            "end": 66.8969
+          },
+          {
+            "word": "nine",
+            "start": 66.9085,
+            "end": 67.1863
+          },
+          {
+            "word": "nine",
+            "start": 67.1978,
+            "end": 67.4641
+          },
+          {
+            "word": "nine",
+            "start": 67.4756,
+            "end": 67.7418
+          },
+          {
+            "word": "nine",
+            "start": 67.7534,
+            "end": 67.9964
+          },
+          {
+            "word": "percent",
+            "start": 68.008,
+            "end": 68.39
+          },
+          {
+            "word": "empty",
+            "start": 68.4016,
+            "end": 68.6215
+          },
+          {
+            "word": "space",
+            "start": 68.633,
+            "end": 69.1191
+          },
+          {
+            "word": "why",
+            "start": 69.4201,
+            "end": 69.5705
+          },
+          {
+            "word": "do",
+            "start": 69.5821,
+            "end": 69.6863
+          },
+          {
+            "word": "I",
+            "start": 69.6978,
+            "end": 69.7478
+          },
+          {
+            "word": "not",
+            "start": 69.7557,
+            "end": 69.9641
+          },
+          {
+            "word": "fall",
+            "start": 69.9756,
+            "end": 70.2186
+          },
+          {
+            "word": "through",
+            "start": 70.2303,
+            "end": 70.3807
+          },
+          {
+            "word": "the",
+            "start": 70.3923,
+            "end": 70.4617
+          },
+          {
+            "word": "floor",
+            "start": 70.4733,
+            "end": 70.8668
+          }
+        ]
+      },
+      {
+        "id": "l12",
+        "speaker": "nova",
+        "text": "Electromagnetic repulsion between electron clouds keeps matter solid!",
+        "start": 71.3821,
+        "end": 76.0861,
+        "duration": 4.704,
+        "words": [
+          {
+            "word": "Electromagnetic",
+            "start": 71.4821,
+            "end": 72.5571
+          },
+          {
+            "word": "repulsion",
+            "start": 72.5696,
+            "end": 73.1446
+          },
+          {
+            "word": "between",
+            "start": 73.1571,
+            "end": 73.5071
+          },
+          {
+            "word": "electron",
+            "start": 73.5196,
+            "end": 74.0946
+          },
+          {
+            "word": "clouds",
+            "start": 74.1071,
+            "end": 74.5446
+          },
+          {
+            "word": "keeps",
+            "start": 74.5571,
+            "end": 74.8571
+          },
+          {
+            "word": "matter",
+            "start": 74.8696,
+            "end": 75.1821
+          },
+          {
+            "word": "solid",
+            "start": 75.1946,
+            "end": 75.7071
+          }
+        ]
+      },
+      {
+        "id": "l13",
+        "speaker": "nova",
+        "text": "Electrons are not tiny balls circling on tracks. Quantum mechanics shows fuzzy probability clouds described by psi squared.",
+        "start": 76.3061,
+        "end": 84.3701,
+        "duration": 8.064,
+        "words": [
+          {
+            "word": "Electrons",
+            "start": 76.4061,
+            "end": 77.0311
+          },
+          {
+            "word": "are",
+            "start": 77.0436,
+            "end": 77.2311
+          },
+          {
+            "word": "not",
+            "start": 77.2436,
+            "end": 77.4561
+          },
+          {
+            "word": "tiny",
+            "start": 77.4686,
+            "end": 77.7811
+          },
+          {
+            "word": "balls",
+            "start": 77.7936,
+            "end": 78.1061
+          },
+          {
+            "word": "circling",
+            "start": 78.1186,
+            "end": 78.5561
+          },
+          {
+            "word": "on",
+            "start": 78.5686,
+            "end": 78.6811
+          },
+          {
+            "word": "tracks",
+            "start": 78.6936,
+            "end": 79.2311
+          },
+          {
+            "word": "Quantum",
+            "start": 79.5936,
+            "end": 80.0436
+          },
+          {
+            "word": "mechanics",
+            "start": 80.0561,
+            "end": 80.5686
+          },
+          {
+            "word": "shows",
+            "start": 80.5811,
+            "end": 80.9436
+          },
+          {
+            "word": "fuzzy",
+            "start": 80.9561,
+            "end": 81.2686
+          },
+          {
+            "word": "probability",
+            "start": 81.2811,
+            "end": 81.9436
+          },
+          {
+            "word": "clouds",
+            "start": 81.9561,
+            "end": 82.4186
+          },
+          {
+            "word": "described",
+            "start": 82.4436,
+            "end": 82.9936
+          },
+          {
+            "word": "by",
+            "start": 83.0061,
+            "end": 83.1436
+          },
+          {
+            "word": "psi",
+            "start": 83.1561,
+            "end": 83.3936
+          },
+          {
+            "word": "squared",
+            "start": 83.4061,
+            "end": 83.9936
+          }
+        ]
+      },
+      {
+        "id": "l14",
+        "speaker": "bit9",
+        "text": "Wavefunction overlap peaking! Barrier width is thin enough for controlled quantum tunneling.",
+        "start": 84.6201,
+        "end": 91.0522,
+        "duration": 6.432,
+        "words": [
+          {
+            "word": "Wavefunction",
+            "start": 84.7182,
+            "end": 85.4994
+          },
+          {
+            "word": "overlap",
+            "start": 85.5114,
+            "end": 86.0042
+          },
+          {
+            "word": "peaking",
+            "start": 86.0163,
+            "end": 86.485
+          },
+          {
+            "word": "Barrier",
+            "start": 87.3124,
+            "end": 87.7571
+          },
+          {
+            "word": "width",
+            "start": 87.7691,
+            "end": 88.0576
+          },
+          {
+            "word": "is",
+            "start": 88.0696,
+            "end": 88.2379
+          },
+          {
+            "word": "thin",
+            "start": 88.2499,
+            "end": 88.4422
+          },
+          {
+            "word": "enough",
+            "start": 88.4542,
+            "end": 88.6706
+          },
+          {
+            "word": "for",
+            "start": 88.6826,
+            "end": 88.8268
+          },
+          {
+            "word": "controlled",
+            "start": 88.8389,
+            "end": 89.2716
+          },
+          {
+            "word": "quantum",
+            "start": 89.2836,
+            "end": 89.6802
+          },
+          {
+            "word": "tunneling",
+            "start": 89.6922,
+            "end": 90.2091
+          }
+        ]
+      },
+      {
+        "id": "l15",
+        "speaker": "nova",
+        "text": "Because Kip\u2019s wave leaks inside the forbidden wall, a tiny fraction reaches the other side. Sync phase and pull\u2014now!",
+        "start": 91.2322,
+        "end": 99.5842,
+        "duration": 8.352,
+        "words": [
+          {
+            "word": "Because",
+            "start": 91.3322,
+            "end": 91.7072
+          },
+          {
+            "word": "Kip\u2019s",
+            "start": 91.7197,
+            "end": 92.0822
+          },
+          {
+            "word": "wave",
+            "start": 92.0947,
+            "end": 92.4322
+          },
+          {
+            "word": "leaks",
+            "start": 92.4447,
+            "end": 92.7572
+          },
+          {
+            "word": "inside",
+            "start": 92.7697,
+            "end": 93.2947
+          },
+          {
+            "word": "the",
+            "start": 93.3072,
+            "end": 93.3947
+          },
+          {
+            "word": "forbidden",
+            "start": 93.4072,
+            "end": 93.8697
+          },
+          {
+            "word": "wall",
+            "start": 93.8822,
+            "end": 94.2322
+          },
+          {
+            "word": "a",
+            "start": 94.7322,
+            "end": 94.7822
+          },
+          {
+            "word": "tiny",
+            "start": 94.7947,
+            "end": 95.1947
+          },
+          {
+            "word": "fraction",
+            "start": 95.2072,
+            "end": 95.8322
+          },
+          {
+            "word": "reaches",
+            "start": 95.8572,
+            "end": 96.2572
+          },
+          {
+            "word": "the",
+            "start": 96.2697,
+            "end": 96.3697
+          },
+          {
+            "word": "other",
+            "start": 96.3822,
+            "end": 96.6197
+          },
+          {
+            "word": "side",
+            "start": 96.6322,
+            "end": 97.0947
+          },
+          {
+            "word": "Sync",
+            "start": 97.4572,
+            "end": 97.8197
+          },
+          {
+            "word": "phase",
+            "start": 97.8322,
+            "end": 98.2697
+          },
+          {
+            "word": "and",
+            "start": 98.2822,
+            "end": 98.4197
+          },
+          {
+            "word": "pull",
+            "start": 98.4322,
+            "end": 98.7322
+          },
+          {
+            "word": "now",
+            "start": 98.7697,
+            "end": 99.1947
+          }
+        ]
+      },
+      {
+        "id": "l16",
+        "speaker": "kip",
+        "text": "We are back at full size! Okay, maybe I will lock the Shrink Ray in a drawer this time.",
+        "start": 99.8242,
+        "end": 104.4082,
+        "duration": 4.584,
+        "words": [
+          {
+            "word": "We",
+            "start": 99.9242,
+            "end": 100.0862
+          },
+          {
+            "word": "are",
+            "start": 100.0978,
+            "end": 100.1904
+          },
+          {
+            "word": "back",
+            "start": 100.202,
+            "end": 100.4682
+          },
+          {
+            "word": "at",
+            "start": 100.4797,
+            "end": 100.5376
+          },
+          {
+            "word": "full",
+            "start": 100.5492,
+            "end": 100.7459
+          },
+          {
+            "word": "size",
+            "start": 100.7575,
+            "end": 101.2552
+          },
+          {
+            "word": "Okay",
+            "start": 101.5872,
+            "end": 101.8997
+          },
+          {
+            "word": "maybe",
+            "start": 102.0038,
+            "end": 102.2122
+          },
+          {
+            "word": "I",
+            "start": 102.2237,
+            "end": 102.2737
+          },
+          {
+            "word": "will",
+            "start": 102.27,
+            "end": 102.3742
+          },
+          {
+            "word": "lock",
+            "start": 102.3858,
+            "end": 102.5825
+          },
+          {
+            "word": "the",
+            "start": 102.5941,
+            "end": 102.6636
+          },
+          {
+            "word": "Shrink",
+            "start": 102.6751,
+            "end": 102.9644
+          },
+          {
+            "word": "Ray",
+            "start": 102.976,
+            "end": 103.1381
+          },
+          {
+            "word": "in",
+            "start": 103.1497,
+            "end": 103.2422
+          },
+          {
+            "word": "a",
+            "start": 103.2538,
+            "end": 103.3038
+          },
+          {
+            "word": "drawer",
+            "start": 103.3117,
+            "end": 103.5663
+          },
+          {
+            "word": "this",
+            "start": 103.5779,
+            "end": 103.7399
+          },
+          {
+            "word": "time",
+            "start": 103.7515,
+            "end": 104.0756
+          }
+        ]
+      },
+      {
+        "id": "l17",
+        "speaker": "bit9",
+        "text": "Probability of a drawer stopping Kip: zero point zero zero one percent.",
+        "start": 104.5882,
+        "end": 110.0362,
+        "duration": 5.448,
+        "words": [
+          {
+            "word": "Probability",
+            "start": 104.6863,
+            "end": 105.3954
+          },
+          {
+            "word": "of",
+            "start": 105.4075,
+            "end": 105.4796
+          },
+          {
+            "word": "a",
+            "start": 105.4916,
+            "end": 105.5757
+          },
+          {
+            "word": "drawer",
+            "start": 105.5877,
+            "end": 105.8762
+          },
+          {
+            "word": "stopping",
+            "start": 105.8882,
+            "end": 106.3329
+          },
+          {
+            "word": "Kip",
+            "start": 106.345,
+            "end": 106.6575
+          },
+          {
+            "word": "zero",
+            "start": 106.9579,
+            "end": 107.3064
+          },
+          {
+            "word": "point",
+            "start": 107.3185,
+            "end": 107.619
+          },
+          {
+            "word": "zero",
+            "start": 107.631,
+            "end": 107.9916
+          },
+          {
+            "word": "zero",
+            "start": 108.0036,
+            "end": 108.3882
+          },
+          {
+            "word": "one",
+            "start": 108.4002,
+            "end": 108.6165
+          },
+          {
+            "word": "percent",
+            "start": 108.6286,
+            "end": 109.1935
+          }
+        ]
+      },
+      {
+        "id": "l18",
+        "speaker": "nova",
+        "text": "Experiment two logged in the Quanta archive! Wait\u2014BIT-9, why is the spacetime sensor bending off the chart?",
+        "start": 110.2562,
+        "end": 117.8162,
+        "duration": 7.56,
+        "words": [
+          {
+            "word": "Experiment",
+            "start": 110.3562,
+            "end": 111.1312
+          },
+          {
+            "word": "two",
+            "start": 111.1437,
+            "end": 111.3187
+          },
+          {
+            "word": "logged",
+            "start": 111.3312,
+            "end": 111.6562
+          },
+          {
+            "word": "in",
+            "start": 111.6687,
+            "end": 111.7437
+          },
+          {
+            "word": "the",
+            "start": 111.7562,
+            "end": 111.8312
+          },
+          {
+            "word": "Quanta",
+            "start": 111.8437,
+            "end": 112.1937
+          },
+          {
+            "word": "archive",
+            "start": 112.2062,
+            "end": 112.7812
+          },
+          {
+            "word": "Wait",
+            "start": 113.1437,
+            "end": 113.4437
+          },
+          {
+            "word": "BIT-9",
+            "start": 113.4687,
+            "end": 114.3437
+          },
+          {
+            "word": "why",
+            "start": 114.8062,
+            "end": 115.0187
+          },
+          {
+            "word": "is",
+            "start": 115.0312,
+            "end": 115.1437
+          },
+          {
+            "word": "the",
+            "start": 115.1562,
+            "end": 115.2562
+          },
+          {
+            "word": "spacetime",
+            "start": 115.2687,
+            "end": 115.9187
+          },
+          {
+            "word": "sensor",
+            "start": 115.9312,
+            "end": 116.4062
+          },
+          {
+            "word": "bending",
+            "start": 116.4187,
+            "end": 116.7312
+          },
+          {
+            "word": "off",
+            "start": 116.7437,
+            "end": 116.8812
+          },
+          {
+            "word": "the",
+            "start": 116.8937,
+            "end": 116.9687
+          },
+          {
+            "word": "chart",
+            "start": 116.9812,
+            "end": 117.4312
+          }
+        ]
+      },
+      {
+        "id": "l19",
+        "speaker": "nova",
+        "text": "Subscribe so you do not miss Episode Three: What If You Fell Into a Black Hole?",
+        "start": 117.9962,
+        "end": 122.7242,
+        "duration": 4.728,
+        "words": [
+          {
+            "word": "Subscribe",
+            "start": 118.0962,
+            "end": 118.7962
+          },
+          {
+            "word": "so",
+            "start": 118.8087,
+            "end": 118.9712
+          },
+          {
+            "word": "you",
+            "start": 118.9837,
+            "end": 119.0962
+          },
+          {
+            "word": "do",
+            "start": 119.1087,
+            "end": 119.2212
+          },
+          {
+            "word": "not",
+            "start": 119.2337,
+            "end": 119.4087
+          },
+          {
+            "word": "miss",
+            "start": 119.4212,
+            "end": 119.5962
+          },
+          {
+            "word": "Episode",
+            "start": 119.6087,
+            "end": 120.0462
+          },
+          {
+            "word": "Three",
+            "start": 120.0587,
+            "end": 120.3712
+          },
+          {
+            "word": "What",
+            "start": 120.8212,
+            "end": 120.9462
+          },
+          {
+            "word": "If",
+            "start": 120.9587,
+            "end": 121.0337
+          },
+          {
+            "word": "You",
+            "start": 121.0462,
+            "end": 121.1712
+          },
+          {
+            "word": "Fell",
+            "start": 121.1837,
+            "end": 121.3837
+          },
+          {
+            "word": "Into",
+            "start": 121.3962,
+            "end": 121.6087
+          },
+          {
+            "word": "a",
+            "start": 121.6212,
+            "end": 121.6962
+          },
+          {
+            "word": "Black",
+            "start": 121.7087,
+            "end": 121.9962
+          },
+          {
+            "word": "Hole",
+            "start": 122.0087,
+            "end": 122.3587
+          }
+        ]
+      }
+    ],
+    "sfxEvents": [
+      {
+        "type": "shield_up",
+        "time": 7.25
+      },
+      {
+        "type": "whoosh",
+        "time": 44.1781
+      },
+      {
+        "type": "pulsar_hum",
+        "time": 84.2901
+      },
+      {
+        "type": "shield_up",
+        "time": 99.5042
+      },
+      {
+        "type": "victory_chime",
+        "time": 104.3282
+      },
+      {
+        "type": "alarm_pulse",
+        "time": 122.6442
+      }
+    ]
+  }
+}

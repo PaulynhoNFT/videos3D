@@ -1,0 +1,157 @@
+{
+  "studio": {
+    "name": "Quanta Labs",
+    "tagline": "Big Science. Small Heroes. Zero Boring.",
+    "niche": "Stylized 3D Cartoon Science Animation",
+    "language": "en-US",
+    "formatStrategy": "Serialized 3D Science Adventure Series (9:16 Short Hook -> 16:9 Long-Form Mission)",
+    "version": "1.0.0",
+    "masterSupremeStatus": "APPROVED",
+    "approvedAt": "2026-12-28T00:00:00Z"
+  },
+  "visualSignature": {
+    "styleName": "Bevel-Vinyl Toy-Cinematic",
+    "inspiration": "Broad geometric accessibility and vibrant warmth of stylized toy-cartoon animation",
+    "proprietaryRules": [
+      "All primary character torsos, limbs, and equipment must use beveled, chamfered, or capsule geometry.",
+      "Zero sharp cube-only R6 silhouettes, zero stud surface decals, zero copied Roblox avatars or logos.",
+      "Characters feature sculpted layered hair or hardware accessories and dynamic 512x512 CanvasTexture faces.",
+      "Every scene combines satin vinyl characters with brushed anodized metal and emissive holographic accents."
+    ],
+    "forbiddenPatterns": [
+      "raw_roblox_r6",
+      "roblox_studs",
+      "blocky_clone",
+      "third_party_ip",
+      "unapproved_redesign",
+      "static_slideshow"
+    ]
+  },
+  "officialPalette": {
+    "alabaster": "#F4F7FB",
+    "deepCobalt": "#1E40AF",
+    "quantumCyan": "#00E5FF",
+    "solarAmber": "#FF9F1C",
+    "signalCoral": "#FF4D6D",
+    "carbonSlate": "#252A34",
+    "titaniumSilver": "#DCE3EC",
+    "slateNavy": "#1A2238",
+    "mintNeon": "#00F5D4",
+    "alertMagenta": "#FF2E63",
+    "cosmicIndigo": "#0B1026",
+    "nebulaViolet": "#6D28D9",
+    "skinWarmLight": "#F3C6A5",
+    "skinWarmTan": "#D99B72",
+    "hairCobaltViolet": "#3B3F9E",
+    "hairAuburn": "#A64B2A"
+  },
+  "characterStandards": {
+    "humanoidHeadToBodyRatio": {
+      "min": 0.24,
+      "max": 0.38
+    },
+    "droneClassExemptFromRatio": true,
+    "mandatoryBeveledEdges": true,
+    "mandatoryFacialCapabilities": [
+      "blink",
+      "eyebrows",
+      "lipSync"
+    ],
+    "mandatoryUniqueSilhouetteMarker": true,
+    "requiredRigBones": [
+      "root",
+      "pelvis",
+      "torso",
+      "head",
+      "leftArm",
+      "rightArm",
+      "leftLeg",
+      "rightLeg"
+    ],
+    "droneRigBones": [
+      "root",
+      "chassis",
+      "leftWing",
+      "rightWing",
+      "thruster"
+    ]
+  },
+  "materialStandards": {
+    "vinyl_body": {
+      "roughness": { "min": 0.35, "max": 0.55 },
+      "metalness": { "min": 0.0, "max": 0.12 },
+      "defaultRoughness": 0.42,
+      "defaultMetalness": 0.04
+    },
+    "anodized_metal": {
+      "roughness": { "min": 0.22, "max": 0.42 },
+      "metalness": { "min": 0.65, "max": 0.88 },
+      "defaultRoughness": 0.28,
+      "defaultMetalness": 0.78
+    },
+    "holo_emissive": {
+      "roughness": { "min": 0.1, "max": 0.3 },
+      "metalness": { "min": 0.0, "max": 0.2 },
+      "emissiveIntensity": { "min": 1.1, "max": 3.5 },
+      "defaultEmissiveIntensity": 1.7
+    },
+    "lab_surface": {
+      "roughness": { "min": 0.3, "max": 0.72 },
+      "metalness": { "min": 0.05, "max": 0.35 },
+      "defaultRoughness": 0.5,
+      "defaultMetalness": 0.18
+    }
+  },
+  "lightingStandards": {
+    "requiredLights": ["key", "fill", "rim"],
+    "toneMapping": "ACESFilmicToneMapping",
+    "exposureRange": {
+      "min": 0.9,
+      "max": 1.35
+    },
+    "shadowsEnabled": true,
+    "bloom": {
+      "strength": 0.38,
+      "threshold": 0.84,
+      "radius": 0.38
+    }
+  },
+  "cinematicStandards": {
+    "maxStaticShotSec": {
+      "9x16": 4.5,
+      "16x9": 6.5
+    },
+    "shortsHookDeadlineSec": 2.5,
+    "shortsSafeZones": {
+      "topPct": 10,
+      "bottomPct": 22,
+      "rightPct": 16,
+      "leftPct": 6
+    },
+    "mandatoryShotPurpose": true,
+    "requireScienceAccuracyNotes": true
+  },
+  "typographyAndThumbnails": {
+    "displayFontStack": "'Space Grotesk', 'Outfit', 'Inter', system-ui, -apple-system, sans-serif",
+    "captionStyle": {
+      "activeWordColors": ["#00E5FF", "#FF9F1C"],
+      "backgroundColor": "rgba(11, 16, 38, 0.78)",
+      "textColor": "#F4F7FB",
+      "maxWordsPerPhrase": 6
+    },
+    "thumbnailRules": {
+      "maxTitleWords": 4,
+      "requiredElements": [
+        "expressive_character_closeup",
+        "glowing_scientific_focal_point",
+        "quanta_labs_hex_badge"
+      ]
+    },
+    "brandEmblem": {
+      "shape": "beveled_hexagon",
+      "letter": "Q",
+      "primaryColor": "#00E5FF",
+      "secondaryColor": "#1E40AF"
+    }
+  }
+}

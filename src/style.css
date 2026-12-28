@@ -1,0 +1,518 @@
+:root {
+  --bg: #070b18;
+  --panel: #0f172a;
+  --card: #16213e;
+  --border: rgba(0, 229, 255, 0.22);
+  --cyan: #00e5ff;
+  --amber: #ff9f1c;
+  --coral: #ff4d6d;
+  --mint: #00f5d4;
+  --text: #f4f7fb;
+  --muted: #94a3b8;
+  --font: 'Space Grotesk', 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #app {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+}
+
+/* Studio workbench layout */
+.ql-app-shell {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.ql-stage-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 35%, #162447 0%, #070b18 75%);
+  padding: 20px;
+}
+
+.ql-viewport {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px var(--border);
+  background: #0b1026;
+}
+
+.ql-viewport[data-format='9x16'] {
+  height: min(92vh, 920px);
+  aspect-ratio: 9 / 16;
+}
+
+.ql-viewport[data-format='16x9'] {
+  width: min(96%, 1120px);
+  aspect-ratio: 16 / 9;
+}
+
+/* Headless ?render=1 pure video frame mode */
+body.render-mode .ql-stage-wrap {
+  padding: 0;
+  display: block;
+}
+
+body.render-mode .ql-viewport {
+  width: 100vw !important;
+  height: 100vh !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  aspect-ratio: auto !important;
+}
+
+.ql-viewport canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Sidebar Panel */
+.ql-studio-panel {
+  width: 340px;
+  background: var(--panel);
+  border-left: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+}
+
+.ql-studio-header {
+  padding: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.ql-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ql-brand-row h1 {
+  font-size: 18px;
+  letter-spacing: 0.04em;
+}
+
+.ql-brand-row p {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.ql-hex-q {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, #1e40af, #00e5ff);
+  color: #0b1026;
+  font-weight: 900;
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+}
+
+.ql-status-pill {
+  margin-top: 12px;
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--mint);
+  background: rgba(0, 245, 212, 0.12);
+  border: 1px solid rgba(0, 245, 212, 0.35);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.ql-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-bottom: 1px solid var(--border);
+}
+
+.ql-tabs button {
+  padding: 11px 4px;
+  background: transparent;
+  color: var(--muted);
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ql-tabs button.active {
+  color: var(--cyan);
+  border-bottom: 2px solid var(--cyan);
+}
+
+.ql-studio-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+.ql-section {
+  margin-bottom: 20px;
+}
+
+.ql-section h3 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--cyan);
+  margin-bottom: 10px;
+}
+
+.ql-card-btn {
+  width: 100%;
+  text-align: left;
+  padding: 12px;
+  margin-bottom: 8px;
+  background: var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  color: var(--text);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ql-card-btn.selected, .ql-card-btn:hover {
+  border-color: var(--cyan);
+}
+
+.ql-card-btn strong {
+  font-size: 13px;
+}
+
+.ql-card-btn span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.ql-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ql-mini-btn {
+  padding: 7px 11px;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.ql-swatch-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.ql-swatch {
+  background: var(--card);
+  border-radius: 8px;
+  padding: 6px;
+  font-size: 10px;
+}
+
+.ql-swatch span {
+  display: block;
+  height: 24px;
+  border-radius: 5px;
+  margin-bottom: 4px;
+}
+
+.ql-muted {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.ql-player-bar {
+  padding: 12px 16px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ql-play-btn {
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: none;
+  background: var(--cyan);
+  color: #0b1026;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.ql-scrubber {
+  flex: 1;
+  accent-color: var(--cyan);
+}
+
+.ql-time {
+  font-size: 11px;
+  color: var(--muted);
+  min-width: 72px;
+  text-align: right;
+}
+
+/* Video HUD Overlay (scaled proportionally via container/viewport units!) */
+.ql-hud-root {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  font-family: var(--font);
+}
+
+.ql-brand-badge {
+  position: absolute;
+  top: 4%;
+  left: 5%;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(11, 16, 38, 0.72);
+  border: 2px solid rgba(0, 229, 255, 0.45);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: clamp(11px, 1.5vw, 22px);
+  letter-spacing: 0.08em;
+  color: #f4f7fb;
+  backdrop-filter: blur(6px);
+}
+
+body.render-mode .ql-brand-badge {
+  backdrop-filter: none;
+  background: rgba(11, 16, 38, 0.88);
+}
+
+.ql-hud-root[data-format='9x16'] .ql-brand-badge {
+  top: 5.5%;
+  left: 6%;
+  font-size: clamp(12px, 2.7vw, 28px);
+}
+
+.ql-brand-badge .ql-hex-q {
+  width: 1.45em;
+  height: 1.45em;
+  font-size: 0.9em;
+}
+
+.ql-callout {
+  position: absolute;
+  top: 4%;
+  right: 4%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  background: rgba(11, 16, 38, 0.82);
+  border: 2px solid var(--cyan);
+  border-radius: 12px;
+  padding: 8px 14px;
+  box-shadow: 0 8px 24px rgba(0, 229, 255, 0.25);
+}
+
+.ql-hud-root[data-format='9x16'] .ql-callout {
+  top: 11%;
+  left: 6%;
+  right: auto;
+  align-items: flex-start;
+}
+
+.ql-callout.is-alert {
+  border-color: var(--coral);
+  background: rgba(45, 10, 28, 0.88);
+  box-shadow: 0 8px 28px rgba(255, 77, 109, 0.4);
+}
+
+.ql-callout-main {
+  font-size: clamp(13px, 1.8vw, 28px);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+}
+
+.ql-hud-root[data-format='9x16'] .ql-callout-main {
+  font-size: clamp(14px, 3.6vw, 38px);
+}
+
+.ql-callout-sub {
+  font-size: clamp(9px, 1.0vw, 15px);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--amber);
+}
+
+.ql-hud-root[data-format='9x16'] .ql-callout-sub {
+  font-size: clamp(10px, 2.2vw, 22px);
+}
+
+/* Captions — Shorts safe zone keeps clear of bottom 22% & right 16%! */
+.ql-caption-box {
+  position: absolute;
+  left: 50%;
+  bottom: 7%;
+  transform: translateX(-50%);
+  max-width: 84%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 22px;
+  border-radius: 16px;
+  background: rgba(11, 16, 38, 0.82);
+  border: 2px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.ql-hud-root[data-format='9x16'] .ql-caption-box {
+  bottom: 24%;
+  max-width: 82%;
+  padding: 14px 20px;
+}
+
+.ql-cap-speaker {
+  font-size: clamp(10px, 1.05vw, 17px);
+  font-weight: 900;
+  letter-spacing: 0.12em;
+}
+
+.ql-hud-root[data-format='9x16'] .ql-cap-speaker {
+  font-size: clamp(11px, 2.4vw, 24px);
+}
+
+.ql-cap-line {
+  font-size: clamp(16px, 2.2vw, 38px);
+  font-weight: 900;
+  line-height: 1.15;
+  color: #f4f7fb;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+}
+
+.ql-hud-root[data-format='9x16'] .ql-cap-line {
+  font-size: clamp(18px, 4.6vw, 52px);
+}
+
+.ql-cap-word {
+  display: inline-block;
+  margin: 0 0.08em;
+  transition: transform 0.08s ease;
+}
+
+.ql-cap-word.is-active {
+  transform: scale(1.1);
+}
+
+/* Shorts Related Video Funnel CTA */
+.ql-cta-card {
+  position: absolute;
+  left: 50%;
+  bottom: 35%;
+  transform: translateX(-50%);
+  width: 78%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 18px 20px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(30, 64, 175, 0.94), rgba(255, 46, 99, 0.92));
+  border: 4px solid #ffffff;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+.ql-cta-kicker {
+  font-size: clamp(11px, 2.4vw, 24px);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #fff2b2;
+}
+
+.ql-cta-main {
+  font-size: clamp(18px, 4.8vw, 50px);
+  font-weight: 900;
+  color: #ffffff;
+  margin-top: 4px;
+}
+
+.ql-cta-sub {
+  font-size: clamp(11px, 2.5vw, 25px);
+  font-weight: 700;
+  color: #e0f2fe;
+  margin-top: 4px;
+}
+
+/* Thumbnail Overlay */
+.ql-thumb-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 6% 6%;
+  background: linear-gradient(180deg, rgba(7, 11, 24, 0.45) 0%, rgba(7, 11, 24, 0.0) 40%, rgba(7, 11, 24, 0.72) 100%);
+}
+
+.ql-thumb-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(11, 16, 38, 0.85);
+  border: 3px solid var(--cyan);
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: clamp(16px, 2.6vw, 32px);
+  letter-spacing: 0.08em;
+}
+
+.ql-thumb-title {
+  align-self: center;
+  text-align: center;
+  font-size: clamp(36px, 9.2vw, 110px);
+  font-weight: 900;
+  line-height: 0.96;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  text-shadow: 0 8px 0 #1e40af, 0 18px 34px rgba(0, 0, 0, 0.85);
+  margin-top: auto;
+}
+
+.ql-hud-root[data-format='16x9'] .ql-thumb-title {
+  font-size: clamp(32px, 7.0vw, 88px);
+}
+
+.ql-thumb-sub {
+  align-self: center;
+  margin-top: 12px;
+  padding: 8px 20px;
+  border-radius: 999px;
+  background: var(--amber);
+  color: #0b1026;
+  font-weight: 900;
+  font-size: clamp(14px, 2.4vw, 30px);
+  letter-spacing: 0.1em;
+}

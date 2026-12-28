@@ -1,0 +1,33 @@
+{
+  "name": "quanta-labs-videos3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Quanta Labs — Original stylized 3D cartoon science animation studio and dual-format (9:16 Shorts to 16:9 Long-form) Three.js rendering engine.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "audit": "tsx scripts/run-governance-audit.ts",
+    "audio": "python3 scripts/generate-audio.py",
+    "audio:ep001": "python3 scripts/generate-audio.py --episode ep001",
+    "audio:ep002": "python3 scripts/generate-audio.py --episode ep002",
+    "previews": "tsx scripts/render-previews.ts",
+    "render:short": "tsx scripts/render-video.ts --episode ep001-short --format 9x16",
+    "render:long": "tsx scripts/render-video.ts --episode ep001-long --format 16x9",
+    "render:ep002-short": "tsx scripts/render-video.ts --episode ep002-short --format 9x16",
+    "render:ep002-long": "tsx scripts/render-video.ts --episode ep002-long --format 16x9",
+    "render:all": "npm run audit && npm run audio && npm run previews && npm run render:short && npm run render:long",
+    "test": "tsx scripts/verify-studio.ts"
+  },
+  "dependencies": {
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/three": "^0.172.0",
+    "playwright-core": "^1.50.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

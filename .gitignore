@@ -1,0 +1,11 @@
+node_modules/
+dist/
+output/*.mp4
+output/tmp/
+output/verify_frames/
+public/audio/tmp/
+public/audio/*.wav
+.DS_Store
+*.log
+__pycache__/
+*.pyc

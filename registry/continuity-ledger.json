@@ -1,0 +1,136 @@
+{
+  "universe": "Quanta Labs Animated Universe",
+  "season": 1,
+  "updatedAt": "2026-12-28T00:00:00Z",
+  "episodes": [
+    {
+      "id": "EP-001-SHORT",
+      "title": "What If Earth Had 10x Gravity?",
+      "format": "9x16",
+      "status": "production_ready",
+      "templateId": "TMPL-001",
+      "relatedVideoId": "EP-001-LONG",
+      "characters": ["CHAR-001", "CHAR-002", "CHAR-003"],
+      "environments": ["ENV-001", "ENV-002"],
+      "props": ["PROP-001", "PROP-002", "PROP-003", "PROP-004"],
+      "scientificTopic": "Surface gravity, effective weight, vertical jump scaling, G-LOC threshold",
+      "loreEvents": [
+        "Kip ignores BIT-9's warning light and cranks the Gravity Chamber to 10G.",
+        "Kip accidentally bumps the dial toward the Neutron Star preset, triggering the Episode 1 cliffhanger."
+      ]
+    },
+    {
+      "id": "EP-001-LONG",
+      "title": "Surviving 1G to a Neutron Star: The Gravity Mission",
+      "format": "16x9",
+      "status": "production_ready",
+      "templateId": "TMPL-002",
+      "predecessorShortId": "EP-001-SHORT",
+      "nextEpisodeTeaser": "EP-002",
+      "characters": ["CHAR-001", "CHAR-002", "CHAR-003"],
+      "environments": ["ENV-001", "ENV-002", "ENV-003"],
+      "props": ["PROP-001", "PROP-002", "PROP-003", "PROP-004", "PROP-005", "PROP-006"],
+      "scientificTopic": "G-force biomechanics, planetary gravity comparison, spacetime curvature, neutron star degeneracy collapse",
+      "loreEvents": [
+        "Dr. Nova deploys the Emergency Holo-Shield seconds after Kip hits the Neutron Star preset.",
+        "Team completes Experiment #001 in the Quanta Calibration Log.",
+        "Kip spots the Quantum Shrink Ray blinking on the back shelf, setting up Episode 2."
+      ]
+    },
+    {
+      "id": "EP-002-SHORT",
+      "title": "What If You Shrunk to the Size of an Atom?",
+      "format": "9x16",
+      "status": "production_ready",
+      "templateId": "TMPL-001",
+      "relatedVideoId": "EP-002-LONG",
+      "characters": ["CHAR-001", "CHAR-002", "CHAR-003"],
+      "environments": ["ENV-001", "ENV-003"],
+      "props": ["PROP-002", "PROP-006", "PROP-007", "PROP-008"],
+      "scientificTopic": "Red blood cell vs DNA scale, carbon atom empty space, stadium-vs-marble nucleus analogy, quantum tunneling",
+      "loreEvents": [
+        "Follow-up directly triggered by the blinking Shrink Ray teased at the end of EP-001-LONG.",
+        "Kip triggers the Quantum Shrink Ray, shrinks past a red blood cell and DNA helix into a carbon atom, and phases halfway through a quantum barrier."
+      ]
+    },
+    {
+      "id": "EP-002-LONG",
+      "title": "Inside One Atom: The Quantum Tunneling Rescue",
+      "format": "16x9",
+      "status": "production_ready",
+      "templateId": "TMPL-002",
+      "predecessorShortId": "EP-002-SHORT",
+      "nextEpisodeTeaser": "EP-003",
+      "characters": ["CHAR-001", "CHAR-002", "CHAR-003"],
+      "environments": ["ENV-001", "ENV-003"],
+      "props": ["PROP-002", "PROP-006", "PROP-007", "PROP-008"],
+      "scientificTopic": "Microscopic scale ladder, carbon atom nuclear ratio, electron probability clouds |psi(r)|^2, controlled quantum tunneling",
+      "loreEvents": [
+        "Dr. Nova deploys a wave stabilizer to rescue Kip from the quantum energy barrier.",
+        "Team completes Experiment #002 in the Quanta archive and returns to full scale on Quanta Lab Deck.",
+        "BIT-9 detects an extreme spacetime anomaly setting up Episode 3: What If You Fell Into a Black Hole?"
+      ]
+    },
+    {
+      "id": "EP-003",
+      "title": "What If You Fell Into a Black Hole?",
+      "format": "paired_short_and_long",
+      "status": "planned",
+      "characters": ["CHAR-001", "CHAR-002", "CHAR-003"],
+      "environments": ["ENV-001", "ENV-002"],
+      "props": ["PROP-002", "PROP-004"],
+      "scientificTopic": "Event horizon, Schwarzschild radius, tidal spaghettification, gravitational time dilation",
+      "loreEvents": [
+        "Follow-up triggered by the spacetime anomaly detected at the end of EP-002-LONG."
+      ]
+    }
+  ],
+  "characterDevelopment": {
+    "CHAR-001": {
+      "appearanceCount": 4,
+      "developmentNotes": [
+        "Establishes Mission Commander authority and calm emergency response in EP-001.",
+        "Executes a real-time quantum tunneling rescue via wavefunction phase sync and logs Experiment #002 in EP-002."
+      ]
+    },
+    "CHAR-002": {
+      "appearanceCount": 4,
+      "developmentNotes": [
+        "Learns (briefly) not to twist red dials past 10G without checking BIT-9's visor color.",
+        "Fires the Quantum Shrink Ray impulsively in EP-002 and experiences quantum barrier tunneling firsthand."
+      ]
+    },
+    "CHAR-003": {
+      "appearanceCount": 4,
+      "developmentNotes": [
+        "Establishes dry probability callouts and seamless hologram arena projection.",
+        "Tracks nanometer-to-femtometer scale telemetry in EP-002 and flags the Episode 3 black hole spacetime anomaly."
+      ]
+    }
+  },
+  "environmentUsage": {
+    "ENV-001": ["EP-001-SHORT", "EP-001-LONG", "EP-002-SHORT", "EP-002-LONG", "EP-003"],
+    "ENV-002": ["EP-001-SHORT", "EP-001-LONG", "EP-003"],
+    "ENV-003": ["EP-001-LONG", "EP-002-SHORT", "EP-002-LONG"]
+  },
+  "approvedArtisticDecisions": [
+    {
+      "id": "DEC-001",
+      "date": "2026-12-28",
+      "authority": "MASTER_SUPREME",
+      "summary": "Adopted proprietary 'Bevel-Vinyl Toy-Cinematic' style using rounded/chamfered geometry, satin vinyl + anodized metal + controlled ACES bloom."
+    },
+    {
+      "id": "DEC-002",
+      "date": "2026-12-28",
+      "authority": "MASTER_SUPREME",
+      "summary": "Locked permanent trio cast (Dr. Nova Vance, Kip Spark, BIT-9) and serialized Shorts-to-Long US English adventure format aligned with 2027 trends."
+    },
+    {
+      "id": "DEC-003",
+      "date": "2026-12-28",
+      "authority": "MASTER_SUPREME",
+      "summary": "Autonomous v1.1.0 approval: cleared EP-001 Short re-render quality gate, greenlit paired EP-002-SHORT / EP-002-LONG production, and approved PROP-007 (Quantum Shrink Ray) and PROP-008 (DNA Double Helix & Red Blood Cell Scale Ring)."
+    }
+  ]
+}
