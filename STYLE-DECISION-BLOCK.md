@@ -22,3 +22,9 @@ Our v1 block cast (cast/block-style/*-block.webp) is polished toy-cartoon: round
 
 Why: instant genre recognition in frame 1 (what the winners have), easier consistency for Agent 11 (simple shapes drift less), and a look that is still ours — a viewer should say "that's Milo", not "that's a Roblox avatar".
 Production note for episode 2: adopt the winners' pacing inside our format — rule in line 1, faster cuts, word captions already done; keep our 50s template but cut scenes into shorter beats.
+
+## Enforcement Addendum (2026-12-29 — Episode 1 v1 Rejection)
+Episode 1 v1 was **NOT APPROVED** by Muse because Milo drifted toward a rounded Pixar-like 3D look instead of strict Block Level 2 geometry. From Episode 1 v2 onward:
+- **Mandatory prompt style lock (verbatim in every generation):** *"Strict Block Level 2 stylized blocky toy figure: square cube head with flat vertical sides and crisp beveled corners, flat-sided rectangular torso, rectangular blocky arms and legs, chunky simple block hands, flat matte signature colors, original expressive face. NOT rounded, NOT Pixar, NOT Disney, NOT realistic proportions."*
+- **Side-by-side gate check:** Compare every generated frame against `cast/block-v2/milo-block-v2-white-blue-eyes.webp` (and `maya/mr-brooks/rosa-block-v2.webp`). **Rounded head/body = FATAL STYLE DRIFT → immediate reject, count the redo, regenerate that scene only.**
+

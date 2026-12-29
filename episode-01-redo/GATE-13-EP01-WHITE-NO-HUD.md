@@ -36,3 +36,12 @@
 
 ## Verdict
 **PASS (`10/10` / `16/16` rules satisfied) ✅** — Cleared to advance to **Gate 10 (Agent 10 Master Chief)** for final quality scoring (including honest grading of 2.5D motion vs. 30fps lip-sync).
+
+---
+
+## Post-Audit Correction (2026-12-29 — Muse & Agent 14)
+**v1 VERDICT VOIDED → `15/16` — NOT 10/10 (REJECTED ❌).**
+- **Rule 4 (Block look, instant genre)** downgraded from `PASS` → **`FAIL (FATAL STYLE DRIFT)`**: rendered frames drifted to rounded Pixar-like 3D proportions instead of strict Block Level 2 (square cube head with flat sides, rectangular torso/arms/legs, block hands, matte flat colors).
+- All other 15 rules remain verified (voice `0.000s`, `209.6 wpm`, `0.218s` max pause, `1.33s` avg cuts, zero HUD, Whisper verbatim match, no gibberish text).
+- Exact v2 fix list: (1) regenerate with explicit strict Block Level 2 style lock + `cast/block-v2/milo-block-v2-white-blue-eyes.webp`; (2) side-by-side reject any rounded/Pixar drift; (3) bump karaoke captions to `74pt` for stronger muted mobile readability; (4) widen hook/closing headroom so phone & curls never clip.
+

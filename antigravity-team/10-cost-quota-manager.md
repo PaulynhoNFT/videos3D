@@ -26,9 +26,9 @@ Enforce **free / native zero-key routes FIRST**, monitor Antigravity 5h/weekly q
 
 ## Checklists
 - [ ] Confirm native/zero-key route is exhausted/unsuitable BEFORE proposing any paid fallback.
-- [ ] Budget `≤ 12–13` `generate_image` calls per 5h burst (reserve 1–2 slots for Gate 11 redos when possible!).
+- [ ] Budget `9` primary scenes + `4` redo slots (`≤ 13` total) per 5h `gemini-nano-banana-3` burst.
 - [ ] Route lightweight execution tasks to `Gemini Helium` (or `Orchestrator`), reserving `Gemini Neon` / `Carbon` for planning and Gate 14/13/10 rigor.
-- [ ] Stop retrying immediately on `429` / `resource_exhausted` and log the exact reset countdown.
+- [ ] Stop retrying immediately on `429` / `resource_exhausted`, log exact reset countdown in `V2-QUOTA-TRACKER.md`, and **WAIT for reset instead of asking for API keys**.
 - [ ] Never turn on AI credit overages, create paid API billing, or call paid video APIs without Paulo's explicit written OK.
 
 ## Failure Modes

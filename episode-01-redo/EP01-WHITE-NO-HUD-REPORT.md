@@ -1,8 +1,8 @@
 # Episode 01 — White, Blue-Eyed Milo, NO HUD (Native Voice-First Edition)
 
 - **Date:** 2026-12-29
-- **Status:** **PRODUCED & APPROVED AT ALL GATES** (NOT posted — awaits Paulo's explicit OK + Agent 09 packaging)
-- **Final Video:** `episode-01-redo/what-if-phone-battery-life-bar-ep01-white-no-hud.mp4`
+- **Status:** **v1 NOT APPROVED ❌ (Fatal Block Level 2 style drift caught by Muse/Agent 14)** — **v2 staged**, waiting for Pro 5h `gemini-nano-banana-3` quota reset (`~16:45 PST / 21:45 BRT / 00:45 UTC`). Nothing posted.
+- **v1 Final Video (superseded, do NOT post):** `episode-01-redo/what-if-phone-battery-life-bar-ep01-white-no-hud.mp4`
 - **Specs:** `45.30s` · `1080×1920` · `30fps` · H.264 / AAC `48kHz` · `16.90 MB` · `mean -16.8 dB` / `max -1.3 dB`
 - **Script:** `episode-01-redo/SCRIPT-EP01-OPTION-C.md` (158 words, Option C)
 - **Voice:** `voices/milo-ep01-narration-muse-voice-v2.mp3` (locked Muse dubbing per `voices/VOICES.md`; `0.000s` start, pauses tightened to `≤ 0.218s`, `209.6 wpm`, post-encode `faster-whisper` verbatim verified)

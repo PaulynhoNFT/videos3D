@@ -81,3 +81,12 @@ Operational Antigravity team (12 specialists mapping directly to `agents/AGENT-0
 ## Locked Official Voices (`voices/`, Paulo 2026-12-29)
 Muse dubbing is the official series voice (`voices/VOICES.md`): Milo (`voices/milo-ep01-narration-muse-voice-v2.mp3`), Maya, Mr. Brooks, and Rosa. Production is **voice-first** — no TTS and no API key needed for voice.
 
+## Native Antigravity Installation & Overriding Rules (`LEIA-TUDO.md`, 2026-12-29)
+- **Read first:** [`LEIA-TUDO.md`](LEIA-TUDO.md) (overrides any older doc on conflict).
+- **Always-on workspace rule:** [`AGENTS.md`](AGENTS.md)
+- **26 native custom subagents:** `.agents/agents/` (`squad-01…14` + `agy-01…12`)
+- **3 native workspace skills:** `.agents/skills/` (`us-viral-episode-pipeline`, `block-level-2-consistency-gate`, `gate-14-origin-audit`)
+- **Muse custom skills archive:** `muse-skills/` (preserved intact from the 102-file doc pack)
+- **Ep1 status:** v1 **NOT APPROVED ❌** (fatal rounded/Pixar style drift); v2 staged (`episode-01-redo/GATE-14-PLAN-EP01-V2-BLOCK2.md`, `V2-QUOTA-TRACKER.md`, `edit/build_ep01_v2_block2.py`) waiting for Pro 5h quota reset. Loop: `14 → prod → 11 → 14 → 13 → 10 → Muse (YES/NO) → Paulo`.
+
+

@@ -44,10 +44,11 @@ Visual style: **Block Level 2** (`STYLE-DECISION-BLOCK.md`) — cube-rounded hea
 | **Git / GitHub** | `git 2.56.1`, `gh 2.103.3` (`PaulynhoNFT`); **`git-lfs` NOT installed**; LFS quota `UNVERIFIED` | Depends on local machine | **NO** (connected plugin) | Live VM check (2026-12-29) |
 
 ## 5. Current Project State (2026-12-29)
-- Repo replaced with `us-viral-squad-2027-antigravity.zip` at commit `82a8317a50014fefcce5ca5e98078450a2767471`.
-- Official Muse voices extracted into `voices/` + canonical Option C script at `episode-01-redo/SCRIPT-EP01-OPTION-C.md`.
-- **Episode 1 ("What if your phone battery was your life bar?")** is in **voice-first native production** using white, blue-eyed Milo, NO HUD, 13 native keyframes (5h quota hit at image #14), Muse narration tightened to ≤0.24s pauses (~45s, ~208 wpm), Whisper-aligned ASS karaoke captions, and full Gates `14 → 11 → 14 → 13 → 10`.
-- **API key status:** **NOT needed and NOT requested** (voice is Muse dubbing; visuals use native `generate_image` first; paid API video is only a last-resort fallback if Paulo chooses it).
+- **Doc & Ref packs merged:** `LEIA-TUDO.md` (overrides older docs) + full `cast/` pack (incl. JSON sidecars) + Muse official voices (`voices/VOICES.md`) + `muse-skills/` archive.
+- **Native Antigravity installation:** Root `AGENTS.md`, **26 native subagents** (`.agents/agents/squad-01..14` + `agy-01..12`), **3 live skills** (`.agents/skills/`).
+- **Episode 1 v1:** **NOT APPROVED ❌** (Muse caught rounded Pixar-like 3D style drift; Gates 11/13/10 formally voided).
+- **Episode 1 v2:** **STAGED** (`episode-01-redo/GATE-14-PLAN-EP01-V2-BLOCK2.md`, `V2-QUOTA-TRACKER.md`, `edit/build_ep01_v2_block2.py` with `74pt` captions), waiting for Pro 5h `gemini-nano-banana-3` quota reset (`~16:45 PST / 21:45 BRT / 00:45 UTC`; `9` primary + `4` redo slots = `13`).
+- **API key status:** **NO API keys, NO spend, NO posting without Paulo.** Wait for quota reset instead of demanding keys. Loop: `14 → prod → 11 → 14 → 13 → 10 → Muse (YES/NO) → Paulo`.
 
 ## 6. Key Repo File Map
 - `README.md`, `ANTIGRAVITY-HANDOFF.md`, `RULES-US.md`, `CAST-LOCK.md`, `MILO-LOCK.md`, `STYLE-DECISION-BLOCK.md`

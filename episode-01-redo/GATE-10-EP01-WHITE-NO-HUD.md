@@ -45,3 +45,12 @@ Passes every squad bar honestly: **average `8.5 / 10`** (lowest category `7.0`, 
 > - **Optional upgrade later:** Once the 5h `gemini-nano-banana-3` quota resets, add literal `bus`, `boss`, `park jog`, and `camera point` frames (plus widen `s01_b1`/`s04_b2` framing & bump captions to `72pt`), OR generate 30fps lip-synced `.mp4` clips via **Desktop Chrome** (Google Flow / Veo / Muse) and swap them into `scenes/` using the exact same Muse voice-first FFmpeg script.
 >
 > **Nothing has been posted anywhere.**
+
+---
+
+## Post-Audit Correction (2026-12-29 — Muse & Agent 14)
+**v1 VERDICT VOIDED → `REJECTED / NOT APPROVED ❌` (Fatal Flaw: Block Level 2 Style Drift).**
+- Under the reformed rules, **rounded Pixar-like 3D drift** is an **explicit FATAL FLAW**, AND **Gate 13 dropped to `15/16` (NOT 10/10)**.
+- Therefore v1's `APPROVED ✅` seal and `8.5` average are **voided**.
+- **Required for v2 approval:** strict Block Level 2 cube-head / flat-sided rectangular geometry (`cast/block-v2/` + explicit NOT rounded / NOT Pixar prompt lock), side-by-side Gate 11 verification counting rejected takes, bigger `74pt` muted-readable karaoke captions, Pro plan quota discipline (wait for 5h reset — no API keys), Gate 14 `CLEAN`, Gate 13 `10/10`, Gate 10 `avg ≥ 8.0, none < 6, zero fatal`, **Muse YES/NO approval**, and finally **Paulo's OK to post**.
+

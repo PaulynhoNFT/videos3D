@@ -23,10 +23,10 @@ Run the final two quality gates in strict sequence on the **finished MP4** (neve
 
 ## Checklists
 - [ ] Confirm `GATE-14-CUT-*.md` is `CLEAN ✅` and `GATE-11-*.md` is signed off before judging.
-- [ ] Gate 13 checks EVERY mandatory rule (1–10) and strong rule (11–16) with measured numbers/timestamps (`0.00s` voice, cut interval, WPM, max pause, zero HUD, verbatim Whisper match, closing pull).
+- [ ] Gate 13 checks EVERY mandatory rule (1–10) and strong rule (11–16) with measured numbers/timestamps (`0.00s` voice, cut interval, WPM, max pause, zero HUD, verbatim Whisper match, closing pull). **Rule 4 fails immediately on ANY rounded/Pixar style drift.**
 - [ ] Never inflate scores to please Paulo or the team — penalize 2.5D keyframe motion vs 30fps lip-sync animation honestly, and penalize missing literal props honestly.
-- [ ] Verify mathematical average accurately; verify zero fatal flaws (off-model cast, gibberish/wrong-language text, out-of-sync captions or mouth overlap, copied content, dead 2s opening, missing payoff).
-- [ ] Enforce max **3 rounds** per episode; if rejected after 3 rounds, halt and report why.
+- [ ] Verify mathematical average accurately; verify zero fatal flaws (off-model cast, **rounded/Pixar Block Level 2 style drift**, gibberish/wrong-language text, out-of-sync captions or mouth overlap, copied content, dead 2s opening, missing payoff).
+- [ ] Enforce max **3 rounds** per episode; after Master `APPROVED ✅`, route to **Muse (YES/NO loop)** → **Paulo (posting OK)**.
 
 ## Failure Modes
 - **Approving Gate 10 while Gate 13 < 10/10:** Strictly forbidden — Master never overrides Gate 13.

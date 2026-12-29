@@ -32,3 +32,13 @@
 
 ## Final Sign-Off
 **Milo on-model in 13/13 generated keyframes.** Cleared to proceed to voice-first FFmpeg assembly using ONLY these 13 approved white, blue-eyed Block Level 2 frames. (Optional future polish after 5h quota resets: generate literal bus/boss/park-jog/camera-point frames.)
+
+---
+
+## Post-Audit Correction (2026-12-29 — Muse & Agent 14)
+**v1 SIGN-OFF VOIDED ❌ — FATAL STYLE DRIFT.**
+Muse checked the rendered frames directly and caught what Agent 11 missed: Milo drifted toward a **rounded Pixar-like 3D style** instead of strict **Block Level 2 geometry** (square cube head with flat sides, rectangular torso/arms/legs, chunky block hands, matte flat signature colors — `cast/block-v2/` + `STYLE-DECISION-BLOCK.md`).
+- White skin, blue eyes, curls, hoodie, backpack, and zero HUD were all correct.
+- **Root cause:** Prompt checked identity items (skin/eyes/outfit) without hard-rejecting rounded Pixar-like proportions during side-by-side comparison.
+- **New permanent rule:** Style drift away from Block Level 2 (rounded/Pixar 3D) is now an **explicit FATAL FLAW**. Agent 11 rejects and counts every rounded take before editing.
+

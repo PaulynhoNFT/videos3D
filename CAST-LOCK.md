@@ -8,13 +8,13 @@ Height order (locked): Mr. Brooks tallest/broadest > Milo ≈ Maya (Milo slightl
 ---
 
 ## 1. MILO — hero (full sheet: MILO-LOCK.md)
-Reference: `cast/milo-reference.png`
-24, average slightly soft build, white light skin, short dark tight curls, thick eyebrows, big blue eyes, light chin stubble. Teal hoodie, white tee at neck, dark blue jeans, white sneakers, orange backpack, plain black phone.
-Voice lock: **LOCKED (Muse dubbing, Paulo 2026-12-29)** — `voices/milo-ep01-narration-muse-voice-v2.mp3` (see `voices/VOICES.md`). Young American English male, energetic, ~194 wpm.
+Reference: `cast/block-v2/milo-block-v2-white-blue-eyes.webp` *(ONLY valid Milo reference; supersedes `cast/milo-reference.png`, `pilot/hero-milo.png`, and tan `milo-block-v2.webp`)*
+24, average young-adult build in **strict Block Level 2 cube/rectangular geometry** (NOT rounded, NOT soft organic), white light skin, short dark tight curls sculpted as solid piece, thick eyebrows, big bright blue eyes, light chin stubble. Teal hoodie, white tee at neck, dark blue jeans, white square-toe sneakers, orange backpack, plain black phone. *(Note from 2026-12-29 Agent 14 audit: `cast/block-v2/milo-block-v2-white-blue-eyes.webp` itself renders softly rounded relative to `maya-block-v2.webp`; flagged to Muse/Paulo for cube-locked Milo reference update.)*
+Voice lock: **LOCKED (Muse dubbing, Paulo 2026-12-29)** — `voices/milo-ep01-narration-muse-voice-v2.mp3` (see `voices/VOICES.md`). Young American English male, energetic, ~191 wpm raw / ~209 wpm tightened.
 Prompt block: see MILO-LOCK.md.
 
 ## 2. MAYA — best friend / roommate, the voice of reason
-Reference: `cast/maya-reference.webp` (turnaround sheet)
+Reference: `cast/block-v2/maya-block-v2.webp` *(active Block Level 2 ref; legacy turnaround: `cast/maya-reference.webp`)*
 | Item | Locked |
 |---|---|
 | Age / build | 25, slim build, same proportions always. Never heavier, never taller |
@@ -27,7 +27,7 @@ Voice lock: **LOCKED (Muse dubbing, Paulo 2026-12-29)** — `voices/maya-voice-s
 Prompt block: "the exact same Maya from the reference image, identical in every detail: 25, slim build, light skin, long straight black hair in a high ponytail with purple tie, big dark brown eyes, silver hoop earrings, mustard yellow knit sweater, black leggings, purple sneakers. Do not change her weight, body shape, skin color, hair style or color, face, age, or outfit colors."
 
 ## 3. MR. BROOKS — the boss, authority figure
-Reference: `cast/mr-brooks-reference.webp`
+Reference: `cast/block-v2/mr-brooks-block-v2.webp` *(active Block Level 2 ref; legacy turnaround: `cast/mr-brooks-reference.webp`)*
 | Item | Locked |
 |---|---|
 | Age / build | 52, heavier broad build, tallest of the cast. Never slim, never muscular-athlete |
@@ -38,10 +38,10 @@ Reference: `cast/mr-brooks-reference.webp`
 | Accessories | None. No glasses, no watch, no jewelry |
 Voice lock: **LOCKED (Muse dubbing, Paulo 2026-12-29)** — `voices/mr-brooks-voice-sample.mp3` (see `voices/VOICES.md`). Deep American English male, professional boss.
 Prompt block: "the exact same Mr. Brooks from the reference image, identical in every detail: 52, heavier broad build, deep brown skin, completely bald, short trimmed gray beard, thick eyebrows, navy blue suit jacket, white dress shirt, burgundy red tie, charcoal gray trousers, black dress shoes. Do not change his weight, body shape, skin color, bald head, beard color, face, age, or outfit colors."
-Style note: his reference renders slightly more realistic than the others — in scenes he must match the polished 3D cartoon style of Milo, same proportions as reference.
+Style note: **strict Block Level 2** cube/rectangular geometry (flat-sided square jaw, boxy rectangular suit shoulders/arms/legs, chunky simple block hands, flat matte colors) — NOT rounded, NOT Pixar, NOT realistic anatomy.
 
 ## 4. ROSA — Milo's mom, warm chaos
-Reference: `cast/rosa-reference.webp`
+Reference: `cast/block-v2/rosa-block-v2.webp` *(active Block Level 2 ref; legacy turnaround: `cast/rosa-reference.webp`)*
 | Item | Locked |
 |---|---|
 | Age / build | 55, shorter rounder build, shortest of the cast. Never slim, never taller |

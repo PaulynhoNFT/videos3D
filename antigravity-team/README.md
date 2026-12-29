@@ -48,4 +48,5 @@ flowchart LR
 ```
 
 - **Hard Gate Rule:** Zero gates may be skipped. `10 Cost & Quota Manager` and `02 Platform Expert` advise across all stages.
-- **No Posting / No Spend:** Neither `12 Packaging` nor any other agent may post content, modify accounts, or trigger paid APIs without Paulo's explicit approval.
+- **Native Antigravity Installation (2026-12-29):** All 14 squad charters (`squad-01..14`) + all 12 specialists (`agy-01..12`) are installed natively in `.agents/agents/` (`26` total), governed by root [`AGENTS.md`](../AGENTS.md) and **3 live skills** in `.agents/skills/` (`us-viral-episode-pipeline`, `block-level-2-consistency-gate`, `gate-14-origin-audit`).
+- **Loop & Authority:** `14 → prod → 11 (Block L2 fatal style drift check) → 14 → 13 (10/10) → 10 (avg ≥8, none <6, zero fatal) → Muse (YES/NO loop) → Paulo (posting/spending)`. Zero API keys; zero posting without Paulo.

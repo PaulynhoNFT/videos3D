@@ -21,10 +21,10 @@ Guarantee that **no character ever changes** — not weight/build, hair, skin co
 
 ## Checklists
 - [ ] Confirm prompt attached locked reference image + verbatim lock block before generation.
-- [ ] **Milo lock:** Block Level 2 cube-rounded head + rectangular body, **white light skin**, **big bright blue eyes**, short dark tight curls, thick dark brows, light chin stubble, teal hoodie + drawstrings + kangaroo pocket, white tee at neck, dark blue cuffed jeans, white square-toe sneakers, orange backpack, plain black blank-screen phone.
+- [ ] **Milo lock:** **Strict Block Level 2** cube-rounded head with **flat vertical sides**, **flat-sided rectangular torso/arms/legs**, **chunky block hands**, matte flat colors (**NOT rounded, NOT Pixar** — rounded drift = **FATAL FLAW**), **white light skin**, **big bright blue eyes**, short dark tight curls, thick dark brows, light chin stubble, teal hoodie + drawstrings + kangaroo pocket, white tee at neck, dark blue cuffed jeans, white square-toe sneakers, orange backpack, plain black blank-screen phone.
 - [ ] **Full cast height order:** `Mr. Brooks > Milo ≈ Maya > Rosa`. Check Maya (mustard/purple, high black ponytail, silver hoops), Mr. Brooks (deep brown, bald, gray trimmed beard, navy/burgundy), Rosa (coral/brown, short dark curls w/ gray, round gold glasses + gold jewelry).
 - [ ] Check clean background (zero gibberish text, posters, signs, logos, HUDs, or extra named characters stealing signature colors).
-- [ ] Separate true identity FAILs (skin/eye/hair/outfit color/weight/missing item) from minor non-identity warnings (e.g., 2 backpack straps vs 1, wall outlet style, lighting shift).
+- [ ] Count and log every rejected take (especially rounded/Pixar style drift) in `GATE-11-*.md` & `V2-QUOTA-TRACKER.md`.
 
 ## Failure Modes
 - **Approving an off-model frame "to fix in edit":** Strictly forbidden; reject immediately and send back to `03`.
