@@ -1,0 +1,47 @@
+=== Whisper Verification: Muse Episode 1 Option C Narration ===
+Source MP3: voices/milo-ep01-narration-muse-voice-v2.mp3
+Model: faster-whisper base.en (CPU int8)
+Raw duration: 49.632s | Leading silence trimmed: 0.052s | Trimmed duration: 49.532s
+Post-trim leading silence: 0.000s
+Max internal pause (>=0.15s): 0.608s (20 pauses detected)
+Script words: 158 | Whisper words: 152 | Measured WPM: 191.4
+Sequence similarity: 91.0% | Exact token matches: 141/158
+
+--- Canonical Script (SCRIPT-EP01-OPTION-C.md) ---
+What if your phone battery was your life bar? This morning I woke up at one hundred percent, feeling unstoppable. Then I checked my messages. Ninety seven. I ran for the bus, and every step drained me faster. Eighty two. At work, my boss asked for one more report, and I felt my energy drop to sixty. By lunch I was at thirty five, moving in slow motion while everyone else sprinted past me. I found a charger, but the cable was too short, so I had to stand in the corner like a punished robot. Twenty percent. My hands started shaking. Ten percent. The screen of my life went dark at the edges. Then I remembered airplane mode. I switched it on, everything froze, and my battery stopped draining. I survived the day, barely, with one percent left in my chest. But tomorrow morning, do I charge first, or do I live first? What would you do?
+
+--- Raw Whisper Transcript ---
+What if your phone battery was your life bar? This morning I woke up at 100% feeling unstoppable. Then I checked my messages, 97. I ran for the buzz and every step drained me faster, 82. At work, my boss asked for one more report and I felt my energy drop to 60. By lunch, I was at 35, moving in slow motion while everyone else sprinted past me. I found a charger, but the cable was too short, so I had to stand in the corner like a punished robot. 20%. My hands started shaking. 10%. The screen of my life went dark at the edges. Then I remembered airplane mode. I switched it on, everything froze and my battery stopped draining. I survived the day barely with 1% left in my chest. But tomorrow morning, do I charge first or do I live first? What would you do?
+
+--- Diff (canonical -> whisper) ---
+  [replace] script='one hundred percent,'  vs  whisper='100 %'
+  [replace] script='Ninety seven.'  vs  whisper='97.'
+  [replace] script='bus,'  vs  whisper='buzz'
+  [replace] script='Eighty two.'  vs  whisper='82.'
+  [replace] script='sixty.'  vs  whisper='60.'
+  [replace] script='thirty five,'  vs  whisper='35,'
+  [replace] script='Twenty percent.'  vs  whisper='20%.'
+  [replace] script='Ten percent.'  vs  whisper='10%.'
+  [replace] script='one percent'  vs  whisper='1 %'
+
+--- Internal pauses (>=0.15s) ---
+  2.54s - 3.09s (0.54s)
+  6.09s - 6.63s (0.54s)
+  8.60s - 9.13s (0.53s)
+  11.83s - 12.02s (0.19s)
+  12.47s - 13.05s (0.59s)
+  17.49s - 18.05s (0.56s)
+  21.29s - 21.58s (0.29s)
+  22.94s - 23.55s (0.61s)
+  24.58s - 24.85s (0.28s)
+  28.55s - 29.06s (0.51s)
+  29.82s - 30.24s (0.42s)
+  31.28s - 31.73s (0.45s)
+  32.37s - 32.74s (0.37s)
+  34.80s - 35.25s (0.45s)
+  36.83s - 37.26s (0.43s)
+  39.25s - 39.52s (0.27s)
+  40.71s - 41.21s (0.51s)
+  44.49s - 44.98s (0.49s)
+  45.11s - 45.31s (0.20s)
+  48.43s - 48.86s (0.42s)

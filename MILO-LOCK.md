@@ -1,7 +1,8 @@
 # MILO — Character Lock Sheet (never changes)
 
 Owner: Agent 11, Character Consistency Guardian (appointed by Paulo, 2026-12-29).
-Locked reference image: `pilot/hero-milo.png`. Every scene generation attaches this reference and uses the prompt block below verbatim.
+Locked reference image: `cast/block-v2/milo-block-v2-white-blue-eyes.webp` (Paulo's order 2026-12-29: white light skin, big blue eyes, Block Level 2; supersedes `pilot/hero-milo.png`).
+Locked voice: `voices/milo-ep01-narration-muse-voice-v2.mp3` (Muse dubbing, official series voice per `voices/VOICES.md`). Every scene/edit attaches this reference and uses the prompt block below verbatim.
 
 | Item | Locked — exactly this, every scene, every episode |
 |---|---|

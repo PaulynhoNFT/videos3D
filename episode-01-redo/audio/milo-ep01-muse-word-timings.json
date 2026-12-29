@@ -1,0 +1,1982 @@
+{
+  "source_mp3": "voices/milo-ep01-narration-muse-voice-v2.mp3",
+  "trimmed_wav": "episode-01-redo/audio/milo-ep01-muse-trimmed.wav",
+  "raw_duration_s": 49.632,
+  "leading_trim_s": 0.052,
+  "trimmed_duration_s": 49.532,
+  "post_trim_leading_silence_s": 0.0,
+  "internal_pauses_ge_015s": [
+    {
+      "start": 2.543,
+      "end": 3.087,
+      "duration": 0.543
+    },
+    {
+      "start": 6.091,
+      "end": 6.63,
+      "duration": 0.539
+    },
+    {
+      "start": 8.603,
+      "end": 9.131,
+      "duration": 0.528
+    },
+    {
+      "start": 11.834,
+      "end": 12.023,
+      "duration": 0.189
+    },
+    {
+      "start": 12.468,
+      "end": 13.055,
+      "duration": 0.587
+    },
+    {
+      "start": 17.486,
+      "end": 18.047,
+      "duration": 0.561
+    },
+    {
+      "start": 21.288,
+      "end": 21.576,
+      "duration": 0.288
+    },
+    {
+      "start": 22.938,
+      "end": 23.546,
+      "duration": 0.608
+    },
+    {
+      "start": 24.576,
+      "end": 24.853,
+      "duration": 0.276
+    },
+    {
+      "start": 28.552,
+      "end": 29.064,
+      "duration": 0.513
+    },
+    {
+      "start": 29.822,
+      "end": 30.24,
+      "duration": 0.418
+    },
+    {
+      "start": 31.279,
+      "end": 31.726,
+      "duration": 0.447
+    },
+    {
+      "start": 32.366,
+      "end": 32.74,
+      "duration": 0.374
+    },
+    {
+      "start": 34.8,
+      "end": 35.251,
+      "duration": 0.452
+    },
+    {
+      "start": 36.829,
+      "end": 37.258,
+      "duration": 0.43
+    },
+    {
+      "start": 39.249,
+      "end": 39.52,
+      "duration": 0.271
+    },
+    {
+      "start": 40.706,
+      "end": 41.212,
+      "duration": 0.506
+    },
+    {
+      "start": 44.493,
+      "end": 44.981,
+      "duration": 0.488
+    },
+    {
+      "start": 45.113,
+      "end": 45.311,
+      "duration": 0.198
+    },
+    {
+      "start": 48.433,
+      "end": 48.856,
+      "duration": 0.423
+    }
+  ],
+  "max_internal_silence_s": 0.608,
+  "script_word_count": 158,
+  "whisper_word_count": 152,
+  "measured_wpm": 191.4,
+  "sequence_similarity": 0.9097,
+  "exact_word_matches": 141,
+  "canonical_script": "What if your phone battery was your life bar? This morning I woke up at one hundred percent, feeling unstoppable. Then I checked my messages. Ninety seven. I ran for the bus, and every step drained me faster. Eighty two. At work, my boss asked for one more report, and I felt my energy drop to sixty. By lunch I was at thirty five, moving in slow motion while everyone else sprinted past me. I found a charger, but the cable was too short, so I had to stand in the corner like a punished robot. Twenty percent. My hands started shaking. Ten percent. The screen of my life went dark at the edges. Then I remembered airplane mode. I switched it on, everything froze, and my battery stopped draining. I survived the day, barely, with one percent left in my chest. But tomorrow morning, do I charge first, or do I live first? What would you do?",
+  "raw_whisper_transcript": "What if your phone battery was your life bar? This morning I woke up at 100% feeling unstoppable. Then I checked my messages, 97. I ran for the buzz and every step drained me faster, 82. At work, my boss asked for one more report and I felt my energy drop to 60. By lunch, I was at 35, moving in slow motion while everyone else sprinted past me. I found a charger, but the cable was too short, so I had to stand in the corner like a punished robot. 20%. My hands started shaking. 10%. The screen of my life went dark at the edges. Then I remembered airplane mode. I switched it on, everything froze and my battery stopped draining. I survived the day barely with 1% left in my chest. But tomorrow morning, do I charge first or do I live first? What would you do?",
+  "whisper_words": [
+    {
+      "word": "What",
+      "start": 0.0,
+      "end": 0.16,
+      "prob": 0.742
+    },
+    {
+      "word": "if",
+      "start": 0.16,
+      "end": 0.28,
+      "prob": 0.997
+    },
+    {
+      "word": "your",
+      "start": 0.28,
+      "end": 0.4,
+      "prob": 0.974
+    },
+    {
+      "word": "phone",
+      "start": 0.4,
+      "end": 0.7,
+      "prob": 0.981
+    },
+    {
+      "word": "battery",
+      "start": 0.7,
+      "end": 1.1,
+      "prob": 0.995
+    },
+    {
+      "word": "was",
+      "start": 1.1,
+      "end": 1.38,
+      "prob": 0.994
+    },
+    {
+      "word": "your",
+      "start": 1.38,
+      "end": 1.62,
+      "prob": 0.99
+    },
+    {
+      "word": "life",
+      "start": 1.62,
+      "end": 2.04,
+      "prob": 0.771
+    },
+    {
+      "word": "bar?",
+      "start": 2.04,
+      "end": 2.38,
+      "prob": 0.857
+    },
+    {
+      "word": "This",
+      "start": 2.96,
+      "end": 3.14,
+      "prob": 0.983
+    },
+    {
+      "word": "morning",
+      "start": 3.14,
+      "end": 3.32,
+      "prob": 1.0
+    },
+    {
+      "word": "I",
+      "start": 3.32,
+      "end": 3.52,
+      "prob": 0.757
+    },
+    {
+      "word": "woke",
+      "start": 3.52,
+      "end": 3.66,
+      "prob": 1.0
+    },
+    {
+      "word": "up",
+      "start": 3.66,
+      "end": 3.84,
+      "prob": 0.994
+    },
+    {
+      "word": "at",
+      "start": 3.84,
+      "end": 4.0,
+      "prob": 0.984
+    },
+    {
+      "word": "100",
+      "start": 4.0,
+      "end": 4.3,
+      "prob": 0.967
+    },
+    {
+      "word": "%",
+      "start": 4.3,
+      "end": 4.82,
+      "prob": 0.701
+    },
+    {
+      "word": "feeling",
+      "start": 4.82,
+      "end": 5.18,
+      "prob": 0.945
+    },
+    {
+      "word": "unstoppable.",
+      "start": 5.18,
+      "end": 5.78,
+      "prob": 0.972
+    },
+    {
+      "word": "Then",
+      "start": 6.6,
+      "end": 6.76,
+      "prob": 0.991
+    },
+    {
+      "word": "I",
+      "start": 6.76,
+      "end": 7.04,
+      "prob": 0.906
+    },
+    {
+      "word": "checked",
+      "start": 7.04,
+      "end": 7.18,
+      "prob": 0.997
+    },
+    {
+      "word": "my",
+      "start": 7.18,
+      "end": 7.34,
+      "prob": 0.988
+    },
+    {
+      "word": "messages,",
+      "start": 7.34,
+      "end": 7.66,
+      "prob": 0.997
+    },
+    {
+      "word": "97.",
+      "start": 8.14,
+      "end": 8.18,
+      "prob": 0.931
+    },
+    {
+      "word": "I",
+      "start": 9.14,
+      "end": 9.16,
+      "prob": 0.995
+    },
+    {
+      "word": "ran",
+      "start": 9.16,
+      "end": 9.3,
+      "prob": 0.998
+    },
+    {
+      "word": "for",
+      "start": 9.3,
+      "end": 9.46,
+      "prob": 0.998
+    },
+    {
+      "word": "the",
+      "start": 9.46,
+      "end": 9.56,
+      "prob": 0.981
+    },
+    {
+      "word": "buzz",
+      "start": 9.56,
+      "end": 9.78,
+      "prob": 0.86
+    },
+    {
+      "word": "and",
+      "start": 9.78,
+      "end": 10.1,
+      "prob": 0.815
+    },
+    {
+      "word": "every",
+      "start": 10.1,
+      "end": 10.48,
+      "prob": 0.982
+    },
+    {
+      "word": "step",
+      "start": 10.48,
+      "end": 10.8,
+      "prob": 0.998
+    },
+    {
+      "word": "drained",
+      "start": 10.8,
+      "end": 11.08,
+      "prob": 0.996
+    },
+    {
+      "word": "me",
+      "start": 11.08,
+      "end": 11.3,
+      "prob": 0.997
+    },
+    {
+      "word": "faster,",
+      "start": 11.3,
+      "end": 11.58,
+      "prob": 0.998
+    },
+    {
+      "word": "82.",
+      "start": 12.06,
+      "end": 12.12,
+      "prob": 0.996
+    },
+    {
+      "word": "At",
+      "start": 12.98,
+      "end": 13.1,
+      "prob": 0.998
+    },
+    {
+      "word": "work,",
+      "start": 13.1,
+      "end": 13.3,
+      "prob": 0.999
+    },
+    {
+      "word": "my",
+      "start": 13.56,
+      "end": 13.66,
+      "prob": 0.997
+    },
+    {
+      "word": "boss",
+      "start": 13.66,
+      "end": 13.86,
+      "prob": 0.993
+    },
+    {
+      "word": "asked",
+      "start": 13.86,
+      "end": 14.14,
+      "prob": 0.996
+    },
+    {
+      "word": "for",
+      "start": 14.14,
+      "end": 14.42,
+      "prob": 0.994
+    },
+    {
+      "word": "one",
+      "start": 14.42,
+      "end": 14.76,
+      "prob": 0.976
+    },
+    {
+      "word": "more",
+      "start": 14.76,
+      "end": 14.94,
+      "prob": 0.999
+    },
+    {
+      "word": "report",
+      "start": 14.94,
+      "end": 15.2,
+      "prob": 0.997
+    },
+    {
+      "word": "and",
+      "start": 15.2,
+      "end": 15.54,
+      "prob": 0.878
+    },
+    {
+      "word": "I",
+      "start": 15.54,
+      "end": 15.94,
+      "prob": 0.986
+    },
+    {
+      "word": "felt",
+      "start": 15.94,
+      "end": 16.04,
+      "prob": 0.971
+    },
+    {
+      "word": "my",
+      "start": 16.04,
+      "end": 16.2,
+      "prob": 0.995
+    },
+    {
+      "word": "energy",
+      "start": 16.2,
+      "end": 16.44,
+      "prob": 0.999
+    },
+    {
+      "word": "drop",
+      "start": 16.44,
+      "end": 16.72,
+      "prob": 0.588
+    },
+    {
+      "word": "to",
+      "start": 16.72,
+      "end": 16.9,
+      "prob": 0.989
+    },
+    {
+      "word": "60.",
+      "start": 16.9,
+      "end": 17.28,
+      "prob": 0.994
+    },
+    {
+      "word": "By",
+      "start": 17.88,
+      "end": 18.1,
+      "prob": 0.986
+    },
+    {
+      "word": "lunch,",
+      "start": 18.1,
+      "end": 18.34,
+      "prob": 0.935
+    },
+    {
+      "word": "I",
+      "start": 18.64,
+      "end": 18.68,
+      "prob": 0.999
+    },
+    {
+      "word": "was",
+      "start": 18.68,
+      "end": 18.78,
+      "prob": 0.999
+    },
+    {
+      "word": "at",
+      "start": 18.78,
+      "end": 18.9,
+      "prob": 0.981
+    },
+    {
+      "word": "35,",
+      "start": 18.9,
+      "end": 19.28,
+      "prob": 0.993
+    },
+    {
+      "word": "moving",
+      "start": 19.82,
+      "end": 20.04,
+      "prob": 0.998
+    },
+    {
+      "word": "in",
+      "start": 20.04,
+      "end": 20.2,
+      "prob": 0.995
+    },
+    {
+      "word": "slow",
+      "start": 20.2,
+      "end": 20.52,
+      "prob": 0.996
+    },
+    {
+      "word": "motion",
+      "start": 20.52,
+      "end": 20.9,
+      "prob": 0.966
+    },
+    {
+      "word": "while",
+      "start": 20.9,
+      "end": 21.2,
+      "prob": 0.969
+    },
+    {
+      "word": "everyone",
+      "start": 21.2,
+      "end": 21.74,
+      "prob": 0.997
+    },
+    {
+      "word": "else",
+      "start": 21.74,
+      "end": 21.98,
+      "prob": 0.995
+    },
+    {
+      "word": "sprinted",
+      "start": 21.98,
+      "end": 22.48,
+      "prob": 0.968
+    },
+    {
+      "word": "past",
+      "start": 22.48,
+      "end": 22.72,
+      "prob": 0.974
+    },
+    {
+      "word": "me.",
+      "start": 22.72,
+      "end": 22.94,
+      "prob": 0.999
+    },
+    {
+      "word": "I",
+      "start": 23.36,
+      "end": 23.58,
+      "prob": 0.999
+    },
+    {
+      "word": "found",
+      "start": 23.58,
+      "end": 23.7,
+      "prob": 0.999
+    },
+    {
+      "word": "a",
+      "start": 23.7,
+      "end": 23.8,
+      "prob": 0.994
+    },
+    {
+      "word": "charger,",
+      "start": 23.8,
+      "end": 24.04,
+      "prob": 0.998
+    },
+    {
+      "word": "but",
+      "start": 24.34,
+      "end": 24.46,
+      "prob": 0.999
+    },
+    {
+      "word": "the",
+      "start": 24.46,
+      "end": 24.88,
+      "prob": 0.996
+    },
+    {
+      "word": "cable",
+      "start": 24.88,
+      "end": 25.08,
+      "prob": 0.999
+    },
+    {
+      "word": "was",
+      "start": 25.08,
+      "end": 25.32,
+      "prob": 0.999
+    },
+    {
+      "word": "too",
+      "start": 25.32,
+      "end": 25.46,
+      "prob": 0.995
+    },
+    {
+      "word": "short,",
+      "start": 25.46,
+      "end": 25.7,
+      "prob": 1.0
+    },
+    {
+      "word": "so",
+      "start": 25.94,
+      "end": 26.02,
+      "prob": 0.996
+    },
+    {
+      "word": "I",
+      "start": 26.02,
+      "end": 26.34,
+      "prob": 0.993
+    },
+    {
+      "word": "had",
+      "start": 26.34,
+      "end": 26.4,
+      "prob": 0.997
+    },
+    {
+      "word": "to",
+      "start": 26.4,
+      "end": 26.52,
+      "prob": 0.999
+    },
+    {
+      "word": "stand",
+      "start": 26.52,
+      "end": 26.74,
+      "prob": 0.997
+    },
+    {
+      "word": "in",
+      "start": 26.74,
+      "end": 26.88,
+      "prob": 0.992
+    },
+    {
+      "word": "the",
+      "start": 26.88,
+      "end": 26.94,
+      "prob": 0.973
+    },
+    {
+      "word": "corner",
+      "start": 26.94,
+      "end": 27.18,
+      "prob": 0.999
+    },
+    {
+      "word": "like",
+      "start": 27.18,
+      "end": 27.48,
+      "prob": 0.984
+    },
+    {
+      "word": "a",
+      "start": 27.48,
+      "end": 27.6,
+      "prob": 0.997
+    },
+    {
+      "word": "punished",
+      "start": 27.6,
+      "end": 27.9,
+      "prob": 0.965
+    },
+    {
+      "word": "robot.",
+      "start": 27.9,
+      "end": 28.34,
+      "prob": 0.999
+    },
+    {
+      "word": "20%.",
+      "start": 29.1,
+      "end": 29.62,
+      "prob": 0.302
+    },
+    {
+      "word": "My",
+      "start": 30.0,
+      "end": 30.26,
+      "prob": 0.964
+    },
+    {
+      "word": "hands",
+      "start": 30.26,
+      "end": 30.44,
+      "prob": 0.476
+    },
+    {
+      "word": "started",
+      "start": 30.44,
+      "end": 30.68,
+      "prob": 0.973
+    },
+    {
+      "word": "shaking.",
+      "start": 30.68,
+      "end": 31.02,
+      "prob": 0.998
+    },
+    {
+      "word": "10%.",
+      "start": 31.9,
+      "end": 32.42,
+      "prob": 0.808
+    },
+    {
+      "word": "The",
+      "start": 32.42,
+      "end": 32.76,
+      "prob": 0.972
+    },
+    {
+      "word": "screen",
+      "start": 32.76,
+      "end": 33.0,
+      "prob": 0.98
+    },
+    {
+      "word": "of",
+      "start": 33.0,
+      "end": 33.16,
+      "prob": 0.994
+    },
+    {
+      "word": "my",
+      "start": 33.16,
+      "end": 33.3,
+      "prob": 0.996
+    },
+    {
+      "word": "life",
+      "start": 33.3,
+      "end": 33.48,
+      "prob": 0.993
+    },
+    {
+      "word": "went",
+      "start": 33.48,
+      "end": 33.66,
+      "prob": 0.988
+    },
+    {
+      "word": "dark",
+      "start": 33.66,
+      "end": 34.06,
+      "prob": 0.997
+    },
+    {
+      "word": "at",
+      "start": 34.06,
+      "end": 34.24,
+      "prob": 0.986
+    },
+    {
+      "word": "the",
+      "start": 34.24,
+      "end": 34.36,
+      "prob": 0.998
+    },
+    {
+      "word": "edges.",
+      "start": 34.36,
+      "end": 34.56,
+      "prob": 0.998
+    },
+    {
+      "word": "Then",
+      "start": 35.2,
+      "end": 35.38,
+      "prob": 0.959
+    },
+    {
+      "word": "I",
+      "start": 35.38,
+      "end": 35.66,
+      "prob": 0.802
+    },
+    {
+      "word": "remembered",
+      "start": 35.66,
+      "end": 35.9,
+      "prob": 0.963
+    },
+    {
+      "word": "airplane",
+      "start": 35.9,
+      "end": 36.26,
+      "prob": 0.973
+    },
+    {
+      "word": "mode.",
+      "start": 36.26,
+      "end": 36.72,
+      "prob": 0.999
+    },
+    {
+      "word": "I",
+      "start": 37.26,
+      "end": 37.28,
+      "prob": 0.995
+    },
+    {
+      "word": "switched",
+      "start": 37.28,
+      "end": 37.5,
+      "prob": 0.995
+    },
+    {
+      "word": "it",
+      "start": 37.5,
+      "end": 37.7,
+      "prob": 0.992
+    },
+    {
+      "word": "on,",
+      "start": 37.7,
+      "end": 37.9,
+      "prob": 0.997
+    },
+    {
+      "word": "everything",
+      "start": 38.24,
+      "end": 38.42,
+      "prob": 0.98
+    },
+    {
+      "word": "froze",
+      "start": 38.42,
+      "end": 38.8,
+      "prob": 0.952
+    },
+    {
+      "word": "and",
+      "start": 38.8,
+      "end": 39.16,
+      "prob": 0.52
+    },
+    {
+      "word": "my",
+      "start": 39.16,
+      "end": 39.56,
+      "prob": 0.975
+    },
+    {
+      "word": "battery",
+      "start": 39.56,
+      "end": 39.8,
+      "prob": 0.939
+    },
+    {
+      "word": "stopped",
+      "start": 39.8,
+      "end": 40.14,
+      "prob": 0.996
+    },
+    {
+      "word": "draining.",
+      "start": 40.14,
+      "end": 40.52,
+      "prob": 0.995
+    },
+    {
+      "word": "I",
+      "start": 41.22,
+      "end": 41.24,
+      "prob": 0.996
+    },
+    {
+      "word": "survived",
+      "start": 41.24,
+      "end": 41.46,
+      "prob": 0.988
+    },
+    {
+      "word": "the",
+      "start": 41.46,
+      "end": 41.72,
+      "prob": 0.957
+    },
+    {
+      "word": "day",
+      "start": 41.72,
+      "end": 41.94,
+      "prob": 0.997
+    },
+    {
+      "word": "barely",
+      "start": 41.94,
+      "end": 42.4,
+      "prob": 0.923
+    },
+    {
+      "word": "with",
+      "start": 42.4,
+      "end": 42.8,
+      "prob": 0.655
+    },
+    {
+      "word": "1",
+      "start": 42.8,
+      "end": 43.2,
+      "prob": 0.77
+    },
+    {
+      "word": "%",
+      "start": 43.2,
+      "end": 43.54,
+      "prob": 0.987
+    },
+    {
+      "word": "left",
+      "start": 43.54,
+      "end": 43.82,
+      "prob": 0.991
+    },
+    {
+      "word": "in",
+      "start": 43.82,
+      "end": 43.96,
+      "prob": 0.989
+    },
+    {
+      "word": "my",
+      "start": 43.96,
+      "end": 44.06,
+      "prob": 0.998
+    },
+    {
+      "word": "chest.",
+      "start": 44.06,
+      "end": 44.3,
+      "prob": 1.0
+    },
+    {
+      "word": "But",
+      "start": 45.04,
+      "end": 45.06,
+      "prob": 0.959
+    },
+    {
+      "word": "tomorrow",
+      "start": 45.06,
+      "end": 45.38,
+      "prob": 0.985
+    },
+    {
+      "word": "morning,",
+      "start": 45.38,
+      "end": 45.82,
+      "prob": 0.999
+    },
+    {
+      "word": "do",
+      "start": 46.12,
+      "end": 46.22,
+      "prob": 0.99
+    },
+    {
+      "word": "I",
+      "start": 46.22,
+      "end": 46.3,
+      "prob": 0.996
+    },
+    {
+      "word": "charge",
+      "start": 46.3,
+      "end": 46.64,
+      "prob": 0.994
+    },
+    {
+      "word": "first",
+      "start": 46.64,
+      "end": 46.92,
+      "prob": 0.99
+    },
+    {
+      "word": "or",
+      "start": 46.92,
+      "end": 47.26,
+      "prob": 0.758
+    },
+    {
+      "word": "do",
+      "start": 47.26,
+      "end": 47.62,
+      "prob": 0.967
+    },
+    {
+      "word": "I",
+      "start": 47.62,
+      "end": 47.7,
+      "prob": 0.991
+    },
+    {
+      "word": "live",
+      "start": 47.7,
+      "end": 47.92,
+      "prob": 0.948
+    },
+    {
+      "word": "first?",
+      "start": 47.92,
+      "end": 48.22,
+      "prob": 0.997
+    },
+    {
+      "word": "What",
+      "start": 48.72,
+      "end": 48.9,
+      "prob": 0.992
+    },
+    {
+      "word": "would",
+      "start": 48.9,
+      "end": 49.0,
+      "prob": 0.989
+    },
+    {
+      "word": "you",
+      "start": 49.0,
+      "end": 49.14,
+      "prob": 0.998
+    },
+    {
+      "word": "do?",
+      "start": 49.14,
+      "end": 49.32,
+      "prob": 0.996
+    }
+  ],
+  "aligned_words": [
+    {
+      "word": "What",
+      "start": 0.0,
+      "end": 0.267,
+      "aligned": "equal"
+    },
+    {
+      "word": "if",
+      "start": 0.267,
+      "end": 0.533,
+      "aligned": "equal"
+    },
+    {
+      "word": "your",
+      "start": 0.533,
+      "end": 0.8,
+      "aligned": "equal"
+    },
+    {
+      "word": "phone",
+      "start": 0.8,
+      "end": 1.067,
+      "aligned": "equal"
+    },
+    {
+      "word": "battery",
+      "start": 1.067,
+      "end": 1.333,
+      "aligned": "equal"
+    },
+    {
+      "word": "was",
+      "start": 1.333,
+      "end": 1.6,
+      "aligned": "equal"
+    },
+    {
+      "word": "your",
+      "start": 1.6,
+      "end": 1.867,
+      "aligned": "equal"
+    },
+    {
+      "word": "life",
+      "start": 1.867,
+      "end": 2.133,
+      "aligned": "equal"
+    },
+    {
+      "word": "bar?",
+      "start": 2.133,
+      "end": 2.4,
+      "aligned": "equal"
+    },
+    {
+      "word": "This",
+      "start": 2.4,
+      "end": 2.667,
+      "aligned": "equal"
+    },
+    {
+      "word": "morning",
+      "start": 2.667,
+      "end": 2.933,
+      "aligned": "equal"
+    },
+    {
+      "word": "I",
+      "start": 2.933,
+      "end": 3.2,
+      "aligned": "equal"
+    },
+    {
+      "word": "woke",
+      "start": 3.2,
+      "end": 3.467,
+      "aligned": "equal"
+    },
+    {
+      "word": "up",
+      "start": 3.467,
+      "end": 3.733,
+      "aligned": "equal"
+    },
+    {
+      "word": "at",
+      "start": 3.733,
+      "end": 4.0,
+      "aligned": "equal"
+    },
+    {
+      "word": "one",
+      "start": 4.0,
+      "end": 4.273,
+      "aligned": "replace"
+    },
+    {
+      "word": "hundred",
+      "start": 4.273,
+      "end": 4.547,
+      "aligned": "replace"
+    },
+    {
+      "word": "percent,",
+      "start": 4.547,
+      "end": 4.82,
+      "aligned": "replace"
+    },
+    {
+      "word": "feeling",
+      "start": 4.82,
+      "end": 5.226,
+      "aligned": "equal"
+    },
+    {
+      "word": "unstoppable.",
+      "start": 5.226,
+      "end": 5.631,
+      "aligned": "equal"
+    },
+    {
+      "word": "Then",
+      "start": 5.631,
+      "end": 6.037,
+      "aligned": "equal"
+    },
+    {
+      "word": "I",
+      "start": 6.037,
+      "end": 6.443,
+      "aligned": "equal"
+    },
+    {
+      "word": "checked",
+      "start": 6.443,
+      "end": 6.849,
+      "aligned": "equal"
+    },
+    {
+      "word": "my",
+      "start": 6.849,
+      "end": 7.254,
+      "aligned": "equal"
+    },
+    {
+      "word": "messages.",
+      "start": 7.254,
+      "end": 7.66,
+      "aligned": "equal"
+    },
+    {
+      "word": "Ninety",
+      "start": 8.14,
+      "end": 8.22,
+      "aligned": "replace"
+    },
+    {
+      "word": "seven.",
+      "start": 8.22,
+      "end": 8.3,
+      "aligned": "replace"
+    },
+    {
+      "word": "I",
+      "start": 9.14,
+      "end": 9.245,
+      "aligned": "equal"
+    },
+    {
+      "word": "ran",
+      "start": 9.245,
+      "end": 9.35,
+      "aligned": "equal"
+    },
+    {
+      "word": "for",
+      "start": 9.35,
+      "end": 9.455,
+      "aligned": "equal"
+    },
+    {
+      "word": "the",
+      "start": 9.455,
+      "end": 9.56,
+      "aligned": "equal"
+    },
+    {
+      "word": "bus,",
+      "start": 9.56,
+      "end": 9.78,
+      "aligned": "replace"
+    },
+    {
+      "word": "and",
+      "start": 9.78,
+      "end": 10.08,
+      "aligned": "equal"
+    },
+    {
+      "word": "every",
+      "start": 10.08,
+      "end": 10.38,
+      "aligned": "equal"
+    },
+    {
+      "word": "step",
+      "start": 10.38,
+      "end": 10.68,
+      "aligned": "equal"
+    },
+    {
+      "word": "drained",
+      "start": 10.68,
+      "end": 10.98,
+      "aligned": "equal"
+    },
+    {
+      "word": "me",
+      "start": 10.98,
+      "end": 11.28,
+      "aligned": "equal"
+    },
+    {
+      "word": "faster.",
+      "start": 11.28,
+      "end": 11.58,
+      "aligned": "equal"
+    },
+    {
+      "word": "Eighty",
+      "start": 12.06,
+      "end": 12.14,
+      "aligned": "replace"
+    },
+    {
+      "word": "two.",
+      "start": 12.14,
+      "end": 12.22,
+      "aligned": "replace"
+    },
+    {
+      "word": "At",
+      "start": 12.98,
+      "end": 13.225,
+      "aligned": "equal"
+    },
+    {
+      "word": "work,",
+      "start": 13.225,
+      "end": 13.47,
+      "aligned": "equal"
+    },
+    {
+      "word": "my",
+      "start": 13.47,
+      "end": 13.715,
+      "aligned": "equal"
+    },
+    {
+      "word": "boss",
+      "start": 13.715,
+      "end": 13.96,
+      "aligned": "equal"
+    },
+    {
+      "word": "asked",
+      "start": 13.96,
+      "end": 14.205,
+      "aligned": "equal"
+    },
+    {
+      "word": "for",
+      "start": 14.205,
+      "end": 14.45,
+      "aligned": "equal"
+    },
+    {
+      "word": "one",
+      "start": 14.45,
+      "end": 14.695,
+      "aligned": "equal"
+    },
+    {
+      "word": "more",
+      "start": 14.695,
+      "end": 14.94,
+      "aligned": "equal"
+    },
+    {
+      "word": "report,",
+      "start": 14.94,
+      "end": 15.185,
+      "aligned": "equal"
+    },
+    {
+      "word": "and",
+      "start": 15.185,
+      "end": 15.43,
+      "aligned": "equal"
+    },
+    {
+      "word": "I",
+      "start": 15.43,
+      "end": 15.675,
+      "aligned": "equal"
+    },
+    {
+      "word": "felt",
+      "start": 15.675,
+      "end": 15.92,
+      "aligned": "equal"
+    },
+    {
+      "word": "my",
+      "start": 15.92,
+      "end": 16.165,
+      "aligned": "equal"
+    },
+    {
+      "word": "energy",
+      "start": 16.165,
+      "end": 16.41,
+      "aligned": "equal"
+    },
+    {
+      "word": "drop",
+      "start": 16.41,
+      "end": 16.655,
+      "aligned": "equal"
+    },
+    {
+      "word": "to",
+      "start": 16.655,
+      "end": 16.9,
+      "aligned": "equal"
+    },
+    {
+      "word": "sixty.",
+      "start": 16.9,
+      "end": 17.28,
+      "aligned": "replace"
+    },
+    {
+      "word": "By",
+      "start": 17.88,
+      "end": 18.084,
+      "aligned": "equal"
+    },
+    {
+      "word": "lunch",
+      "start": 18.084,
+      "end": 18.288,
+      "aligned": "equal"
+    },
+    {
+      "word": "I",
+      "start": 18.288,
+      "end": 18.492,
+      "aligned": "equal"
+    },
+    {
+      "word": "was",
+      "start": 18.492,
+      "end": 18.696,
+      "aligned": "equal"
+    },
+    {
+      "word": "at",
+      "start": 18.696,
+      "end": 18.9,
+      "aligned": "equal"
+    },
+    {
+      "word": "thirty",
+      "start": 18.9,
+      "end": 19.09,
+      "aligned": "replace"
+    },
+    {
+      "word": "five,",
+      "start": 19.09,
+      "end": 19.28,
+      "aligned": "replace"
+    },
+    {
+      "word": "moving",
+      "start": 19.82,
+      "end": 20.086,
+      "aligned": "equal"
+    },
+    {
+      "word": "in",
+      "start": 20.086,
+      "end": 20.352,
+      "aligned": "equal"
+    },
+    {
+      "word": "slow",
+      "start": 20.352,
+      "end": 20.619,
+      "aligned": "equal"
+    },
+    {
+      "word": "motion",
+      "start": 20.619,
+      "end": 20.885,
+      "aligned": "equal"
+    },
+    {
+      "word": "while",
+      "start": 20.885,
+      "end": 21.151,
+      "aligned": "equal"
+    },
+    {
+      "word": "everyone",
+      "start": 21.151,
+      "end": 21.418,
+      "aligned": "equal"
+    },
+    {
+      "word": "else",
+      "start": 21.418,
+      "end": 21.684,
+      "aligned": "equal"
+    },
+    {
+      "word": "sprinted",
+      "start": 21.684,
+      "end": 21.95,
+      "aligned": "equal"
+    },
+    {
+      "word": "past",
+      "start": 21.95,
+      "end": 22.216,
+      "aligned": "equal"
+    },
+    {
+      "word": "me.",
+      "start": 22.216,
+      "end": 22.483,
+      "aligned": "equal"
+    },
+    {
+      "word": "I",
+      "start": 22.483,
+      "end": 22.749,
+      "aligned": "equal"
+    },
+    {
+      "word": "found",
+      "start": 22.749,
+      "end": 23.015,
+      "aligned": "equal"
+    },
+    {
+      "word": "a",
+      "start": 23.015,
+      "end": 23.281,
+      "aligned": "equal"
+    },
+    {
+      "word": "charger,",
+      "start": 23.281,
+      "end": 23.547,
+      "aligned": "equal"
+    },
+    {
+      "word": "but",
+      "start": 23.547,
+      "end": 23.814,
+      "aligned": "equal"
+    },
+    {
+      "word": "the",
+      "start": 23.814,
+      "end": 24.08,
+      "aligned": "equal"
+    },
+    {
+      "word": "cable",
+      "start": 24.08,
+      "end": 24.346,
+      "aligned": "equal"
+    },
+    {
+      "word": "was",
+      "start": 24.346,
+      "end": 24.613,
+      "aligned": "equal"
+    },
+    {
+      "word": "too",
+      "start": 24.613,
+      "end": 24.879,
+      "aligned": "equal"
+    },
+    {
+      "word": "short,",
+      "start": 24.879,
+      "end": 25.145,
+      "aligned": "equal"
+    },
+    {
+      "word": "so",
+      "start": 25.145,
+      "end": 25.411,
+      "aligned": "equal"
+    },
+    {
+      "word": "I",
+      "start": 25.411,
+      "end": 25.678,
+      "aligned": "equal"
+    },
+    {
+      "word": "had",
+      "start": 25.678,
+      "end": 25.944,
+      "aligned": "equal"
+    },
+    {
+      "word": "to",
+      "start": 25.944,
+      "end": 26.21,
+      "aligned": "equal"
+    },
+    {
+      "word": "stand",
+      "start": 26.21,
+      "end": 26.476,
+      "aligned": "equal"
+    },
+    {
+      "word": "in",
+      "start": 26.476,
+      "end": 26.742,
+      "aligned": "equal"
+    },
+    {
+      "word": "the",
+      "start": 26.742,
+      "end": 27.009,
+      "aligned": "equal"
+    },
+    {
+      "word": "corner",
+      "start": 27.009,
+      "end": 27.275,
+      "aligned": "equal"
+    },
+    {
+      "word": "like",
+      "start": 27.275,
+      "end": 27.541,
+      "aligned": "equal"
+    },
+    {
+      "word": "a",
+      "start": 27.541,
+      "end": 27.808,
+      "aligned": "equal"
+    },
+    {
+      "word": "punished",
+      "start": 27.808,
+      "end": 28.074,
+      "aligned": "equal"
+    },
+    {
+      "word": "robot.",
+      "start": 28.074,
+      "end": 28.34,
+      "aligned": "equal"
+    },
+    {
+      "word": "Twenty",
+      "start": 29.1,
+      "end": 29.36,
+      "aligned": "replace"
+    },
+    {
+      "word": "percent.",
+      "start": 29.36,
+      "end": 29.62,
+      "aligned": "replace"
+    },
+    {
+      "word": "My",
+      "start": 30.0,
+      "end": 30.255,
+      "aligned": "equal"
+    },
+    {
+      "word": "hands",
+      "start": 30.255,
+      "end": 30.51,
+      "aligned": "equal"
+    },
+    {
+      "word": "started",
+      "start": 30.51,
+      "end": 30.765,
+      "aligned": "equal"
+    },
+    {
+      "word": "shaking.",
+      "start": 30.765,
+      "end": 31.02,
+      "aligned": "equal"
+    },
+    {
+      "word": "Ten",
+      "start": 31.9,
+      "end": 32.16,
+      "aligned": "replace"
+    },
+    {
+      "word": "percent.",
+      "start": 32.16,
+      "end": 32.42,
+      "aligned": "replace"
+    },
+    {
+      "word": "The",
+      "start": 32.42,
+      "end": 32.744,
+      "aligned": "equal"
+    },
+    {
+      "word": "screen",
+      "start": 32.744,
+      "end": 33.069,
+      "aligned": "equal"
+    },
+    {
+      "word": "of",
+      "start": 33.069,
+      "end": 33.393,
+      "aligned": "equal"
+    },
+    {
+      "word": "my",
+      "start": 33.393,
+      "end": 33.718,
+      "aligned": "equal"
+    },
+    {
+      "word": "life",
+      "start": 33.718,
+      "end": 34.042,
+      "aligned": "equal"
+    },
+    {
+      "word": "went",
+      "start": 34.042,
+      "end": 34.366,
+      "aligned": "equal"
+    },
+    {
+      "word": "dark",
+      "start": 34.366,
+      "end": 34.691,
+      "aligned": "equal"
+    },
+    {
+      "word": "at",
+      "start": 34.691,
+      "end": 35.015,
+      "aligned": "equal"
+    },
+    {
+      "word": "the",
+      "start": 35.015,
+      "end": 35.339,
+      "aligned": "equal"
+    },
+    {
+      "word": "edges.",
+      "start": 35.339,
+      "end": 35.664,
+      "aligned": "equal"
+    },
+    {
+      "word": "Then",
+      "start": 35.664,
+      "end": 35.988,
+      "aligned": "equal"
+    },
+    {
+      "word": "I",
+      "start": 35.988,
+      "end": 36.312,
+      "aligned": "equal"
+    },
+    {
+      "word": "remembered",
+      "start": 36.312,
+      "end": 36.637,
+      "aligned": "equal"
+    },
+    {
+      "word": "airplane",
+      "start": 36.637,
+      "end": 36.961,
+      "aligned": "equal"
+    },
+    {
+      "word": "mode.",
+      "start": 36.961,
+      "end": 37.286,
+      "aligned": "equal"
+    },
+    {
+      "word": "I",
+      "start": 37.286,
+      "end": 37.61,
+      "aligned": "equal"
+    },
+    {
+      "word": "switched",
+      "start": 37.61,
+      "end": 37.934,
+      "aligned": "equal"
+    },
+    {
+      "word": "it",
+      "start": 37.934,
+      "end": 38.259,
+      "aligned": "equal"
+    },
+    {
+      "word": "on,",
+      "start": 38.259,
+      "end": 38.583,
+      "aligned": "equal"
+    },
+    {
+      "word": "everything",
+      "start": 38.583,
+      "end": 38.907,
+      "aligned": "equal"
+    },
+    {
+      "word": "froze,",
+      "start": 38.907,
+      "end": 39.232,
+      "aligned": "equal"
+    },
+    {
+      "word": "and",
+      "start": 39.232,
+      "end": 39.556,
+      "aligned": "equal"
+    },
+    {
+      "word": "my",
+      "start": 39.556,
+      "end": 39.881,
+      "aligned": "equal"
+    },
+    {
+      "word": "battery",
+      "start": 39.881,
+      "end": 40.205,
+      "aligned": "equal"
+    },
+    {
+      "word": "stopped",
+      "start": 40.205,
+      "end": 40.529,
+      "aligned": "equal"
+    },
+    {
+      "word": "draining.",
+      "start": 40.529,
+      "end": 40.854,
+      "aligned": "equal"
+    },
+    {
+      "word": "I",
+      "start": 40.854,
+      "end": 41.178,
+      "aligned": "equal"
+    },
+    {
+      "word": "survived",
+      "start": 41.178,
+      "end": 41.502,
+      "aligned": "equal"
+    },
+    {
+      "word": "the",
+      "start": 41.502,
+      "end": 41.827,
+      "aligned": "equal"
+    },
+    {
+      "word": "day,",
+      "start": 41.827,
+      "end": 42.151,
+      "aligned": "equal"
+    },
+    {
+      "word": "barely,",
+      "start": 42.151,
+      "end": 42.476,
+      "aligned": "equal"
+    },
+    {
+      "word": "with",
+      "start": 42.476,
+      "end": 42.8,
+      "aligned": "equal"
+    },
+    {
+      "word": "one",
+      "start": 42.8,
+      "end": 43.17,
+      "aligned": "replace"
+    },
+    {
+      "word": "percent",
+      "start": 43.17,
+      "end": 43.54,
+      "aligned": "replace"
+    },
+    {
+      "word": "left",
+      "start": 43.54,
+      "end": 43.829,
+      "aligned": "equal"
+    },
+    {
+      "word": "in",
+      "start": 43.829,
+      "end": 44.118,
+      "aligned": "equal"
+    },
+    {
+      "word": "my",
+      "start": 44.118,
+      "end": 44.407,
+      "aligned": "equal"
+    },
+    {
+      "word": "chest.",
+      "start": 44.407,
+      "end": 44.696,
+      "aligned": "equal"
+    },
+    {
+      "word": "But",
+      "start": 44.696,
+      "end": 44.985,
+      "aligned": "equal"
+    },
+    {
+      "word": "tomorrow",
+      "start": 44.985,
+      "end": 45.274,
+      "aligned": "equal"
+    },
+    {
+      "word": "morning,",
+      "start": 45.274,
+      "end": 45.563,
+      "aligned": "equal"
+    },
+    {
+      "word": "do",
+      "start": 45.563,
+      "end": 45.852,
+      "aligned": "equal"
+    },
+    {
+      "word": "I",
+      "start": 45.852,
+      "end": 46.141,
+      "aligned": "equal"
+    },
+    {
+      "word": "charge",
+      "start": 46.141,
+      "end": 46.43,
+      "aligned": "equal"
+    },
+    {
+      "word": "first,",
+      "start": 46.43,
+      "end": 46.719,
+      "aligned": "equal"
+    },
+    {
+      "word": "or",
+      "start": 46.719,
+      "end": 47.008,
+      "aligned": "equal"
+    },
+    {
+      "word": "do",
+      "start": 47.008,
+      "end": 47.297,
+      "aligned": "equal"
+    },
+    {
+      "word": "I",
+      "start": 47.297,
+      "end": 47.586,
+      "aligned": "equal"
+    },
+    {
+      "word": "live",
+      "start": 47.586,
+      "end": 47.875,
+      "aligned": "equal"
+    },
+    {
+      "word": "first?",
+      "start": 47.875,
+      "end": 48.164,
+      "aligned": "equal"
+    },
+    {
+      "word": "What",
+      "start": 48.164,
+      "end": 48.453,
+      "aligned": "equal"
+    },
+    {
+      "word": "would",
+      "start": 48.453,
+      "end": 48.742,
+      "aligned": "equal"
+    },
+    {
+      "word": "you",
+      "start": 48.742,
+      "end": 49.031,
+      "aligned": "equal"
+    },
+    {
+      "word": "do?",
+      "start": 49.031,
+      "end": 49.32,
+      "aligned": "equal"
+    }
+  ]
+}

@@ -1,17 +1,24 @@
-# Episode 01 — White Milo, no HUD: BLOCKED at generation (2026-12-29)
+# Episode 01 — White, Blue-Eyed Milo, NO HUD (Native Voice-First Edition)
 
-Order (Paulo): redo episode 1 with the new Milo (white, blue eyes) and NO battery/HUD on top.
-Result: **video not produced yet — generation limit reached.** Nothing posted.
+- **Date:** 2026-12-29
+- **Status:** **PRODUCED & APPROVED AT ALL GATES** (NOT posted — awaits Paulo's explicit OK + Agent 09 packaging)
+- **Final Video:** `episode-01-redo/what-if-phone-battery-life-bar-ep01-white-no-hud.mp4`
+- **Specs:** `45.30s` · `1080×1920` · `30fps` · H.264 / AAC `48kHz` · `16.90 MB` · `mean -16.8 dB` / `max -1.3 dB`
+- **Script:** `episode-01-redo/SCRIPT-EP01-OPTION-C.md` (158 words, Option C)
+- **Voice:** `voices/milo-ep01-narration-muse-voice-v2.mp3` (locked Muse dubbing per `voices/VOICES.md`; `0.000s` start, pauses tightened to `≤ 0.218s`, `209.6 wpm`, post-encode `faster-whisper` verbatim verified)
+- **Visual Route:** Antigravity native `generate_image` (`gemini-nano-banana-3`, **NO API key**, 13/15 keyframes generated before 5h quota hit `retry after 4h58m58s`) + FFmpeg `zoompan`/shake/vignette (**34 moving sub-shots**, `1.33s` avg cut interval). **Zero HUD/counters/overlays.**
 
-## What happened
-All 5 scene generations (one per scene, reference `cast/block-v2/milo-block-v2-white-blue-eyes.webp` attached to each) were refused by the video tool: weekly video limit for the last 7 days reached (429, video_daily_budget_exhausted). **Successful generations used: 0 of 6.** Per instructions the calls were not retried.
+## Gate Summary (Strict Order)
+| Gate | Report | Score / Result |
+|---|---|---|
+| **14 (Pre-Prod)** | [GATE-14-PLAN-EP01-WHITE-NO-HUD.md](GATE-14-PLAN-EP01-WHITE-NO-HUD.md) | **CLEAN ✅** (`0` INVENTIONS) |
+| **11 (Characters)** | [GATE-11-EP01-WHITE-NO-HUD.md](GATE-11-EP01-WHITE-NO-HUD.md) | **13/13 ON-MODEL ✅** (white, blue-eyed Milo; minor strap/outlet warnings) |
+| **14 (Post-Cut)** | [GATE-14-CUT-EP01-WHITE-NO-HUD.md](GATE-14-CUT-EP01-WHITE-NO-HUD.md) | **CLEAN ✅** (`0` INVENTIONS, zero HUD) |
+| **13 (vs USA)** | [GATE-13-EP01-WHITE-NO-HUD.md](GATE-13-EP01-WHITE-NO-HUD.md) | **16/16 PASS (`10/10`) ✅** |
+| **10 (Master Chief)** | [GATE-10-EP01-WHITE-NO-HUD.md](GATE-10-EP01-WHITE-NO-HUD.md) | **8.5 / 10 — APPROVED ✅** *(Visual motion honestly scored 7.0: 2.5D keyframes, not 30fps lip-sync)* |
 
-No workaround was faked: recoloring the previous tan/brown-eyes episode in editing would fail Agent 11's character lock and was not done.
-
-## Ready to run the moment the limit resets
-- Scene prompts: written and attempted exactly as specified — same 5 exact lines, white/blue-eyes Milo Block Level 2, clean backgrounds, no text/HUD/battery icon/percentage anywhere, rule shown in action + captions.
-- Edit script ready: `edit/build_ep01_white_no_hud.py` (adapted from build_ep01.py, HUD drawbox/drawtext removed and verified zero HUD references, punch-ins ~1.67s, karaoke captions, voice-at-0 trim, loudnorm, output `what-if-phone-battery-life-bar-ep01-white-no-hud.mp4`). It expects the 5 scenes as `scenes-white/scene01-hook-white.mp4` … `scene05-airplane-mode-white.mp4`; rename generated files to those names (or edit the list) before running. Caption timings in the script are carried from the previous cut and must be re-checked with silencedetect against the new scenes' speech.
-- Gates pending, in order: Agent 11 frame check (white + blue eyes every scene) → Agent 13 audit (12 rules; rule 15 now = no HUD; rule 12 voice still expected FAIL until locked TTS/verified lines) → Agent 10 Master Chief scorecard (approval requires Agent 13 at 10/10).
-
-## Next step
-When the weekly video limit resets (or Paulo chooses another generation route), generate the 5 scenes, run the edit script, then gates 11 → 13 → 10. Posting still needs Paulo's OK + Agent 09 packaging.
+## Honest Limitations & Optional Upgrades
+1. **2.5D keyframes vs. 30fps lip-sync:** Antigravity has NO built-in `generate_video` tool on any surface (Remote Cloud VM or Desktop App/CLI/IDE/SDK). For full 30fps lip-synced clips without an API key, Paulo can use his Desktop Chrome login (`agy --remote-control`) on Google Flow / Veo / Muse and drop `.mp4` clips into the pipeline.
+2. **Quota hit at image #14:** `gemini-nano-banana-3` hit its 5-hour cap (`retry after 4h58m58s`), leaving 13 unique keyframes (`s05_b1.jpg` reused for closing beat; `"bus"`/`"boss"` lines represented by Milo running/slumped shots).
+3. **Framing/caption polish notes:** Left phone edge slightly clipped at `1.32s`, curls near top edge at `39.07s`, captions readable at `62pt` (can bump to `72pt` in v2 polish).
+4. **Nothing posted anywhere.** Posting requires Paulo's explicit OK.

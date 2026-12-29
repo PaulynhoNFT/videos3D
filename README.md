@@ -70,3 +70,14 @@ Full recurring cast created and locked before series production, owned by Agent 
 
 ## Agent 14 — Anti-Error Guardian (2026-12-29, Paulo's order after the HUD error)
 Root cause of the battery-HUD error: our invention entered the rulebook as a US rule, Agent 13 compared against the contaminated book, Master judged quality without questioning origin. Agent 14 now asks "where is the evidence?" about every element/rule: EVIDENCE, OUR IDENTITY (Paulo-approved), or INVENTION (banned). Pre- and post-production gate, can void Master approval; only Paulo overrules. Gates: 14 → production → 11 → 14 → 13 → 10 → Paulo.
+
+## Antigravity Specialist Team (`antigravity-team/`, added 2026-12-29)
+Operational Antigravity team (12 specialists mapping directly to `agents/AGENT-01…14`, backed by verified 2026-12-29 platform docs and live VM tests):
+- Entry point & roster: [`antigravity-team/README.md`](antigravity-team/README.md)
+- Single source of truth (cast, Muse voices, verified native capability inventory, current status): [`antigravity-team/KNOWLEDGE-BASE.md`](antigravity-team/KNOWLEDGE-BASE.md)
+- Voice-first episode pipeline with parallel tracks: [`antigravity-team/WORKFLOWS.md`](antigravity-team/WORKFLOWS.md)
+- Models, `/plan` vs execution, multi-agent patterns, secrets & error recovery: [`antigravity-team/PLAYBOOK.md`](antigravity-team/PLAYBOOK.md)
+
+## Locked Official Voices (`voices/`, Paulo 2026-12-29)
+Muse dubbing is the official series voice (`voices/VOICES.md`): Milo (`voices/milo-ep01-narration-muse-voice-v2.mp3`), Maya, Mr. Brooks, and Rosa. Production is **voice-first** — no TTS and no API key needed for voice.
+

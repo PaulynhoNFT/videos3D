@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,62,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.07,Default,,0,0,0,,{\kf27}What {\kf27}if {\kf27}your {\kf27}phone
+Dialogue: 0,0:00:01.07,0:00:02.13,Default,,0,0,0,,{\kf27}battery {\kf27}was {\kf27}your {\kf27}life
+Dialogue: 0,0:00:02.13,0:00:02.40,Default,,0,0,0,,{\kf27}bar?
+Dialogue: 0,0:00:02.40,0:00:03.14,Default,,0,0,0,,{\kf25}This {\kf6}morning {\kf18}I {\kf27}woke
+Dialogue: 0,0:00:03.14,0:00:04.22,Default,,0,0,0,,{\kf27}up {\kf27}at {\kf27}one {\kf27}hundred
+Dialogue: 0,0:00:04.22,0:00:05.31,Default,,0,0,0,,{\kf27}percent, {\kf41}feeling {\kf41}unstoppable.
+Dialogue: 0,0:00:05.31,0:00:06.61,Default,,0,0,0,,{\kf41}Then {\kf16}I {\kf33}checked {\kf41}my
+Dialogue: 0,0:00:06.61,0:00:07.12,Default,,0,0,0,,{\kf51}messages.
+Dialogue: 0,0:00:07.50,0:00:07.95,Default,,0,0,0,,{\kf8}Ninety {\kf37}seven.
+Dialogue: 0,0:00:08.19,0:00:08.61,Default,,0,0,0,,{\kf11}I {\kf11}ran {\kf11}for {\kf10}the
+Dialogue: 0,0:00:08.61,0:00:09.73,Default,,0,0,0,,{\kf22}bus, {\kf30}and {\kf30}every {\kf30}step
+Dialogue: 0,0:00:09.73,0:00:10.73,Default,,0,0,0,,{\kf30}drained {\kf30}me {\kf40}faster.
+Dialogue: 0,0:00:11.11,0:00:11.56,Default,,0,0,0,,{\kf8}Eighty {\kf37}two.
+Dialogue: 0,0:00:11.66,0:00:12.15,Default,,0,0,0,,{\kf24}At {\kf25}work,
+Dialogue: 0,0:00:12.15,0:00:13.13,Default,,0,0,0,,{\kf24}my {\kf25}boss {\kf24}asked {\kf24}for
+Dialogue: 0,0:00:13.13,0:00:13.87,Default,,0,0,0,,{\kf25}one {\kf24}more {\kf25}report,
+Dialogue: 0,0:00:13.87,0:00:14.85,Default,,0,0,0,,{\kf24}and {\kf25}I {\kf24}felt {\kf25}my
+Dialogue: 0,0:00:14.85,0:00:16.06,Default,,0,0,0,,{\kf24}energy {\kf24}drop {\kf25}to {\kf48}sixty.
+Dialogue: 0,0:00:16.28,0:00:17.04,Default,,0,0,0,,{\kf15}By {\kf20}lunch {\kf20}I {\kf20}was
+Dialogue: 0,0:00:17.04,0:00:17.72,Default,,0,0,0,,{\kf20}at {\kf19}thirty {\kf29}five,
+Dialogue: 0,0:00:18.16,0:00:19.23,Default,,0,0,0,,{\kf27}moving {\kf27}in {\kf27}slow {\kf27}motion
+Dialogue: 0,0:00:19.23,0:00:20.22,Default,,0,0,0,,{\kf27}while {\kf25}everyone {\kf22}else {\kf27}sprinted
+Dialogue: 0,0:00:20.22,0:00:20.76,Default,,0,0,0,,{\kf27}past {\kf27}me.
+Dialogue: 0,0:00:20.76,0:00:21.43,Default,,0,0,0,,{\kf27}I {\kf27}found {\kf6}a {\kf10}charger,
+Dialogue: 0,0:00:21.43,0:00:22.50,Default,,0,0,0,,{\kf27}but {\kf27}the {\kf27}cable {\kf27}was
+Dialogue: 0,0:00:22.50,0:00:22.97,Default,,0,0,0,,{\kf21}too {\kf27}short,
+Dialogue: 0,0:00:22.97,0:00:24.04,Default,,0,0,0,,{\kf27}so {\kf27}I {\kf27}had {\kf27}to
+Dialogue: 0,0:00:24.04,0:00:25.10,Default,,0,0,0,,{\kf27}stand {\kf27}in {\kf27}the {\kf27}corner
+Dialogue: 0,0:00:25.10,0:00:26.27,Default,,0,0,0,,{\kf27}like {\kf27}a {\kf27}punished {\kf37}robot.
+Dialogue: 0,0:00:26.64,0:00:27.26,Default,,0,0,0,,{\kf26}Twenty {\kf36}percent.
+Dialogue: 0,0:00:27.47,0:00:28.46,Default,,0,0,0,,{\kf12}My {\kf26}hands {\kf25}started {\kf36}shaking.
+Dialogue: 0,0:00:29.01,0:00:29.53,Default,,0,0,0,,{\kf26}Ten {\kf26}percent.
+Dialogue: 0,0:00:29.53,0:00:30.67,Default,,0,0,0,,{\kf17}The {\kf32}screen {\kf32}of {\kf32}my
+Dialogue: 0,0:00:30.67,0:00:31.87,Default,,0,0,0,,{\kf32}life {\kf32}went {\kf32}dark {\kf22}at
+Dialogue: 0,0:00:31.87,0:00:32.39,Default,,0,0,0,,{\kf20}the {\kf32}edges.
+Dialogue: 0,0:00:32.39,0:00:33.66,Default,,0,0,0,,{\kf32}Then {\kf32}I {\kf32}remembered {\kf30}airplane
+Dialogue: 0,0:00:33.66,0:00:33.80,Default,,0,0,0,,{\kf14}mode.
+Dialogue: 0,0:00:33.80,0:00:35.10,Default,,0,0,0,,{\kf32}I {\kf32}switched {\kf33}it {\kf32}on,
+Dialogue: 0,0:00:35.10,0:00:35.75,Default,,0,0,0,,{\kf32}everything {\kf33}froze,
+Dialogue: 0,0:00:35.75,0:00:36.99,Default,,0,0,0,,{\kf27}and {\kf32}my {\kf32}battery {\kf32}stopped
+Dialogue: 0,0:00:36.99,0:00:37.28,Default,,0,0,0,,{\kf29}draining.
+Dialogue: 0,0:00:37.28,0:00:38.33,Default,,0,0,0,,{\kf8}I {\kf32}survived {\kf33}the {\kf32}day,
+Dialogue: 0,0:00:38.33,0:00:39.72,Default,,0,0,0,,{\kf33}barely, {\kf32}with {\kf37}one {\kf37}percent
+Dialogue: 0,0:00:39.72,0:00:40.78,Default,,0,0,0,,{\kf29}left {\kf29}in {\kf29}my {\kf20}chest.
+Dialogue: 0,0:00:40.78,0:00:41.47,Default,,0,0,0,,{\kf11}But {\kf29}tomorrow {\kf29}morning,
+Dialogue: 0,0:00:41.47,0:00:42.63,Default,,0,0,0,,{\kf29}do {\kf29}I {\kf29}charge {\kf29}first,
+Dialogue: 0,0:00:42.63,0:00:43.78,Default,,0,0,0,,{\kf29}or {\kf29}do {\kf29}I {\kf29}live
+Dialogue: 0,0:00:43.78,0:00:44.07,Default,,0,0,0,,{\kf29}first?
+Dialogue: 0,0:00:44.07,0:00:45.13,Default,,0,0,0,,{\kf29}What {\kf9}would {\kf28}you {\kf39}do?
