@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,58,&H0000FFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,1,2,60,60,180,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:02.37,Default,,0,0,0,,{\k25}What {\k13}if {\k25}your {\k32}phone {\k44}battery \N{\k19}was {\k25}your {\k25}life {\k25}bar?
+Dialogue: 0,0:00:04.55,0:00:06.52,Default,,0,0,0,,{\k26}I {\k53}woke {\k26}up {\k26}at {\k66}100%.
+Dialogue: 0,0:00:07.76,0:00:09.30,Default,,0,0,0,,{\k28}Then {\k14}I {\k42}opened {\k14}my {\k56}phone...
+Dialogue: 0,0:00:10.48,0:00:11.88,Default,,0,0,0,,{\k33}Every {\k40}scroll {\k47}drained {\k20}me.
+Dialogue: 0,0:00:12.62,0:00:14.98,Default,,0,0,0,,{\k25}Ten {\k51}videos {\k51}later, \N{\k17}I {\k25}was {\k17}at {\k51}60%...
+Dialogue: 0,0:00:15.87,0:00:17.64,Default,,0,0,0,,{\k17}and {\k11}I {\k29}could {\k34}barely \N{\k23}keep {\k11}my {\k23}eyes {\k29}open.
+Dialogue: 0,0:00:20.05,0:00:22.29,Default,,0,0,0,,{\k21}At {\k43}30%, {\k21}my {\k43}legs {\k43}went {\k53}slow.
+Dialogue: 0,0:00:22.60,0:00:26.10,Default,,0,0,0,,{\k25}At {\k50}20%, {\k25}my {\k62}voice \N{\k88}started {\k100}lagging.
+Dialogue: 0,0:00:26.89,0:00:29.56,Default,,0,0,0,,{\k23}I {\k70}needed {\k23}a {\k93}charger. {\k58}Fast.
+Dialogue: 0,0:00:30.05,0:00:33.31,Default,,0,0,0,,{\k25}I {\k88}plugged {\k25}in \N{\k38}and {\k50}felt {\k100}amazing.
+Dialogue: 0,0:00:33.65,0:00:34.29,Default,,0,0,0,,{\k64}90%!
+Dialogue: 0,0:00:34.60,0:00:35.96,Default,,0,0,0,,{\k25}Then {\k12}I {\k19}saw {\k19}the {\k62}problem...
+Dialogue: 0,0:00:35.96,0:00:39.42,Default,,0,0,0,,{\k42}the {\k69}cable {\k42}was \N{\k69}three {\k55}feet {\k69}long.
+Dialogue: 0,0:00:40.10,0:00:41.15,Default,,0,0,0,,{\k56}Airplane {\k28}mode {\k21}on.
+Dialogue: 0,0:00:42.46,0:00:45.33,Default,,0,0,0,,{\k84}Battery {\k72}saved. \N{\k72}Energy {\k60}back.
+Dialogue: 0,0:00:45.84,0:00:49.62,Default,,0,0,0,,{\k22}So {\k43}tell {\k54}me... \N{\k43}what {\k43}rule {\k65}should {\k32}hit {\k22}me {\k54}next?

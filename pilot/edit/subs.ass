@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,58,&H00FFFFFF,&H0000FFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,1,2,60,60,180,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:04.80,Default,,0,0,0,,What if your phone battery\Nwas your life bar?
+Dialogue: 0,0:00:04.80,0:00:09.80,Default,,0,0,0,,I woke up at 100%.\NThen I opened my phone...
+Dialogue: 0,0:00:10.30,0:00:14.80,Default,,0,0,0,,Every scroll drained me.\NTen videos later, I was at 60%...
+Dialogue: 0,0:00:14.80,0:00:19.80,Default,,0,0,0,,and I could barely\Nkeep my eyes open.
+Dialogue: 0,0:00:20.30,0:00:25.00,Default,,0,0,0,,At 30%, my legs went slow.\NAt 20%, my voice started lagging.
+Dialogue: 0,0:00:25.00,0:00:29.80,Default,,0,0,0,,I needed a charger. Fast.
+Dialogue: 0,0:00:30.30,0:00:35.00,Default,,0,0,0,,I plugged in and felt amazing.\N90%!
+Dialogue: 0,0:00:35.00,0:00:39.80,Default,,0,0,0,,Then I saw the problem...\Nthe cable was three feet long.
+Dialogue: 0,0:00:40.30,0:00:45.00,Default,,0,0,0,,Airplane mode on.\NBattery saved. Energy back.
+Dialogue: 0,0:00:45.00,0:00:49.80,Default,,0,0,0,,So tell me...\Nwhat rule should hit me next?
