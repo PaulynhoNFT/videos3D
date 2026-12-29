@@ -2,14 +2,14 @@
 
 - **Episode:** Episode 1 v2 — *"What if your phone battery was your life bar?"*
 - **Date:** 2026-12-29
-- **Status:** **STAGED — Waiting for Pro 5h image quota reset (`~16:45 PST / 21:45 BRT / 00:45 UTC`)**
+- **Status:** **DECISIONS REGISTERED (Muse 2026-12-29) — 0 INVENTIONS — Awaiting (1) `milo-block-v2-cube-locked.webp` download link & lock updates (`CAST-LOCK.md`, `MILO-LOCK.md`, `LEIA-TUDO.md`, `AGENTS.md`), and (2) Pro 5h image quota reset (`~16:45 PST / ~21:45 BRT / ~00:45 UTC`).**
 - **Pro Quota Budget:** **`9` primary scenes + `4` reserved Gate 11 style-drift redo slots = `13` total** (fits inside 1 observed 5h `gemini-nano-banana-3` window; ZERO API keys, ZERO spend).
 - **Audio & Script (locked, unchanged):** `voices/milo-ep01-narration-muse-voice-v2.mp3` + `episode-01-redo/SCRIPT-EP01-OPTION-C.md` (158 words, `0.000s` start, `209.6 wpm`, `max_internal_pause 0.218s`, Whisper-verified verbatim).
 
 ## Verbatim Strict Block Level 2 Style-Lock Prefix (MANDATORY in ALL 9 Scenes)
 > `Vertical 9:16 strict Block Level 2 stylized blocky toy figure animation still. SQUARE CUBE HEAD with flat vertical sides and crisp beveled corners, FLAT-SIDED RECTANGULAR TORSO, RECTANGULAR BLOCKY ARMS AND LEGS, CHUNKY SIMPLE BLOCK HANDS, flat matte signature colors, original expressive face. NOT rounded, NOT Pixar, NOT Disney, NOT realistic human anatomy, NOT soft organic proportions. Use exact hero Milo from the first reference image: white light skin, BIG BRIGHT BLUE EYES, thick dark eyebrows, short dark tight curly hair sculpted as one solid blocky piece, light chin stubble, teal hoodie with drawstrings and kangaroo pocket, white t-shirt peeking at neck, dark blue cuffed jeans, white square-toe sneakers, orange backpack on shoulder, plain black smartphone with completely blank dark screen. [SCENE ACTION, generous safe margin around head/curls and hands/phone so nothing clips at frame edges]. ABSOLUTELY NO text, NO letters, NO numbers, NO subtitles, NO signs, NO posters, NO logos, NO battery icon, NO HUD, NO counters, NO UI overlays, NO watermarks anywhere in the image.`
 
-*(Note on reference images: Scenes 1–3 & 5–9 attach `cast/block-v2/milo-block-v2-white-blue-eyes.webp` + `cast/block-v2/maya-block-v2.webp` ONLY as the flat-sided cube-head geometric style anchor, explicitly adding `"Do NOT render the female character Maya; render ONLY Milo using the second image strictly as cube-head flat-sided geometric style reference."` Scene 4 attaches `cast/block-v2/milo-block-v2-white-blue-eyes.webp` + `cast/block-v2/mr-brooks-block-v2.webp` to render both Milo and Mr. Brooks per `CAST-LOCK.md`, ≤2 named characters Rule 16.)*
+*(Note on reference images — Option A resolved by Muse 2026-12-29: Scenes 1–3 & 5–9 attach **ONLY** `cast/block-v2/milo-block-v2-cube-locked.webp` [single clean cube-locked reference, front/side/back/close turnarounds; zero Maya-bleed risk]. Scene 4 attaches `cast/block-v2/milo-block-v2-cube-locked.webp` + `cast/block-v2/mr-brooks-block-v2.webp` [≤2 named characters, Rule 16]. **`cast/block-v2/milo-block-v2-white-blue-eyes.webp` is RETIRED — DO NOT USE for any scene generation.**)*
 
 ## Exact 9 Option C Scene Prompts (1:1 Narrative Match)
 
@@ -31,12 +31,12 @@
 | 2 | Rule in line 1 (`"What if your phone battery was your life bar?"`) | **EVIDENCE** | `RULES-US.md` Rule 2; `SCRIPT-EP01-OPTION-C.md` | ALLOWED |
 | 3 | Rule visible `≤ 2s`, hero big in frame (generous safe margins) | **EVIDENCE** | `RULES-US.md` Rules 3 & 15 | ALLOWED (Scene 1 acting cue strengthened) |
 | 4 | Block genre look in frame 1 (square head, rectangular torso, flat colors) | **EVIDENCE** | `RULES-US.md` Rule 4 & Dec 2026 US wave | ALLOWED |
-| 5 | **Strict Block Level 2 geometry** (cube head, flat sides, rectangular torso/arms/legs, chunky block hands, matte flat finish, NOT rounded/Pixar) | **OUR IDENTITY** | `LEIA-TUDO.md` Decision 2; `STYLE-DECISION-BLOCK.md` | **BLOCKED — REF CONFLICT** (`milo-block-v2-white-blue-eyes.webp` itself is softly rounded) |
+| 5 | **Strict Block Level 2 geometry** (cube head, flat sides, rectangular torso/arms/legs, chunky block hands, matte flat finish, NOT rounded/Pixar) | **OUR IDENTITY** | `LEIA-TUDO.md` Decision 2; `STYLE-DECISION-BLOCK.md`; Muse Option A `milo-block-v2-cube-locked.webp` | **READY (PENDING FILE ARRIVAL)** — lock files update upon download |
 | 6 | Milo white/blue-eyes + Mr. Brooks (Scene 4, `≤ 2` named chars) | **OUR IDENTITY** | `CAST-LOCK.md`, `MILO-LOCK.md`, `RULES-US.md` Rule 16 | ALLOWED |
 | 7 | **NO battery HUD / NO counters / NO top overlays** | **EVIDENCE** | `RULES-US.md` Rule 15 (HUD banned as `INVENTION`) | ALLOWED (**VERIFIED: 0 leaks in `build_ep01_v2_block2.py`**) |
 | 8 | Word-by-word bold captions synced to speech, clear of mouth | **EVIDENCE** | `RULES-US.md` Rule 5 (muted phone readability) | ALLOWED |
-| 9 | Specific caption styling: **`74pt`** `DejaVu Sans` yellow/white `\kf` karaoke (`Outline=6`, `Shadow=2`, `MarginV=225`, max 2–3 words / `≤18` chars) | **OUR IDENTITY** | Implementation of Muse v2 directive ("bigger karaoke captions, readable muted") — pending Muse/Paulo sign-off on exact `74pt` yellow spec | **PENDING CONFIRMATION** (previously mislabeled `EVIDENCE`) |
-| 10 | Dual-ref `"Do NOT render Maya"` negative-prompt workaround (Scenes 1–3, 5–9) | **INVENTION** | Not in any locked doc; high Maya-bleed risk | **BLOCKED — PENDING PAULO/MUSE APPROVAL** (or replaced by cube-locked Milo ref) |
+| 9 | Specific caption styling: **`74pt`** `DejaVu Sans` yellow/white `\kf` karaoke (`Outline=6`, `Shadow=2`, `MarginV=225`, max 2–3 words / `≤18` chars) | **OUR IDENTITY** | Muse approval 2026-12-29 (Paulo delegated YES/NO loop) | **APPROVED ✅ (Muse 2026-12-29)** |
+| 10 | Dual-ref `"Do NOT render Maya"` negative-prompt workaround (Scenes 1–3, 5–9) | **REMOVED** | Superseded by Option A `milo-block-v2-cube-locked.webp` | **ELIMINATED (not used — 0 active `INVENTION`s)** |
 | 11 | Zero generated text/signs/posters/plates/logos in all 9 scenes | **OUR IDENTITY** | `RULES-US.md` Rule 8 (AI anti-gibberish safeguard) | ALLOWED |
 | 12 | Fast moving cuts (~32 sub-shots, ~1.4s avg cut) via `zoompan` | **EVIDENCE** | `RULES-US.md` Rule 11 | ALLOWED |
 | 13 | Shake (`"hands started shaking"`) & edge vignette (`"dark at the edges"`) | **OUR IDENTITY** | Direct literal enactment of Option C script (zero UI overlay) | ALLOWED (reclassified from `EVIDENCE`) |
@@ -53,8 +53,8 @@
 - **Files Audited (read-only):** `LEIA-TUDO.md`, `RULES-US.md`, `STYLE-DECISION-BLOCK.md`, `CAST-LOCK.md`, `MILO-LOCK.md`, `voices/VOICES.md`, `episode-01-redo/SCRIPT-EP01-OPTION-C.md`, `episode-01-redo/V2-QUOTA-TRACKER.md`, `episode-01-redo/GATE-14-PLAN-EP01-V2-BLOCK2.md`, `episode-01-redo/edit/build_ep01_v2_block2.py`, `episode-01-redo/audio/milo-ep01-muse-word-timings.json`, plus direct visual inspection of `cast/block-v2/milo-block-v2-white-blue-eyes.webp`, `maya-block-v2.webp`, and `mr-brooks-block-v2.webp`.
 - **Audit Verdict Returned:** **`BLOCKED ❌`** — **`3` `INVENTION` items found** (all logged honestly):
   1. `"blocky rounded trees"` in Scene 8 → **FIXED above** (`"blocky flat-sided trees with chunky cube foliage"`).
-  2. Dual-ref `"Do NOT render Maya"` negative-prompt workaround (Scenes 1–3, 5–9) → **EXPLICITLY ADDED to Origin Table Row 10 as `INVENTION`**, pending Paulo/Muse approval.
-  3. Specific `74pt` `DejaVu Sans` yellow/white `\kf` karaoke (`Outline=6`, `Shadow=2`, `MarginV=225`) mislabeled `EVIDENCE` → **RECLASSIFIED to `OUR IDENTITY` (Row 9)** pending Muse/Paulo sign-off on exact visual parameters.
+  2. Dual-ref `"Do NOT render Maya"` negative-prompt workaround (Scenes 1–3, 5–9) → **EXPLICITLY ADDED to Origin Table Row 10 as `INVENTION`**, subsequently **REMOVED** when Muse resolved Option A.
+  3. Specific `74pt` `DejaVu Sans` yellow/white `\kf` karaoke (`Outline=6`, `Shadow=2`, `MarginV=225`) mislabeled `EVIDENCE` → **RECLASSIFIED to `OUR IDENTITY` (Row 9)** and subsequently **APPROVED by Muse**.
 - **FATAL Reference Conflict Uncovered Visually:** `cast/block-v2/milo-block-v2-white-blue-eyes.webp` itself has a **rounded/oval-jaw cartoon head, soft rounded tubular shoulders/torso/arms with fabric creases, and rounded 5-fingered cartoon hands** — NOT sharp cube-head geometry like `maya-block-v2.webp`. Attaching it directly pulls `gemini-nano-banana-3` back toward the exact rounded Pixar-like drift that failed v1!
 - **Additional Fixes Applied After Audit:**
   - `CAST-LOCK.md`: updated Maya/Mr. Brooks/Rosa refs to `cast/block-v2/`, removed stale `"slightly soft"` & `"polished 3D cartoon style"` lines.
@@ -65,7 +65,21 @@
   - Scene 1: added energetic flexing/bouncing muted acting cue for Rule 3.
   - Verified **`build_ep01_v2_block2.py` HUD check: CLEAN (0 `drawbox`, 0 `drawtext`, 0 `overlay`)**.
   - Verified **API-key / spend check: CLEAN (0 keys, 0 spend)**.
-- **Action Required Before Window 2 Generation (`~16:45 PST / 21:45 BRT / 00:45 UTC`):**
-  - **Paulo / Muse decision needed on Row 5 & Row 10:** (A) generate & lock a true flat-sided square cube-head Milo Block Level 2 reference (`cast/block-v2/milo-block-v2-cube-locked.webp`) first (spending 1 Window 2 slot + Muse YES/NO), **OR** (B) explicitly approve a 1-scene test using `maya-block-v2.webp` as temporary cube-head anchor before spending Scenes 2–9.
-  - **Muse / Paulo quick confirm on Row 9:** confirm exact `74pt` bold yellow/white karaoke caption spec (`Outline=6`, `MarginV=225`).
 
+## Muse Decisions Registered (2026-12-29)
+
+*(Paulo delegated YES/NO loop approval to Muse.)*
+
+1. **Option A — RESOLVED ✅:** Muse generated and approved the new true cube-head Milo reference **`milo-block-v2-cube-locked.webp`** (front/side/back/close turnarounds, white light skin, big bright blue eyes, flat vertical sides, rectangular body).
+   - **Download link pending in next message.** When it arrives and is verified on disk at `cast/block-v2/milo-block-v2-cube-locked.webp`, update `CAST-LOCK.md`, `MILO-LOCK.md`, `LEIA-TUDO.md`, and `AGENTS.md` to lock it as the **only** Milo reference.
+   - **`cast/block-v2/milo-block-v2-white-blue-eyes.webp` is RETIRED — DO NOT generate any scenes with the old reference.**
+   - Eliminates the Maya dual-ref workaround (Row 10 removed).
+2. **Caption Spec — APPROVED ✅:** `74pt` bold yellow/white `\kf` karaoke (`DejaVu Sans`, `&H0000FFFF` / `&H00FFFFFF`, `Outline=6`, `Shadow=2`, `MarginV=225`, max 2–3 words / `≤18` chars). Verified already implemented verbatim in `episode-01-redo/edit/build_ep01_v2_block2.py`.
+3. **Active `INVENTION` Count:** **`0`** (all 3 items from the live Agent 14 audit are now fixed, eliminated, or approved).
+4. **Window 2 Execution Sequence (after file arrival + `~16:45 PST / ~21:45 BRT / ~00:45 UTC` Pro quota reset):**
+   1. Verify `cast/block-v2/milo-block-v2-cube-locked.webp` on disk and update `CAST-LOCK.md`, `MILO-LOCK.md`, `LEIA-TUDO.md`, and `AGENTS.md`.
+   2. Generate 9 primary scenes (`v2_s01_hook.jpg` … `v2_s09_closing_question.jpg`) attaching `milo-block-v2-cube-locked.webp` (plus `mr-brooks-block-v2.webp` for Scene 4 only), holding `4` redo slots in reserve (`13` total inside Pro 5h quota).
+   3. Run **Gate 11** side-by-side frame check against `milo-block-v2-cube-locked.webp`; immediately reject and regenerate any rounded/Pixar drift (log every redo in `V2-QUOTA-TRACKER.md`).
+   4. Build Episode 1 v2 via `python3 episode-01-redo/edit/build_ep01_v2_block2.py` (voice-first Muse audio, `74pt` approved captions, ZERO HUD), verify `ffprobe` + contact sheet + post-encode `faster-whisper`.
+   5. Run honest **Gates `14 (cut) → 13 (10/10) → 10 (Master Chief)`**, commit & push to `main`, and report back to **Muse for YES/NO**.
+   6. **No API keys, no spending, no posting anywhere.**

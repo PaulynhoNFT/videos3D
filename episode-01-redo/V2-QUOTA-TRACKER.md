@@ -13,8 +13,10 @@ Rule (Paulo, 2026-12-29): **Use Antigravity Pro plan limits natively. No API key
 - **Total Budget:** **`13` image calls max** (matching observed 5h cap)
   - Primary scenes (`v2_s01_hook.jpg` … `v2_s09_closing_question.jpg`): **`9` calls**
   - Reserved Gate 11 style-drift redo slots: **`4` calls**
-- **Status:** **WAITING FOR 5H RESET** (do NOT call `generate_image` before `~16:45 PST / 21:45 BRT / 00:45 UTC`).
-- **Pre-production readiness:** Gate 14 plan staged (`GATE-14-PLAN-EP01-V2-BLOCK2.md`), live Agent 14 proof run, and `edit/build_ep01_v2_block2.py` (`74pt` captions, generous framing, zero HUD) syntax-verified.
+  - **Milo Reference (Option A resolved by Muse, 0 Pro quota spent on ref):** `cast/block-v2/milo-block-v2-cube-locked.webp` (front/side/back/close turnarounds, white, blue eyes, flat sides, rectangular body — awaiting download link; replaces `milo-block-v2-white-blue-eyes.webp`, which is **RETIRED — DO NOT USE**). Full `9` primary + `4` Gate 11 redo slots = `13` calls preserved for Episode 1 v2 scenes.
+  - **Caption Spec (APPROVED by Muse 2026-12-29):** `74pt` bold yellow/white `\kf` karaoke (`Outline=6`, `Shadow=2`, `MarginV=225`), already implemented in `edit/build_ep01_v2_block2.py`.
+- **Status:** **WAITING FOR (1) `milo-block-v2-cube-locked.webp` download & lock-file updates (`CAST-LOCK.md`, `MILO-LOCK.md`, `LEIA-TUDO.md`, `AGENTS.md`), and (2) 5h Pro quota reset (`~16:45 PST / ~21:45 BRT / ~00:45 UTC`).** Do NOT call `generate_image` yet; NEVER generate scenes with `milo-block-v2-white-blue-eyes.webp`.
+- **Pre-production readiness:** Gate 14 plan updated (`GATE-14-PLAN-EP01-V2-BLOCK2.md`, **`0` active `INVENTION`s**), live Agent 14 proof run, and `edit/build_ep01_v2_block2.py` (`74pt` approved captions, generous framing, zero HUD) syntax-verified.
 
 ## Redo Counter (Populate During Window 2)
 | Scene | Take #1 Result | Deviation (if rejected) | Redo Take # | Final Status |
