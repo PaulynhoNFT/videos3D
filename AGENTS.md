@@ -9,7 +9,7 @@ description: Canonical always-on rules, cast locks, gate pipeline, and native ag
 ## 1. Mission & Non-Negotiable Decisions (`LEIA-TUDO.md`, 2026-12-29)
 1. **Format:** Original English *"What If You…?"* Block Level 2 animated story Shorts for the **US market (2027)**. Format only from US winners; NEVER copy logos, face decals, studs, avatar items, scripts, music, or footage.
 2. **Locked Cast (`CAST-LOCK.md` + `MILO-LOCK.md` + `cast/block-v2/`):**
-   - **Milo (hero):** **WHITE light skin, BIG BRIGHT BLUE EYES**, short dark tight curls, thick brows, light chin stubble, teal hoodie + white tee neck, dark blue cuffed jeans, white square-toe sneakers, orange backpack, plain black blank-screen phone. Reference ONLY: `cast/block-v2/milo-block-v2-white-blue-eyes.webp`.
+   - **Milo (hero):** **WHITE light skin, BIG BRIGHT BLUE EYES**, short dark tight curls, thick brows, light chin stubble, teal hoodie + white tee neck, dark blue cuffed jeans, white square-toe sneakers, orange backpack, plain black blank-screen phone. Reference ONLY: `cast/block-v2/milo-block-v2-cube-locked.webp` (`milo-block-v2-white-blue-eyes.webp` **RETIRED — DO NOT USE**).
    - **Maya / Mr. Brooks / Rosa:** locked in `CAST-LOCK.md`, references in `cast/block-v2/`. Height: `Mr. Brooks > Milo ≈ Maya > Rosa`. Nobody changes weight, hair, skin, eyes, face, age, or outfit colors. Ever.
 3. **Strict Block Level 2 Style (FATAL FLAW IF DRIFTED):** Square cube head with flat vertical sides & crisp beveled corners, flat-sided rectangular torso/arms/legs, chunky block hands, matte flat signature colors, original expressive face. **NOT rounded, NOT Pixar, NOT Disney, NOT realistic proportions.** Rounded/Pixar drift = **explicit FATAL FLAW** rejected at Gates 11, 13 (Rule 4 FAIL), and 10.
 4. **No HUD / No Inventions (Agent 14):** Pilot battery HUD was an `INVENTION` and is **banned**. Every element must be `EVIDENCE` (sourced US winners), `OUR IDENTITY` (Paulo-approved), or `INVENTION` (banned).
@@ -31,5 +31,5 @@ Invoke via `invoke_subagent` (or `/agents` in CLI / Subagents panel in App). `ag
 
 ## 4. Current Live Note (2026-12-29)
 - **Episode 1 v1** was **NOT APPROVED ❌** by Muse (rounded Pixar-like 3D style drift). Gate reports voided.
-- **Episode 1 v2** is staged (`episode-01-redo/GATE-14-PLAN-EP01-V2-BLOCK2.md`, `V2-QUOTA-TRACKER.md`, `edit/build_ep01_v2_block2.py` with `74pt` captions), waiting for `gemini-nano-banana-3` 5h reset (`~16:45 PST / 21:45 BRT / 00:45 UTC`).
+- **Episode 1 v2** is staged and **ready to execute** (`episode-01-redo/GATE-14-PLAN-EP01-V2-BLOCK2.md`, `0` active `INVENTION`s; `cast/block-v2/milo-block-v2-cube-locked.webp` saved, verified & locked; `74pt` bold yellow/white `\kf` karaoke captions approved; `V2-QUOTA-TRACKER.md`; `edit/build_ep01_v2_block2.py`), waiting ONLY for `gemini-nano-banana-3` 5h reset (`~16:45 PST / ~21:45 BRT / ~00:45 UTC`).
 - **Platform honesty:** Remote VMs support `workspace: "inherit"` only (`branch`/`share` unsupported); no built-in `generate_video` tool exists on any Antigravity surface; automatic Knowledge Items programmatic schema / 2.x KI UI editing = `UNVERIFIED`.

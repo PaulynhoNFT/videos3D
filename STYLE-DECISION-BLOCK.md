@@ -26,5 +26,5 @@ Production note for episode 2: adopt the winners' pacing inside our format — r
 ## Enforcement Addendum (2026-12-29 — Episode 1 v1 Rejection)
 Episode 1 v1 was **NOT APPROVED** by Muse because Milo drifted toward a rounded Pixar-like 3D look instead of strict Block Level 2 geometry. From Episode 1 v2 onward:
 - **Mandatory prompt style lock (verbatim in every generation):** *"Strict Block Level 2 stylized blocky toy figure: square cube head with flat vertical sides and crisp beveled corners, flat-sided rectangular torso, rectangular blocky arms and legs, chunky simple block hands, flat matte signature colors, original expressive face. NOT rounded, NOT Pixar, NOT Disney, NOT realistic proportions."*
-- **Side-by-side gate check:** Compare every generated frame against `cast/block-v2/milo-block-v2-white-blue-eyes.webp` (and `maya/mr-brooks/rosa-block-v2.webp`). **Rounded head/body = FATAL STYLE DRIFT → immediate reject, count the redo, regenerate that scene only.**
+- **Side-by-side gate check:** Compare every generated frame against `cast/block-v2/milo-block-v2-cube-locked.webp` (`milo-block-v2-white-blue-eyes.webp` **RETIRED — DO NOT USE**) and `maya/mr-brooks/rosa-block-v2.webp`. **Rounded head/body = FATAL STYLE DRIFT → immediate reject, count the redo, regenerate that scene only.**
 

@@ -15,7 +15,7 @@ Visual style: **Block Level 2** (`STYLE-DECISION-BLOCK.md`) — cube-rounded hea
 
 | Character | Reference Image | Signature Colors | Locked Official Voice (Muse Dubbing, 2026-12-29) |
 |---|---|---|---|
-| **Milo** (hero) | `cast/block-v2/milo-block-v2-white-blue-eyes.webp` | **White light skin, big bright blue eyes**, short dark tight curls, teal hoodie, white tee neck, dark blue cuffed jeans, white sneakers, orange backpack, blank black phone | `voices/milo-ep01-narration-muse-voice-v2.mp3` (full Ep 1 Option C narration, 49.6s raw, ~191 wpm raw / ~209 wpm tightened) |
+| **Milo** (hero) | `cast/block-v2/milo-block-v2-cube-locked.webp` | **White light skin, big bright blue eyes**, short dark tight curls, teal hoodie, white tee neck, dark blue cuffed jeans, white sneakers, orange backpack, blank black phone | `voices/milo-ep01-narration-muse-voice-v2.mp3` (full Ep 1 Option C narration, 49.6s raw, ~191 wpm raw / ~209 wpm tightened) |
 | **Maya** (roommate) | `cast/block-v2/maya-block-v2.webp` (lock sheet: `cast/maya-reference.webp`) | Mustard sweater, black leggings, purple sneakers, high black ponytail, silver hoops | `voices/maya-voice-sample.mp3` |
 | **Mr. Brooks** (boss) | `cast/block-v2/mr-brooks-block-v2.webp` (lock sheet: `cast/mr-brooks-reference.webp`) | Navy suit, burgundy tie, deep brown skin, bald, gray trimmed beard | `voices/mr-brooks-voice-sample.mp3` |
 | **Rosa** (mom) | `cast/block-v2/rosa-block-v2.webp` (lock sheet: `cast/rosa-reference.webp`) | Coral cardigan, cream blouse, brown trousers, round gold glasses | `voices/rosa-voice-sample.mp3` |
@@ -54,6 +54,6 @@ Visual style: **Block Level 2** (`STYLE-DECISION-BLOCK.md`) — cube-rounded hea
 - `README.md`, `ANTIGRAVITY-HANDOFF.md`, `RULES-US.md`, `CAST-LOCK.md`, `MILO-LOCK.md`, `STYLE-DECISION-BLOCK.md`
 - `agents/AGENT-01…14-*.md` — Original squad charters
 - `antigravity-team/` — This Antigravity operational team (12 specialists + KB + Workflows + Playbook)
-- `cast/block-v2/` — Locked Block Level 2 visual references (hero: `milo-block-v2-white-blue-eyes.webp`)
+- `cast/block-v2/` — Locked Block Level 2 visual references (hero: `milo-block-v2-cube-locked.webp`)
 - `voices/` — Locked Muse dubbing MP3s + `VOICES.md`
 - `episode-01-redo/` — Option C script, native keyframes (`scenes-white-native/`), audio/Whisper outputs (`audio/`), build scripts (`edit/`), contact sheet (`frames/`), Gate 14/11/14/13/10 reports, and final `.mp4`

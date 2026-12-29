@@ -8,7 +8,7 @@ Generate clean, on-model, zero-text, zero-HUD Block Level 2 visual scenes for ev
 ## Inputs
 - Approved Gate 14 plan (`GATE-14-PLAN-*.md`).
 - Canonical episode script (e.g., `episode-01-redo/SCRIPT-EP01-OPTION-C.md`) and beat list from **04** / **01**.
-- Locked character reference image(s) from `cast/block-v2/` (hero: `milo-block-v2-white-blue-eyes.webp`) and verbatim lock prompt block (`MILO-LOCK.md` / `CAST-LOCK.md`).
+- Locked character reference image(s) from `cast/block-v2/` (hero: `milo-block-v2-cube-locked.webp`) and verbatim lock prompt block (`MILO-LOCK.md` / `CAST-LOCK.md`).
 - Quota clearance from **10 Cost & Quota Manager**.
 
 ## Outputs
@@ -22,7 +22,7 @@ Generate clean, on-model, zero-text, zero-HUD Block Level 2 visual scenes for ev
 
 ## Checklists
 - [ ] Gate 14 (Pre-Prod) is `CLEAN ✅` and `10` confirmed quota headroom BEFORE generating.
-- [ ] Attach the exact locked reference image (`cast/block-v2/milo-block-v2-white-blue-eyes.webp`) to EVERY generation.
+- [ ] Attach the exact locked reference image (`cast/block-v2/milo-block-v2-cube-locked.webp`) to EVERY generation.
 - [ ] Include verbatim identity block + `"ABSOLUTELY NO text, NO letters, NO numbers, NO subtitles, NO signs, NO posters, NO logos, NO battery icon, NO HUD, NO counters, NO UI overlays, NO watermarks"` in EVERY prompt.
 - [ ] Use completely plain minimalist backgrounds (blank concrete/beige walls, clean grass/sky) to prevent gibberish signs.
 - [ ] Map 1:1 to Muse's exact script beats BEFORE firing the batch so zero narrative props (e.g., bus/boss) are missed inside the ~13-image quota.

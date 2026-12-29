@@ -28,7 +28,7 @@ Run up to 3 independent tracks concurrently (use `invoke_subagent` with `workspa
   - Draft title (= the rule), frame-1 visual spec, binge-order description, pinned next-rule comment, and required AI disclosure note. **Never post.**
 
 ### Phase 3 — Gate 11: Character Consistency & Block L2 Style Check (HARD STOP)
-- **06 Character Consistency** (`AGENT-11`) inspects every frame side-by-side via `view_file` against `cast/block-v2/milo-block-v2-white-blue-eyes.webp` (and `maya/mr-brooks/rosa-block-v2.webp`).
+- **06 Character Consistency** (`AGENT-11`) inspects every frame side-by-side via `view_file` against `cast/block-v2/milo-block-v2-cube-locked.webp` (and `maya/mr-brooks/rosa-block-v2.webp`).
 - **Rounded/Pixar drift = FATAL STYLE DRIFT → immediate reject, count the redo, regenerate only that scene.** Zero recoloring old footage.
 
 ### Phase 4 — Voice-First FFmpeg Assembly (05 FFmpeg Editor / `AGENT-07`)

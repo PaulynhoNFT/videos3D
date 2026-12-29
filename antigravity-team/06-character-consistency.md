@@ -7,7 +7,7 @@ Guarantee that **no character ever changes** — not weight/build, hair, skin co
 
 ## Inputs
 - `CAST-LOCK.md`, `MILO-LOCK.md`, `STYLE-DECISION-BLOCK.md`.
-- Locked reference images in `cast/block-v2/` (hero: `milo-block-v2-white-blue-eyes.webp`; Maya, Mr. Brooks, Rosa).
+- Locked reference images in `cast/block-v2/` (hero: `milo-block-v2-cube-locked.webp`; Maya, Mr. Brooks, Rosa).
 - All newly generated keyframes (`scenes-white-native/*.jpg`) or video clips (`scenes/*.mp4`) from **03 Generation Engineer**.
 
 ## Outputs

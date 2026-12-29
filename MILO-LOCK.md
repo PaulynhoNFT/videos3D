@@ -1,7 +1,7 @@
 # MILO — Character Lock Sheet (never changes)
 
 Owner: Agent 11, Character Consistency Guardian (appointed by Paulo, 2026-12-29).
-Locked reference image: `cast/block-v2/milo-block-v2-white-blue-eyes.webp` (Paulo's order 2026-12-29: white light skin, big blue eyes, Block Level 2; supersedes `pilot/hero-milo.png`).
+Locked reference image: `cast/block-v2/milo-block-v2-cube-locked.webp` (Muse-generated & Muse-approved 2026-12-29: white light skin, big bright blue eyes, true Block Level 2 flat-sided cube head & rectangular body, front/side/back/close turnarounds; **ONLY valid Milo reference** — `milo-block-v2-white-blue-eyes.webp` is **RETIRED — DO NOT USE**, along with `pilot/hero-milo.png`).
 Locked voice: `voices/milo-ep01-narration-muse-voice-v2.mp3` (Muse dubbing, official series voice per `voices/VOICES.md`). Every scene/edit attaches this reference and uses the prompt block below verbatim.
 
 | Item | Locked — exactly this, every scene, every episode |
@@ -20,7 +20,7 @@ Locked voice: `voices/milo-ep01-narration-muse-voice-v2.mp3` (Muse dubbing, offi
 | Accessories | None. No hat, cap, watch, jewelry, earrings, tattoos |
 | Style | **Strict Block Level 2 stylized blocky toy figure**: square cube head with flat vertical sides & crisp beveled corners, flat-sided rectangular torso/arms/legs, chunky simple block hands, flat matte colors, original expressive face. **NOT rounded, NOT Pixar, NOT realistic proportions** |
 
-## Prompt block (verbatim in every scene, `cast/block-v2/milo-block-v2-white-blue-eyes.webp` attached)
+## Prompt block (verbatim in every scene, `cast/block-v2/milo-block-v2-cube-locked.webp` attached)
 
 > Vertical 9:16 strict Block Level 2 stylized blocky toy figure animation still. Use the exact same hero Milo from the reference image: SQUARE CUBE HEAD with flat vertical sides and crisp beveled corners, FLAT-SIDED RECTANGULAR TORSO, RECTANGULAR BLOCKY ARMS AND LEGS, CHUNKY SIMPLE BLOCK HANDS, flat matte signature colors, original expressive face (NOT rounded, NOT Pixar, NOT Disney, NOT realistic human anatomy or soft organic proportions). Milo, 24, white light skin, short dark tight curly hair sculpted as one solid piece, thick dark eyebrows, big bright blue eyes, light chin stubble, teal hoodie with drawstrings and kangaroo pocket, white t-shirt peeking at neck, dark blue cuffed jeans, white square-toe sneakers, orange backpack on shoulder, plain black smartphone with blank screen. Do not change his weight, boxy shape, skin color, blue eyes, hair, face, age, or outfit colors. [SCENE ACTION, hero big and centered]. ABSOLUTELY NO text, NO letters, NO numbers, NO subtitles, NO signs, NO posters, NO logos, NO battery icon, NO HUD, NO counters, NO overlays, NO watermarks anywhere in the image.
 

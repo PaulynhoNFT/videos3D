@@ -2,7 +2,7 @@
 
 - **Episode:** Episode 1 v2 — *"What if your phone battery was your life bar?"*
 - **Date:** 2026-12-29
-- **Status:** **DECISIONS REGISTERED (Muse 2026-12-29) — 0 INVENTIONS — Awaiting (1) `milo-block-v2-cube-locked.webp` download link & lock updates (`CAST-LOCK.md`, `MILO-LOCK.md`, `LEIA-TUDO.md`, `AGENTS.md`), and (2) Pro 5h image quota reset (`~16:45 PST / ~21:45 BRT / ~00:45 UTC`).**
+- **Status:** **READY TO EXECUTE (Gate 14 CLEAN — 0 INVENTIONS) — `cast/block-v2/milo-block-v2-cube-locked.webp` saved, verified & locked on disk across `CAST-LOCK.md`, `MILO-LOCK.md`, `LEIA-TUDO.md`, `AGENTS.md`, and all 26 native agents; awaiting ONLY Pro 5h image quota reset (`~16:45 PST / ~21:45 BRT / ~00:45 UTC`).**
 - **Pro Quota Budget:** **`9` primary scenes + `4` reserved Gate 11 style-drift redo slots = `13` total** (fits inside 1 observed 5h `gemini-nano-banana-3` window; ZERO API keys, ZERO spend).
 - **Audio & Script (locked, unchanged):** `voices/milo-ep01-narration-muse-voice-v2.mp3` + `episode-01-redo/SCRIPT-EP01-OPTION-C.md` (158 words, `0.000s` start, `209.6 wpm`, `max_internal_pause 0.218s`, Whisper-verified verbatim).
 
@@ -31,7 +31,7 @@
 | 2 | Rule in line 1 (`"What if your phone battery was your life bar?"`) | **EVIDENCE** | `RULES-US.md` Rule 2; `SCRIPT-EP01-OPTION-C.md` | ALLOWED |
 | 3 | Rule visible `≤ 2s`, hero big in frame (generous safe margins) | **EVIDENCE** | `RULES-US.md` Rules 3 & 15 | ALLOWED (Scene 1 acting cue strengthened) |
 | 4 | Block genre look in frame 1 (square head, rectangular torso, flat colors) | **EVIDENCE** | `RULES-US.md` Rule 4 & Dec 2026 US wave | ALLOWED |
-| 5 | **Strict Block Level 2 geometry** (cube head, flat sides, rectangular torso/arms/legs, chunky block hands, matte flat finish, NOT rounded/Pixar) | **OUR IDENTITY** | `LEIA-TUDO.md` Decision 2; `STYLE-DECISION-BLOCK.md`; Muse Option A `milo-block-v2-cube-locked.webp` | **READY (PENDING FILE ARRIVAL)** — lock files update upon download |
+| 5 | **Strict Block Level 2 geometry** (cube head, flat sides, rectangular torso/arms/legs, chunky block hands, matte flat finish, NOT rounded/Pixar) | **OUR IDENTITY** | `LEIA-TUDO.md` Decision 2; `STYLE-DECISION-BLOCK.md`; Muse Option A `cast/block-v2/milo-block-v2-cube-locked.webp` | **ALLOWED ✅ — LOCKED ON DISK** (`milo-block-v2-white-blue-eyes.webp` RETIRED) |
 | 6 | Milo white/blue-eyes + Mr. Brooks (Scene 4, `≤ 2` named chars) | **OUR IDENTITY** | `CAST-LOCK.md`, `MILO-LOCK.md`, `RULES-US.md` Rule 16 | ALLOWED |
 | 7 | **NO battery HUD / NO counters / NO top overlays** | **EVIDENCE** | `RULES-US.md` Rule 15 (HUD banned as `INVENTION`) | ALLOWED (**VERIFIED: 0 leaks in `build_ep01_v2_block2.py`**) |
 | 8 | Word-by-word bold captions synced to speech, clear of mouth | **EVIDENCE** | `RULES-US.md` Rule 5 (muted phone readability) | ALLOWED |
@@ -70,14 +70,14 @@
 
 *(Paulo delegated YES/NO loop approval to Muse.)*
 
-1. **Option A — RESOLVED ✅:** Muse generated and approved the new true cube-head Milo reference **`milo-block-v2-cube-locked.webp`** (front/side/back/close turnarounds, white light skin, big bright blue eyes, flat vertical sides, rectangular body).
-   - **Download link pending in next message.** When it arrives and is verified on disk at `cast/block-v2/milo-block-v2-cube-locked.webp`, update `CAST-LOCK.md`, `MILO-LOCK.md`, `LEIA-TUDO.md`, and `AGENTS.md` to lock it as the **only** Milo reference.
+1. **Option A — RESOLVED & LOCKED ON DISK ✅:** Muse generated and approved the new true cube-head Milo reference **`cast/block-v2/milo-block-v2-cube-locked.webp`** (`114 KB`, `1125×2000` WebP, SHA-256 `ccc87ffb471076d9750708a6f007568df15f998f3d4513e4881c26168ed19337`; front/side/back/close turnarounds, white light skin, big bright blue eyes, flat vertical sides, rectangular body).
+   - **DONE ✅ (2026-12-29):** Saved & verified on disk; locked across `CAST-LOCK.md`, `MILO-LOCK.md`, `LEIA-TUDO.md`, `AGENTS.md`, `STYLE-DECISION-BLOCK.md`, `ANTIGRAVITY-HANDOFF.md`, `agents/AGENT-11`, `antigravity-team/`, all 26 `.agents/agents/*.md`, and `block-level-2-consistency-gate` skill.
    - **`cast/block-v2/milo-block-v2-white-blue-eyes.webp` is RETIRED — DO NOT generate any scenes with the old reference.**
    - Eliminates the Maya dual-ref workaround (Row 10 removed).
 2. **Caption Spec — APPROVED ✅:** `74pt` bold yellow/white `\kf` karaoke (`DejaVu Sans`, `&H0000FFFF` / `&H00FFFFFF`, `Outline=6`, `Shadow=2`, `MarginV=225`, max 2–3 words / `≤18` chars). Verified already implemented verbatim in `episode-01-redo/edit/build_ep01_v2_block2.py`.
 3. **Active `INVENTION` Count:** **`0`** (all 3 items from the live Agent 14 audit are now fixed, eliminated, or approved).
-4. **Window 2 Execution Sequence (after file arrival + `~16:45 PST / ~21:45 BRT / ~00:45 UTC` Pro quota reset):**
-   1. Verify `cast/block-v2/milo-block-v2-cube-locked.webp` on disk and update `CAST-LOCK.md`, `MILO-LOCK.md`, `LEIA-TUDO.md`, and `AGENTS.md`.
+4. **Window 2 Execution Sequence (as soon as Pro quota resets at `~16:45 PST / ~21:45 BRT / ~00:45 UTC`):**
+   1. ~~Verify `cast/block-v2/milo-block-v2-cube-locked.webp` on disk and update `CAST-LOCK.md`, `MILO-LOCK.md`, `LEIA-TUDO.md`, and `AGENTS.md`.~~ **DONE ✅**
    2. Generate 9 primary scenes (`v2_s01_hook.jpg` … `v2_s09_closing_question.jpg`) attaching `milo-block-v2-cube-locked.webp` (plus `mr-brooks-block-v2.webp` for Scene 4 only), holding `4` redo slots in reserve (`13` total inside Pro 5h quota).
    3. Run **Gate 11** side-by-side frame check against `milo-block-v2-cube-locked.webp`; immediately reject and regenerate any rounded/Pixar drift (log every redo in `V2-QUOTA-TRACKER.md`).
    4. Build Episode 1 v2 via `python3 episode-01-redo/edit/build_ep01_v2_block2.py` (voice-first Muse audio, `74pt` approved captions, ZERO HUD), verify `ffprobe` + contact sheet + post-encode `faster-whisper`.

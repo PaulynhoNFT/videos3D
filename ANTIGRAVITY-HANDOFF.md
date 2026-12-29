@@ -6,7 +6,7 @@ You are taking over this project in Antigravity. **Read `LEIA-TUDO.md` FIRST** (
 English "What If You…?" blocky animated story Shorts for the US market, 2027. Original stories/characters only — block-avatar games are a visual reference, never copied (no logos, face decals, studs, avatar items, scripts, music).
 
 ## Cast, Style & Official Voices (locked)
-- Milo (hero): **WHITE, BIG BRIGHT BLUE EYES**, short dark tight curls, teal hoodie, dark blue cuffed jeans, white square-toe sneakers, orange backpack. Reference ONLY: `cast/block-v2/milo-block-v2-white-blue-eyes.webp`. Voice: `voices/milo-ep01-narration-muse-voice-v2.mp3` (Muse dubbing, locked per `voices/VOICES.md`).
+- Milo (hero): **WHITE, BIG BRIGHT BLUE EYES**, short dark tight curls, teal hoodie, dark blue cuffed jeans, white square-toe sneakers, orange backpack. Reference ONLY: `cast/block-v2/milo-block-v2-cube-locked.webp` (`milo-block-v2-white-blue-eyes.webp` **RETIRED — DO NOT USE**). Voice: `voices/milo-ep01-narration-muse-voice-v2.mp3` (Muse dubbing, locked per `voices/VOICES.md`).
 - Maya, Mr. Brooks, Rosa: see `CAST-LOCK.md` & `voices/VOICES.md`, references in `cast/block-v2/`.
 - **Style:** Strict **Block Level 2** (square cube head with flat sides, rectangular torso/arms/legs, chunky block hands, matte flat colors, NOT rounded, NOT Pixar). **Rounded/Pixar drift = explicit FATAL FLAW.**
 
